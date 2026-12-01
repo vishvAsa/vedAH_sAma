@@ -10,28 +10,28 @@ unicode_script: devanagari
 - [२०१५](https://archive.org/stream/sAmaveda-jaiminIya-paravastu-paramparA-docs/08.%20UDAKASAANTHI#page/n7/mode/2up)
 
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/lokAntaram/sadasaspatim/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/nAnadam/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/lokAntaram/brahma-jajJNAnam/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/AdityaH/vyAhRti-sAmAni/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/AdityaH/pra-mitrAya/"></div>  
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/lokAntaram/sadasaspatim/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/nAnadam/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/lokAntaram/brahma-jajJNAnam/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/AdityaH/vyAhRti-sAmAni/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/AdityaH/pra-mitrAya/"></div>  
 
 (अत्रैकार्चम् इष्यते।)  
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/rathantaram/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/agniH/agne-raxa/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/agniH/A-vo-rAjAnam/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/vishvato-dAvan/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/agniH/mUrdhAnam-divaH/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/agniH/vAravantIyam/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/somaH/yauktAshvam/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/somaH/abhi-priyANi-pavate/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/gauShUktam/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/Ashva-sUktam/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/marutaH/ka-IM-vyaktAH/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/agniH/jarAbodha/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/shrAyantIyam/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/somaH/sakhAya-A-ni-ShIdata/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/vAmadevyam/"></div> 
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/rathantaram/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/agniH/agne-raxa/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/agniH/A-vo-rAjAnam/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/vishvato-dAvan/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/agniH/mUrdhAnam-divaH/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/agniH/vAravantIyam/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/somaH/yauktAshvam/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/somaH/abhi-priyANi-pavate/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/gauShUktam/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/Ashva-sUktam/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/marutaH/ka-IM-vyaktAH/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/agniH/jarAbodha/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/shrAyantIyam/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/somaH/sakhAya-A-ni-ShIdata/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/vAmadevyam/"></div> 
 
 # अरिष्टवर्गः ।
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/agniH/abodhyagniH/"></div>

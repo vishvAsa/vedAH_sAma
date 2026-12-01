@@ -20,7 +20,7 @@ Collection
 
 </details>
 
-<div class="js_include" url="homaH"  newLevelForH1="5" includeTitle="false"> </div>  
+<div class="js_include" url="homaH" newLevelForH1="1" includeTitle="false"> </div>  
 
 
 

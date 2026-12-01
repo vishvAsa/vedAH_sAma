@@ -9,28 +9,28 @@ unicode_script: devanagari
 - [१९७५](https://archive.org/stream/sAmaveda-jaiminIya-paravastu-paramparA-docs/sAmaveda-paravastu-1975#page/n102/mode/1up)
 - [२०१५](https://archive.org/stream/sAmaveda-jaiminIya-paravastu-paramparA-docs/AASHEERVACHANA%20SAAMAANI#mode/1up)
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/harishrInidhanam/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/somaH/yashas/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/somaH/dIrgham/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/somaH/AdIShAdiyyam/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/gAram/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/somaH/mahAvAtsapram/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/somaH/vAtsaprottaram/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/rathantaram/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/somaH/tavAham-mahAvairAjam/">
-### ऋक्
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/harishrInidhanam/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/somaH/yashas/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/somaH/dIrgham/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/somaH/AdIShAdiyyam/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/gAram/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/somaH/mahAvAtsapram/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/somaH/vAtsaprottaram/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/rathantaram/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/somaH/tavAham-mahAvairAjam/">
+#### ऋक्
 
 RV.9.107.19a; SV.1.516a; 2.272a; JB.3.67a; PB.12.9.3a; Svidh.1.5.8.
 
 +++([सायणो [ऽत्र।](https://archive.org/stream/b30094306_0005#page/n417/mode/1up&sa=D&ust=1542425956316000) ७ ऋषयः। सोमः।])+++
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_sAma/kauthumam/saMhitA/vishvAsa-prastutiH/1_pUrvArchikaH/6/1/30_0516_tavAhaM_soma.md">
-<details open><summary><h3>30_0516 तवाहं सोम ...{Loading}...</h3></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_sAma/kauthumam/saMhitA/vishvAsa-prastutiH/1_pUrvArchikaH/6/1/30_0516_tavAhaM_soma.md">
+<details open><summary><h5>30_0516 तवाहं सोम ...{Loading}...</h5></summary>
 
 त꣢वा꣣ह꣡ꣳ सो꣢म रारण स꣣ख्य꣡ इ꣢न्दो दि꣣वे꣡दि꣢वे। पु꣣रू꣡णि꣢ बभ्रो꣣ नि꣡ च꣢रन्ति꣣ मा꣡मव꣢꣯ परि꣣धी꣢꣫ꣳरति꣣ ता꣡ꣳ इ꣢हि ॥ 30:0516 ॥
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-शाकल-प्रस्तुतिः" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/107/19_tavAhaM_soma.md">
-<details open><summary><h5>विश्वास-शाकल-प्रस्तुतिः ...{Loading}...</h5></summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-शाकल-प्रस्तुतिः" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/107/19_tavAhaM_soma.md">
+<details open><summary><h6>विश्वास-शाकल-प्रस्तुतिः ...{Loading}...</h6></summary>
 
 
 
@@ -46,13 +46,13 @@ RV.9.107.19a; SV.1.516a; 2.272a; JB.3.67a; PB.12.9.3a; Svidh.1.5.8.
 </div>
 </details>
 </div>
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_sAma/kauthumam/saMhitA/vishvAsa-prastutiH/4_uttarArchikaH/3/1/11-2_0923_tavAhaM_naktamuta.md">
-<details open><summary><h3>11-2_0923 तवाहं नक्तमुत ...{Loading}...</h3></summary>
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_sAma/kauthumam/saMhitA/vishvAsa-prastutiH/4_uttarArchikaH/3/1/11-2_0923_tavAhaM_naktamuta.md">
+<details open><summary><h5>11-2_0923 तवाहं नक्तमुत ...{Loading}...</h5></summary>
 
 त꣢वा꣣हं꣡ नक्त꣢꣯मु꣣त꣡ सो꣢म ते꣣ दि꣡वा꣢ दुहा꣣नो꣡ ब꣢भ्र꣣ ऊ꣡ध꣢नि। घृ꣣णा꣡ तप꣢꣯न्त꣣म꣢ति꣣ सू꣡र्यं꣢ प꣣रः꣡ श꣢कु꣣ना꣡ इ꣢व पप्तिम ॥ 11-2:0923 ॥ ॥11 (ति)॥ [धा. 14 । उ 1 । स्व. 3 ।]
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-शाकल-प्रस्तुतिः" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/107/20_utAhaM_naktamuta.md">
-<details open><summary><h5>विश्वास-शाकल-प्रस्तुतिः ...{Loading}...</h5></summary>
+<div class="js_include" newlevelforh1="4" title="विश्वास-शाकल-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/09/107/20_utAhaM_naktamuta.md">
+<details open><summary><h4>विश्वास-शाकल-प्रस्तुतिः ...{Loading}...</h4></summary>
 
 
 
@@ -74,7 +74,7 @@ RV.9.107.19a; SV.1.516a; 2.272a; JB.3.67a; PB.12.9.3a; Svidh.1.5.8.
 {class="thumbnail"}
 
 
-### साम
+#### साम
 
 - पारम्परिक-गान-मूलम् [अत्र](https://sanskritdocuments.org/sites/pssramanujaswamy/AASHEERVACHANA%20SAAMAANI.pdf&sa=D&ust=1542425956318000)।
 <div caption="रामानुजार्यः 1974 " class="audioEmbed" src="https://archive
@@ -114,7 +114,7 @@ RV.9.107.19a; SV.1.516a; 2.272a; JB.3.67a; PB.12.9.3a; Svidh.1.5.8.
 इ+++([फ])+++य +दुह मत्स्वा+++("३)+++अ । ह+++([पा])+++उवाअ।  
 ई+++([टू])+++ई+++(%%)+++इ॥
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/agniH/mahAvaishvAmitram/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/shrAyantIyam/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/piba-somam-mahAvairAjam/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/agniH/mahAvaishvAnara-vratam/"></div> 
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/agniH/mahAvaishvAmitram/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/shrAyantIyam/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/piba-somam-mahAvairAjam/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/agniH/mahAvaishvAnara-vratam/"></div> 

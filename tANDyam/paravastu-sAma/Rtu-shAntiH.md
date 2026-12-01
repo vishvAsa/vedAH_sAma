@@ -10,7 +10,7 @@ unicode_script: devanagari
 
 ## ऋक्
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/Rk/yad_dyAva/"></div>  
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/Rk/yad_dyAva/"></div>  
 
 ## साम
 1. य+++([])+++द्या, अवई।द्र+++([])+++ता, आउवाअ।शा+++([])+++ताअं।हा+++([])+++,अहा, आउवाअ।
@@ -73,18 +73,18 @@ unicode_script: devanagari
 ह+++([])+++ओवा॥एवं त्रिः॥हु+++([])+++वे।हा+++([])+++,अओ,वाअ।न+++([])+++जातम, ष्टारोदसिइ।
 हा+++([])+++ओवा॥चतुः॥हु+++([])+++वे।ह+++([])+++ओवा॥एवं चतुः॥ना+++([])+++जा, तमष्टरोऒ,दासाइ।ऐ+++([])+++होइ।आ+++([])+++इहि॥एवं चतुः॥ह+++([])+++ओवा॥पंच॥हु+++([])+++वे।ह+++([])+++ओवा॥एवं पंच॥है+++([])+++है हैहोवा॥पंच॥है+++([])+++है हैहोवाअ।ह+++([])+++उवाअ।ऊ+++([])+++उउ॥౽॥
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/idaM-hi-no-ojasA-ghRtasUktam/">
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/idaM-hi-no-ojasA-ghRtasUktam/">
 
-<details open><summary><h2>इदं हि नो - घृतसूक्तम् …{Loading}…</h2></summary>
+<details open><summary><h3>इदं हि नो - घृतसूक्तम् …{Loading}…</h3></summary>
 
-### ऋक्
+#### ऋक्
 इदं हि नो ओजसा  
 सुतं रथानाम् पते!
 पिब त्वा अस्य गिर्वण!
 
-### साम १
+#### साम १
 
-<div caption="गोपालार्यः 2015  " class="audioEmbed" src="https://archive
+<div class="audioEmbed"  caption="गोपालार्यः 2015  " src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-gopAla-2015/idaM-hi-no-ojasA-ghRtasUkta.mp3"></div>
 
 घृतसूक्तम्।
@@ -107,7 +107,8 @@ unicode_script: devanagari
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/devaH/AryaH/hindukaH/classes/sadbhAvaH/yajuH/tach_ChaMyoH/">
 
 <details open><summary><h2>तच्छंय्योर् आवृणीमहे …{Loading}…</h2></summary>
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/5_iShTi-hautrAdi/11_shaMyu-vAkaH_tach_ChaMyoH">
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/5_iShTi-hautrAdi/11_shaMyu-vAkaH_tach_ChaMyoH">
+<details open><summary><h6>११ शंयुवाकः ...{Loading}...</h6></summary>
 <details><summary>भास्करोक्त-विनियोगः</summary>
 
 1शंयुवाकाय प्रेषितो ब्रवीति - तच्छंयोरित्यादि ॥ 
@@ -115,14 +116,14 @@ unicode_script: devanagari
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-+++(फलं)+++ त᳓च् छंयो᳓र् +++(बार्हस्पत्याद्)+++ **आ᳓वृणीमहे** -  
-+++(देवान् प्रति)+++ गातुं᳓ +++(=गमनं [हविषाम्])+++ - यज्ञा᳓य,  
-गातुं᳓+++(=गमनम्)+++ यज्ञ᳓पतये ।  
++++(फलं)+++ तच् छं॒योर् +++(बार्हस्पत्याद्)+++ **आवृ॑णीमहे** -  
++++(देवान् प्रति)+++ गा॒तुं +++(=गमनं [हविषाम्])+++ - य॒ज्ञाय॑,  
+गा॒तुं+++(=गमनम्)+++ य॒ज्ञप॑तये ।  
 </details>
 
 <details><summary>मूलम्</summary>
 
-तच्छय्ँ॒योरावृ॑णीमहे ।  
+तच्छ॒य्ँयोरावृ॑णीमहे ।  
 गा॒तुय्ँ य॒ज्ञाय॑ ।  
 गा॒तुय्ँ य॒ज्ञप॑तये ।  
 </details>
@@ -134,8 +135,8 @@ unicode_script: devanagari
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दै᳓वी स्वस्ति᳓रस्तु नः ।  
-स्वस्ति᳓र् मा᳓नुषेभ्यः ।  
+दैवी॑ स्व॒स्तिर॑स्तु नः ।  
+स्व॒स्तिर् मानु॑षेभ्यः ।  
 </details>
 
 <details><summary>मूलम्</summary>
@@ -151,9 +152,9 @@ unicode_script: devanagari
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऊर्ध्व᳓ञ् जिगातु+++(=गच्छतु)+++ भेषज᳓म् ।  
-श᳓न् नो अस्तु द्विप᳓दे ।  
-श᳓ञ् च᳓तुष्पदे ॥25॥  
+ऊ॒र्ध्वञ् जि॑गातु+++(=गच्छतु)+++ भेष॒जम् ।  
+शन् नो॑ अस्तु द्वि॒पदे॑ ।  
+शञ् चतु॑ष्पदे ॥25॥  
 </details>
 
 <details><summary>मूलम्</summary>
@@ -169,6 +170,7 @@ unicode_script: devanagari
 
 इत्येकादशोऽनुवाकः ॥  
 
+</details>
 </details>
 </div>
 </details>
@@ -196,7 +198,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/05_taittirIyopaniShat/shanno_mitraH.md">
+<div class="js_include" includetitle="false" newlevelforh1="3" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/yajuH/sarva-prastutiH/05_taittirIyopaniShat/shanno_mitraH.md">
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श᳓न् नो मित्र᳓श्, शव्ँ᳓ व᳓रुणः ।  
@@ -256,7 +258,7 @@ you, indeed, are the perceptible Brahman.
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ त्वाम् एव</summary>
 
 त्वा᳓म् एव᳓ प्रत्य᳓क्षं ब्र᳓ह्म वदिष्यामि ।
 </details>
@@ -275,10 +277,10 @@ I will declare you, indeed, the perceptible Brahman;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- त्वा᳓म् (*TS*-36/313, *RV*-179/1488, *TB*-2/46, *AV*-69/627, *SB-M*-3/116, *SB-K*-19/387, *VS-M*-6/95, *VS-K*-7/114)
-- एव᳓ (*TS*-3243, *RV*-173, *TB*-507, *TK*-18, *SB-K*-8573, *VS-K*-5)
-- प्रत्य᳓क्षम् (*TS*-10, *SB-M*-22, *SB-K*-65/74)
-- ब्र᳓ह्म (*TS*-70/157, *RV*-96/237, *TB*-32/72, *TK*-8/19, *AV*-133/266, *SB-M*-138/203, *SB-K*-285/434, *VS-M*-22/37, *VS-K*-26/44)
+- त्वा᳓म् (*TS*-36/313, *RV*-179/1488, *TB*-2/46, *AV*-69/627, *SB-M*-3/116, *SB-K*-19/387, *VS-M*-6/95, *VS-K*-7/114, *KS*-14/165, *MS*-33/382)
+- एव᳓ (*TS*-3243, *RV*-173, *TB*-507, *TK*-18, *SB-K*-8573, *VS-K*-5, *KS*-434, *MS*-2376)
+- प्रत्य᳓क्षम् (*TS*-10, *SB-M*-22, *SB-K*-65/74, *KS*-3, *MS*-8)
+- ब्र᳓ह्म (*TS*-70/157, *RV*-96/237, *TB*-32/72, *TK*-8/19, *AV*-133/266, *SB-M*-138/203, *SB-K*-285/434, *VS-M*-22/37, *VS-K*-26/44, *KS*-25/53, *MS*-115/230)
 - वदिष्यामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1)
 </details>
 
@@ -288,7 +290,7 @@ I will declare you, indeed, the perceptible Brahman;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ ऋतव्ँ वदिष्यामि</summary>
 
 ऋतव्ँ᳓ वदिष्यामि।
 </details>
@@ -307,7 +309,7 @@ I will declare (you) settled order (ṛta),
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- ऋत᳓म् (*TS*-21/80, *RV*-78/361, *TB*-7/31, *AV*-48/106, *SB-M*-3/11, *SB-K*-16/74, *VS-M*-2/15, *VS-K*-5/19)
+- ऋत᳓म् (*TS*-21/80, *RV*-78/361, *TB*-7/31, *AV*-48/106, *SB-M*-3/11, *SB-K*-16/74, *VS-M*-2/15, *VS-K*-5/19, *KS*-3/25, *MS*-21/93)
 - वदिष्यामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1)
 </details>
 
@@ -317,7 +319,7 @@ I will declare (you) settled order (ṛta),
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ सत्यव्ँ</summary>
 
 सत्यव्ँ᳓ वदिष्यामि ।
 </details>
@@ -336,7 +338,7 @@ I will declare (you) truth.
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- सत्य᳓म् (*TS*-20/77, *RV*-52/133, *TB*-15/26, *TK*-14/28, *AV*-33/70, *SB-M*-30/51, *SB-K*-129/184, *VS-M*-4/17, *VS-K*-3/18)
+- सत्य᳓म् (*TS*-20/77, *RV*-52/133, *TB*-15/26, *TK*-14/28, *AV*-33/70, *SB-M*-30/51, *SB-K*-129/184, *VS-M*-4/17, *VS-K*-3/18, *KS*-13/24, *MS*-64/103)
 - वदिष्यामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1)
 </details>
 
@@ -346,7 +348,7 @@ I will declare (you) truth.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ तन् माम्</summary>
 
 त᳓न् मा᳓म् अवतु ।
 </details>
@@ -365,9 +367,9 @@ May That protect me,
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3163, *SB-M*-47/2303, *SB-K*-6056/20018, *VS-M*-1/268, *VS-K*-2/395)
-- मा᳓म् (*TS*-31/565, *RV*-50/1306, *TB*-8/114, *AV*-47/1248, *SB-M*-9/174, *SB-K*-47/728, *VS-M*-4/127, *VS-K*-6/178)
-- अवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-14, *RV*-14, *SB-K*-8, *VS-K*-1)
+- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3163, *SB-M*-47/2303, *SB-K*-6056/20018, *VS-M*-1/268, *VS-K*-2/395, *KS*-156/1225, *MS*-1125/5550)
+- मा᳓म् (*TS*-31/565, *RV*-50/1306, *TB*-8/114, *AV*-47/1248, *SB-M*-9/174, *SB-K*-47/728, *VS-M*-4/127, *VS-K*-6/178, *KS*-12/242, *MS*-37/641)
+- अवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-14, *RV*-14, *SB-K*-8, *VS-K*-1, *KS*-5, *MS*-13)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -376,7 +378,7 @@ May That protect me,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ तद् वक्तारम्</summary>
 
 त᳓द् वक्ता᳓रम् अवतु ।
 </details>
@@ -395,9 +397,9 @@ may That protect the speaker;
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3163, *SB-M*-47/2303, *SB-K*-6056/20018, *VS-M*-1/268, *VS-K*-2/395)
+- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *TK*-6/135, *AV*-391/3163, *SB-M*-47/2303, *SB-K*-6056/20018, *VS-M*-1/268, *VS-K*-2/395, *KS*-156/1225, *MS*-1125/5550)
 - वक्ता᳓रम् (*RV*-0/4, *AV*-0/2, *SB-K*-0/1, प्रातिपदिकम् वक्तृ᳓ (*MW*))
-- अवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-14, *RV*-14, *SB-K*-8, *VS-K*-1)
+- अवतु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-14, *RV*-14, *SB-K*-8, *VS-K*-1, *KS*-5, *MS*-13)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>
@@ -406,7 +408,7 @@ may That protect the speaker;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ अवतु माम्</summary>
 
 अ᳓वतु मा᳓म् ।
 </details>
@@ -429,7 +431,7 @@ may That protect me,
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ अवतु वक्तारम्</summary>
 
 अ᳓वतु वक्ता᳓रम् ।
 </details>
@@ -448,7 +450,7 @@ may That protect the speaker.
 
 <details><summary>पद-पाठः (यान्त्रिकः)</summary>
 
-- अ᳓वतु (पादादिः, पा॰ ८.१.१८ अपादादौ; *RV*-1)
+- अ᳓वतु (पादादिः, पा॰ ८.१.१८ अपादादौ, *MS*-1; *RV*-1)
 - वक्ता᳓रम् (*RV*-0/4, *AV*-0/2, *SB-K*-0/1, प्रातिपदिकम् वक्तृ᳓ (*MW*))
 </details>
 
@@ -458,7 +460,7 @@ may That protect the speaker.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः (2/4 व्यत्यस्त-स्वराः)</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ ओम् शान्तिश् (2/4 व्यत्यस्त-स्वराः)</summary>
 
 ओ᳓म् शा᳓न्तिश् [[शा᳓न्तिश्|शान्तिश्]] [[शा᳓न्तिः|शान्तिः]] ॥
 </details>
@@ -477,8 +479,8 @@ Om. Peace, peace, peace. (1)
 
 <details><summary>पद-पाठः (यान्त्रिकः - 2/4 व्यत्यस्त-स्वराः)</summary>
 
-- ओ᳓म् (*TK*-1, *SB-K*-28, *VS-K*-1)
-- शा᳓न्तिः (*TS*-6/43, *TB*-2/15, *AV*-13/16, *SB-M*-0/14, *SB-K*-20/45, *VS-M*-5/6, *VS-K*-4/7)
+- ओ᳓म् (*TK*-1, *SB-K*-28, *VS-K*-1, *MS*-2)
+- शा᳓न्तिः (*TS*-6/43, *TB*-2/15, *AV*-13/16, *SB-M*-0/14, *SB-K*-20/45, *VS-M*-5/6, *VS-K*-4/7, *KS*-2/8, *MS*-21/40)
 - शा᳓न्तिः → **शान्तिः** (द्विर्वचने परस्यानुदात्तत्वम्, पा॰ ८.१.३)
 - शा᳓न्तिः → **शान्तिः** (द्विर्वचने परस्यानुदात्तत्वम्, पा॰ ८.१.३)
 </details>
@@ -513,13 +515,14 @@ Om. Peace, peace, peace. (1)
 
 तं꣡ वो꣢ द꣣स्म꣡मृ꣢ती꣣ष꣢हं꣣ व꣡सो꣢र्मन्दा꣣न꣡मन्ध꣢꣯सः। अ꣣भि꣢ व꣣त्सं꣡ न स्वस꣢꣯रेषु धे꣣न꣢व꣣ इ꣡न्द्रं꣢ गी꣣र्भि꣡र्न꣢वामहे ॥ 43:0236 ॥
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-शाकल-प्रस्तुतिः" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/088/01_taM_vo.md">
-<details open><summary><h4>विश्वास-शाकल-प्रस्तुतिः …{Loading}…</h4></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-शाकल-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/08/088/01_taM_vo.md">
+<details open><summary><h3>विश्वास-शाकल-प्रस्तुतिः ...{Loading}...</h3></summary>
 
-तं᳓ वो दस्म᳓म्+++(=दर्शनीयम्)+++ ऋती+++(=बाधक)+++-ष᳓हं  
-व᳓सोर्+++(=निवसतः)+++ मन्दान᳓म्+++(=मोदमानम्)+++ अ᳓न्धसः+++(=अन्नस्य)+++ ।  
-अभि᳓ वत्सं᳓ न᳓ स्व᳓सरेषु+++(=अहस्सु)+++ धेन᳓व  
-इ᳓न्द्रं गीर्भि᳓र् नवामहे+++(=स्तुमः)+++ ॥
+
+तं वो॑ द॒स्मम्+++(=दर्शनीयम्)+++ ऋ॑ती॒+++(=बाधक)+++-षहं॒  
+वसो॑र्+++(=निवसतः)+++ मन्दा॒नम्+++(=मोदमानम्)+++ अन्ध॑सः+++(=अन्नस्य)+++ ।  
+अ॒भि व॒त्सं न स्वस॑रेषु+++(=अहस्सु)+++ धे॒नव॒  
+इन्द्रं॑ गी॒र्भिर् न॑वामहे+++(=स्तुमः)+++ ॥
 
 </details>
 </div>
@@ -550,7 +553,7 @@ Om. Peace, peace, peace. (1)
 अमां, धा, असाः।आ+++([])+++,अभि।वा+++([])+++त्सं, नास्वा।सारा+++([])+++इ।षू+++([])+++,धॆए, नावाः।आ+++([])+++,अइंद्रां।गा+++([])+++इर्भी, र्नावोवा, अ।मा+++([])+++,हेए॥౽॥
 
 ## ऋक्
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="../devaH/indraH/Rk/mArgIyavam/"></div>  
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="../devaH/indraH/Rk/mArgIyavam/"></div>  
 
 ## साम
 त+++([])+++द्वो, गाया अ।सु+++([])+++ताइ, सचा, अ।पू+++([])+++रू, हु, उता,अअ।आ+++([])+++,होओ।या+++([])+++,सत्वानाइ।शं+++([])+++यत् गा, अवॆ।ना+++([])+++शौ+++([])+++उ।हौ+++([])+++,उहु+++([])+++वोवा+++([])+++।का+++([])+++इनोंहाइ॥౽॥
@@ -653,6 +656,7 @@ Om. Peace, peace, peace. (1)
 
 +++([सायणो [ऽत्र](https://archive.org/details/SamaVedaSanhitaWithSayanabhashyaVolume4SatyavrataSamasrami1877bis_201803/page/n37) कौथुमभाष्ये। कविः। जगती। सोमः।])+++
 
+
 ४ ४ १ ०५ ०१  
 +++(पापभ्यो)+++ तर॑त्+++(=तारयन्)+++ स म॒न्दी+++(=हर्षकरः [सोमः])+++ धा॑वति  
 धारा सुतस्यान्धसः  ।  
@@ -677,10 +681,9 @@ Om. Peace, peace, peace. (1)
 ### साम १
 - पारम्परिकगानमूलम् - [२०१५](https://archive.org/stream/sAmaveda-jaiminIya-paravastu-paramparA-docs/UDAKA%20SAANTHI%20SAAMAANI#page/n2/mode/1up&sa=D&ust=1542425956390000)।]
 
-<div caption="रामानुजार्यः 1974 " class="audioEmbed" src="https://archive
+<div class="audioEmbed"  caption="रामानुजार्यः 1974 " src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-rAmAnuja/tarat-sa-mandI.mp3"></div>
-
-<div caption="गोपालार्यः 2015  " class="audioEmbed" src="https://archive
+<div class="audioEmbed"  caption="गोपालार्यः 2015  " src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-gopAla-2015/tarat-sa-mandI.mp3"></div>
 
 ओं,  
@@ -711,11 +714,11 @@ Om. Peace, peace, peace. (1)
 
 ### साम १
 
-<div caption="रामानुजार्यः 1974 " class="audioEmbed" src="https://archive
+<div class="audioEmbed"  caption="रामानुजार्यः 1974 " src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-rAmAnuja/eto-nvindram-1.mp3"></div>
-
-<div caption="गोपालार्यः 2015  " class="audioEmbed" src="https://archive
+<div class="audioEmbed"  caption="गोपालार्यः 2015  " src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-gopAla-2015/eto-nvindram-1.mp3"></div>
+
 
 ए,+++([])+++ऎतोओ, न्विंद्रं+++(२)+++ स्तावाअ,माअअ ।  
 शु+++([])+++द्धं शुद्धे,,ना सा,आम्ना।  
@@ -725,10 +728,9 @@ Om. Peace, peace, peace. (1)
 
 ### साम २
 
-<div caption="रामानुजार्यः 1974 " class="audioEmbed" src="https://archive
+<div class="audioEmbed"  caption="रामानुजार्यः 1974 " src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-rAmAnuja/eto-nvindram-2.mp3"></div>
-
-<div caption="गोपालार्यः 2015  " class="audioEmbed" src="https://archive
+<div class="audioEmbed"  caption="गोपालार्यः 2015  " src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-gopAla-2015/eto-nvindram-2.mp3"></div>
 
 ए+++([])+++तो,ओ, न्विंद्रं स्तवाम्मअ।  
@@ -750,27 +752,29 @@ Om. Peace, peace, peace. (1)
 <details open><summary><h2>सोमं राजानं …{Loading}…</h2></summary>
 
 ### ऋक्
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_sAma/kauthumam/saMhitA/vishvAsa-prastutiH/1_pUrvArchikaH/1/2/37_0091_somaM_rAjAnam.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_sAma/kauthumam/saMhitA/vishvAsa-prastutiH/1_pUrvArchikaH/1/2/37_0091_somaM_rAjAnam.md">
+<details open><summary><h6>37_0091 सोमं राजानम् ...{Loading}...</h6></summary>
 
 सो꣢म꣣ꣳ रा꣡जा꣢नं꣣ व꣡रु꣢णम꣣ग्नि꣢म꣣न्वा꣡र꣢भामहे । आ꣣दित्यं꣢꣫ विष्णु꣣ꣳ सू꣡र्यं꣢ ब्र꣣ह्मा꣡णं꣢ च꣣ बृ꣢ह꣣स्प꣡ति꣢म् ॥ 37:0091 ॥
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-शाकल-प्रस्तुतिः" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/141/03_somaM_rAjAnamavase_agniM.md">
-<details open><summary><h9>विश्वास-शाकल-प्रस्तुतिः …{Loading}…</h9></summary>
+<div class="js_include" newlevelforh1="3" title="विश्वास-शाकल-प्रस्तुतिः" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/141/03_somaM_rAjAnamavase_agniM.md">
+<details open><summary><h7>विश्वास-शाकल-प्रस्तुतिः ...{Loading}...</h7></summary>
 
-सो᳓मं रा᳓जानम् अ᳓वसे  
-अग्निं᳓ गीर्भि᳓र् हवामहे  
-आदित्या᳓न् वि᳓ष्णुं सू᳓रियम्  
-ब्रह्मा᳓णं च बृ᳓हस्प᳓तिम्
+
+सोमं॒ राजा॑न॒मव॑से॒ऽग्निं गी॒र्भिर्ह॑वामहे ।  
+आ॒दि॒त्यान्विष्णुं॒ सूर्यं॑ ब्र॒ह्माणं॑ च॒ बृह॒स्पति॑म् ॥
+
 </details>
 </div>
+</details>
 </div>  
   
 
 ### साम
 
+
 <div caption="रामानुजार्यः 1974 " class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-rAmAnuja/somaM-rAjAnam.mp3"></div>
-
 <div caption="गोपालार्यः 2015  " class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-gopAla-2015/somaM-rAjAnam.mp3"></div>
 
@@ -795,31 +799,32 @@ Om. Peace, peace, peace. (1)
 
 #### ऋक्
 
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/vishvAsa-prastutiH/13/03_brahma_jajnAnam.md">
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/vishvAsa-prastutiH/13/03_brahma_jajnAnam.md">
+<details open><summary><h6>०३ ब्रह्म जज्ञानम् ...{Loading}...</h6></summary>
+
 ब्र᳓ह्म +++(=मन्त्रः ([सौरमण्डलयज्ञे]))+++ जज्ञानं᳓ +++(=उत्पन्नम्)+++ प्रथमं᳓ पुर᳓स्ताद्  
 वि᳓ सीमत᳓स् सुरु᳓चो वेन᳓ **आवः** ।  
 स᳓ बुध्न्या᳙ +++(=मूले भवः ([खस्य सूर्यः]))+++ उपमा᳓ अस्य **विष्ठाः᳓** +++(=विस्थितः)+++,  
 सत᳓श्च यो᳓निम् +++(सूर्यम्)+++ अ᳓सतश्च **वि᳓वः** +++(=विवृतवान्)+++  ।
+
+</details>
 </div>  
+
+
 
 ### साम १
 
 - पारम्परिक-गान-मूलम् [अत्र](https://archive.org/stream/sAmaveda-jaiminIya-paravastu-paramparA-docs/UDAKA%20SAANTHI%20SAAMAANI%23mode/1up&sa=D&ust=1542425956412000)।
 <div caption="रामानुजार्यः 1974 " class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-rAmAnuja/brahma-jajJNAnam-1.mp3"></div>
-
 <div caption="गोपालार्यः 2015  " class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-gopAla-2015/brahma-jajJNAnam-1.mp3"></div>
-
 <div caption="गोपाल-विश्वासयोर् अनुवचनम् 2018 1x" class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-anuvachanam-gopAla-vishvAsa-2018/brahma-jajJNAnam-1.mp3"></div>
-
 <div caption="गोपाल-विश्वासयोर् अनुवचनम् 2018 1.5x" class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-anuvachanam-gopAla-vishvAsa-2018-150p-speed/brahma-jajJNAnam-1.mp3"></div>
-
 <div caption="गोपालपवनयोर् अनुवचनम् 2015 1x" class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-anuvachanam-gopAla-pavana-2015/brahma-jajJNAnam-1.mp3"></div>
-
 <div caption="गोपालपवनयोर् अनुवचनम् 2015 1.5x" class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-anuvachanam-gopAla-pavana-2015-150p-speed/brahma-jajJNAnam-1.mp3"></div>
 
@@ -844,19 +849,14 @@ Om. Peace, peace, peace. (1)
 ### साम २
 <div caption="रामानुजार्यः 1974 " class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-rAmAnuja/brahma-jajJNAnam-2.mp3"></div>
-
 <div caption="गोपालार्यः 2015  " class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-gopAla-2015/brahma-jajJNAnam-2.mp3"></div>
-
 <div caption="गोपाल-विश्वासयोर् अनुवचनम् 2018 1x" class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-anuvachanam-gopAla-vishvAsa-2018/brahma-jajJNAnam-2.mp3"></div>
-
 <div caption="गोपाल-विश्वासयोर् अनुवचनम् 2018 1.5x" class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-anuvachanam-gopAla-vishvAsa-2018-150p-speed/brahma-jajJNAnam-2.mp3"></div>
-
 <div caption="गोपालपवनयोर् अनुवचनम् 2015 1x" class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-anuvachanam-gopAla-pavana-2015/brahma-jajJNAnam-2.mp3"></div>
-
 <div caption="गोपालपवनयोर् अनुवचनम् 2015 1.5x" class="audioEmbed" src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-anuvachanam-gopAla-pavana-2015-150p-speed/brahma-jajJNAnam-2.mp3"></div>
 
@@ -888,11 +888,12 @@ Om. Peace, peace, peace. (1)
 
 ### साम १
 
-<div caption="रामानुजार्यः 1974 " class="audioEmbed" src="https://archive
-.org/download/jaiminIya-sAma-gAna-paravastu-tradition-rAmAnuja/pavitran-te-1.mp3"></div>
 
-<div caption="गोपालार्यः 2015  " class="audioEmbed" src="https://archive
+<div class="audioEmbed"  caption="रामानुजार्यः 1974 " src="https://archive
+.org/download/jaiminIya-sAma-gAna-paravastu-tradition-rAmAnuja/pavitran-te-1.mp3"></div>
+<div class="audioEmbed"  caption="गोपालार्यः 2015  " src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-gopAla-2015/pavitran-te-1.mp3"></div>
+
 
 अर्कपुष्पाद्यं ।  
 प+++([])+++: वित्रंते, ऎवितातं, ब्रह्मणस्पते, ऎ ।  
@@ -901,10 +902,9 @@ Om. Peace, peace, peace. (1)
 
 ### साम २
 
-<div caption="रामानुजार्यः 1974 " class="audioEmbed" src="https://archive
+<div class="audioEmbed"  caption="रामानुजार्यः 1974 " src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-rAmAnuja/pavitran-te-2.mp3"></div>
-
-<div caption="गोपालार्यः 2015  " class="audioEmbed" src="https://archive
+<div class="audioEmbed"  caption="गोपालार्यः 2015  " src="https://archive
 .org/download/jaiminIya-sAma-gAna-paravastu-tradition-gopAla-2015/pavitran-te-2.mp3"></div>
 
 अर्कपुष्पोत्तरं । प+++([])+++: वित्रंते, ऎवितातं, ब्रह्मणस्पते, ऎ । हु+++([])+++वाइ । औ+++([])+++होवा+++([])+++अ । प्र+++([])+++: भुर्गात्राणि, पर्ये, एषि, विश्वताः । हुवा+++([])+++इ । औ+++([])+++होवा+++([])+++अ । अ+++([])+++तप्ततनूर्नतादा,+++([])+++अमोश्नुते,ए ।
