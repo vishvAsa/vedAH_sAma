@@ -26,6 +26,13 @@ Publisher.
 ## प्रथमः खण्डः
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/1/AKP/?u=KP_C01_I01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+‘केनेषितम्’ इत्याद्योपनिषत्परब्रह्मविषया वक्तव्येति नवमस्याध्यायस्यारम्भः । प्रागेतस्मात्कर्माण्यशेषतः परिसमापितानि, समस्तकर्माश्रयभूतस्य च प्राणस्योपासनान्युक्तानि, कर्माङ्गसामविषयाणि च । अनन्तरं च गायत्रसामविषयं दर्शनं वंशान्तमुक्तं कार्यम् । सर्वमेतद्यथोक्तं कर्म च ज्ञानं च सम्यगनुष्ठितं निष्कामस्य मुमुक्षोः सत्त्वशुद्ध्यर्थं भवति । सकामस्य तु ज्ञानरहितस्य केवलानि श्रौतानि स्मार्तानि च कर्माणि दक्षिणमार्गप्रतिपत्तये पुनरावृत्तये च भवन्ति । स्वाभाविक्या त्वशास्त्रीयया प्रवृत्त्या पश्वादिस्थावरान्ता अधोगतिः स्यात् । ‘अथैतयोः पथोर्न कतरेणचन तानीमानि क्षुद्राण्यसकृदावर्तीनि भूतानि भवन्ति जायस्व म्रियस्वेत्येतत्तृतीयं स्थानम्’(छा. उ. ५ । १० । ८) इति श्रुतेः ; ‘प्रजा ह तिस्रोऽत्यायमीयुः’(ऐ. आ. २ । १ । १) , इति च मन्त्रवर्णात् । विशुद्धसत्त्वस्य तु निष्कामस्यैव बाह्यादनित्यात्साध्यसाधनसम्बन्धादिहकृतात्पूर्वकृताद्वा संस्कारविशेषोद्भवाद्विरक्तस्य प्रत्यगात्मविषया जिज्ञासा प्रवर्तते । तदेतद्वस्तु प्रश्नप्रतिवचनलक्षणया श्रुत्या प्रदर्श्यते ‘केनेषितम्’ इत्याद्यया । काठके चोक्तम् ‘पराञ्चि खानि व्यतृणत्स्वयम्भूस्तस्मात्पराङ् पश्यति नान्तरात्मन् । कश्चिद्धीरः प्रत्यगात्मानमैक्षदावृत्तचक्षुरमृतत्वमिच्छन्’(क. उ. २ । १ । १) इत्यादि । ‘परीक्ष्य लोकान्कर्मचितान्ब्राह्मणो निर्वेदमायान्नास्त्यकृतः कृतेन । तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत्समित्पाणिः श्रोत्रियं ब्रह्मनिष्ठम्’(मु. उ. १ । २ । १२) इत्याद्याथर्वणे च । एवं हि विरक्तस्य प्रत्यगात्मविषयं विज्ञानं श्रोतुं मन्तुं विज्ञातुं च सामर्थ्यमुपपद्यते, नान्यथा । एतस्माच्च प्रत्यगात्मब्रह्मविज्ञानात्संसारबीजमज्ञानं कामकर्मप्रवृत्तिकारणमशेषतो निवर्तते, ‘तत्र को मोहः कः शोक एकत्वमनुपश्यतः’(ई. उ. ७) इति मन्त्रवर्णात् , ‘तरति शोकमात्मवित्’(छा. उ. ७ । १ । ३) ‘भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः । क्षीयन्ते चास्य कर्माणि तस्मिन्दृष्टे परावरे’(मु. उ. २ । २ । ९) इत्यादिश्रुतिभ्यश्च । कर्मसहितादपि ज्ञानादेतत्सिध्यतीति चेत् , न ; वाजसनेयके तस्यान्यकारणत्ववचनात् । ‘जाया मे स्यात्’(बृ. उ. १ । ४ । १७) इति प्रस्तुत्य ‘पुत्रेणायं लोको जय्यो नान्येन कर्मणा, कर्मणा पितृलोको विद्यया देवलोकः’(बृ. उ. १ । ५ । १६) इत्यात्मनोऽन्यस्य लोकत्रयस्य कारणत्वमुक्तं वाजसनेयके । तत्रैव च पारिव्राज्यविधाने हेतुरुक्तः ‘किं प्रजया करिष्यामो येषां नोऽयमात्मायं लोकः’(बृ. उ. ४ । ४ । २२) इति । तत्रायं हेत्वर्थः — प्रजाकर्मतत्संयुक्तविद्याभिर्मनुष्यपितृदेवलोकत्रयसाधनैरनात्मलोकप्रतिपत्तिकारणैः किं करिष्यामः । न चास्माकं लोकत्रयमनित्यं साधनसाध्यमिष्टम् , येषामस्माकं स्वाभाविकोऽजोऽजरोऽमृतोऽभयो न वर्धते कर्मणा नो कनीयान्नित्यश्च लोक इष्टः । स च नित्यत्वान्नाविद्यानिवृत्तिव्यतिरेकेणान्यसाधननिष्पाद्यः । तस्मात्प्रत्यगात्मब्रह्मविज्ञानपूर्वकः सर्वैषणासंन्यास एव कर्तव्य इति । कर्मसहभावित्वविरोधाच्च प्रत्यगात्मब्रह्मविज्ञानस्य । न ह्युपात्तकारकफलभेदविज्ञानेन कर्मणा प्रत्यस्तमितसर्वभेददर्शनस्य प्रत्यगात्मब्रह्मविषयस्य सहभावित्वमुपपद्यते, वस्तुप्राधान्ये सति अपुरुषतन्त्रत्वाद्ब्रह्मविज्ञानस्य । तस्माद्दृष्टादृष्टेभ्यो बाह्यसाधनसाध्येभ्यो विरक्तस्य प्रत्यगात्मविषया ब्रह्मजिज्ञासेयम् ‘केनेषितम्’ इत्यादिश्रुत्या प्रदर्श्यते । शिष्याचार्यप्रश्नप्रतिवचनरूपेण कथनं तु सूक्ष्मवस्तुविषयत्वात्सुखप्रतिपत्तिकारणं भवति । केवलतर्कागम्यत्वं च दर्शितं भवति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Introduction: Since the Upaniṣad commencing with Keneṣitam and revealing the supreme Brahman has to be spoken of, the ninth chapterfootnote{The Kena Upaniṣad forms part of the Upaniṣad Brāhmaṇa of the Talavakāra branch of the Sāma-Veda.} begins. Earlier than this, rites have been exhaustively dealt with, and the (different) meditations on the vital force as the basis of rites, as also the meditations on the (various) Sāmas,footnote{A Sāma song is divided into parts—five or seven. This Sāma as also each of its parts has to be thought of variously. For such meditation see Ch. I and II.} forming parts of rites, have been spoken of. After that is stated the meditation on the Gāyatra Sāma, (thought of as the vital force), which ends with a succession of teachers and pupils and which relates to effects of action. If all these rites and meditations, as enjoined, are properly observed, they become the cause for the purification of the mind of one who is free from desires and longs for emancipation. But in the case of one who cherishes desires and has no enlightenment (i.e. meditation on or knowledge of gods), the rites by themselves, as enjoined in the Vedas and the Smṛtis, become the cause for the attainment of the Southern Path and for return to this world. But through activity prompted by natural impulses that are repugnant to the scriptures, there will be degradation into lower beings ranging from beasts to the motionless ones (trees etc.), in accordance with the Vedic text: “(If one does not perform rites or meditation), then one does not proceed by either of these Paths (Northern or Southern). They become these little creatures (mosquitoes etc.) that are constantly subject to birth and death following the (divine) order ‘Be born and die.’ This is the third state” (Ch. V. x. 8); and in accordance with the words of the other Vedic text: “Three kinds of beingsfootnote{Born from the womb, egg, or earth.} followed a course that deviates (from these Northern and Southern Paths)”footnote{And thereby they tread a path of sorrow.} (Ai. Ā. II. i. 1.4). The longing for the knowledge of the indwelling Self arises only in that desireless man of pure mind who has renounced all transitory, external means and ends by virtue of the emergence of a special kind of tendency (in his mind) created by works done in this life or in previous ones. This fact is being shown in the form of questions and answers by the Vedic text beginning with Keneṣitam. In the Kaṭha Upaniṣad, too, it is said, “The self-existent Lord destroyed the outgoing senses; therefore one sees the outer things and not the Self within. A rare discriminating man, who desired immortality, turned his eyes away and then saw the indwelling Self” (Ka. II. i. 1) etc. And in the (Muṇḍaka) Upaniṣad of the Atharva-Veda it is said, “Having examined the worlds attainable by work thus: ‘The unproduced (everlasting emancipation) is not to be produced by work’, the Brāhmaṇa should resort to renunciation. In order to know that fully, he must approach, with sacrificial faggots in hand, a teacher who is versed in the Vedas and is established in Brahman” (Mu. I. ii. 12). In this way alone, does a man of detachment acquire the competence to hear, meditate on, and realise the knowledge of the indwelling Self, and not otherwise. Besides, as a result of this realisation of the indwelling Self as Brahman, there comes the total cessation of ignorance which is the seed of bondage and the cause of the emergence of desire and activity, in accordance with the verse: "What sorrow and what delusion can there be for that seer of oneness?" (Īś. 7); and also in accordance with the Vedic texts: "The knower of the Self transcends sorrow" (Ch. VII. 1.3); "When the One that is both cause and effect is seen, the knots of the heart of the (seer) are cut, all (his) doubts are resolved, and all karma is consumed" (Mu. II. ii. 8). etc.
@@ -118,10 +125,9 @@ Om Peace! Peace!! Peace!!!
 2. May my limbs, speech, prana, eye, ear, strength and all my senses grow vigorous. All (everything) is the Brahman of the Upanishads. May I never deny the Brahman. May the Brahman never spurn me. May there he no denial of the Brahman. May there he no spurning by the Brahman. Let all the virtues recited by the Upanishads repose in me delighting in the Atman; may they in me repose!
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 ‘केनेषितम्’ इत्याद्योपनिषत्परब्रह्मविषया वक्तव्येति नवमस्याध्यायस्यारम्भः । प्रागेतस्मात्कर्माण्यशेषतः परिसमापितानि, समस्तकर्माश्रयभूतस्य च प्राणस्योपासनान्युक्तानि, कर्माङ्गसामविषयाणि च । अनन्तरं च गायत्रसामविषयं दर्शनं वंशान्तमुक्तं कार्यम् । सर्वमेतद्यथोक्तं कर्म च ज्ञानं च सम्यगनुष्ठितं निष्कामस्य मुमुक्षोः सत्त्वशुद्ध्यर्थं भवति । सकामस्य तु ज्ञानरहितस्य केवलानि श्रौतानि स्मार्तानि च कर्माणि दक्षिणमार्गप्रतिपत्तये पुनरावृत्तये च भवन्ति । स्वाभाविक्या त्वशास्त्रीयया प्रवृत्त्या पश्वादिस्थावरान्ता अधोगतिः स्यात् । ‘अथैतयोः पथोर्न कतरेणचन तानीमानि क्षुद्राण्यसकृदावर्तीनि भूतानि भवन्ति जायस्व म्रियस्वेत्येतत्तृतीयं स्थानम्’(छा. उ. ५ । १० । ८) इति श्रुतेः ; ‘प्रजा ह तिस्रोऽत्यायमीयुः’(ऐ. आ. २ । १ । १) , इति च मन्त्रवर्णात् । विशुद्धसत्त्वस्य तु निष्कामस्यैव बाह्यादनित्यात्साध्यसाधनसम्बन्धादिहकृतात्पूर्वकृताद्वा संस्कारविशेषोद्भवाद्विरक्तस्य प्रत्यगात्मविषया जिज्ञासा प्रवर्तते । तदेतद्वस्तु प्रश्नप्रतिवचनलक्षणया श्रुत्या प्रदर्श्यते ‘केनेषितम्’ इत्याद्यया । काठके चोक्तम् ‘पराञ्चि खानि व्यतृणत्स्वयम्भूस्तस्मात्पराङ् पश्यति नान्तरात्मन् । कश्चिद्धीरः प्रत्यगात्मानमैक्षदावृत्तचक्षुरमृतत्वमिच्छन्’(क. उ. २ । १ । १) इत्यादि । ‘परीक्ष्य लोकान्कर्मचितान्ब्राह्मणो निर्वेदमायान्नास्त्यकृतः कृतेन । तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत्समित्पाणिः श्रोत्रियं ब्रह्मनिष्ठम्’(मु. उ. १ । २ । १२) इत्याद्याथर्वणे च । एवं हि विरक्तस्य प्रत्यगात्मविषयं विज्ञानं श्रोतुं मन्तुं विज्ञातुं च सामर्थ्यमुपपद्यते, नान्यथा । एतस्माच्च प्रत्यगात्मब्रह्मविज्ञानात्संसारबीजमज्ञानं कामकर्मप्रवृत्तिकारणमशेषतो निवर्तते, ‘तत्र को मोहः कः शोक एकत्वमनुपश्यतः’(ई. उ. ७) इति मन्त्रवर्णात् , ‘तरति शोकमात्मवित्’(छा. उ. ७ । १ । ३) ‘भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः । क्षीयन्ते चास्य कर्माणि तस्मिन्दृष्टे परावरे’(मु. उ. २ । २ । ९) इत्यादिश्रुतिभ्यश्च । कर्मसहितादपि ज्ञानादेतत्सिध्यतीति चेत् , न ; वाजसनेयके तस्यान्यकारणत्ववचनात् । ‘जाया मे स्यात्’(बृ. उ. १ । ४ । १७) इति प्रस्तुत्य ‘पुत्रेणायं लोको जय्यो नान्येन कर्मणा, कर्मणा पितृलोको विद्यया देवलोकः’(बृ. उ. १ । ५ । १६) इत्यात्मनोऽन्यस्य लोकत्रयस्य कारणत्वमुक्तं वाजसनेयके । तत्रैव च पारिव्राज्यविधाने हेतुरुक्तः ‘किं प्रजया करिष्यामो येषां नोऽयमात्मायं लोकः’(बृ. उ. ४ । ४ । २२) इति । तत्रायं हेत्वर्थः — प्रजाकर्मतत्संयुक्तविद्याभिर्मनुष्यपितृदेवलोकत्रयसाधनैरनात्मलोकप्रतिपत्तिकारणैः किं करिष्यामः । न चास्माकं लोकत्रयमनित्यं साधनसाध्यमिष्टम् , येषामस्माकं स्वाभाविकोऽजोऽजरोऽमृतोऽभयो न वर्धते कर्मणा नो कनीयान्नित्यश्च लोक इष्टः । स च नित्यत्वान्नाविद्यानिवृत्तिव्यतिरेकेणान्यसाधननिष्पाद्यः । तस्मात्प्रत्यगात्मब्रह्मविज्ञानपूर्वकः सर्वैषणासंन्यास एव कर्तव्य इति । कर्मसहभावित्वविरोधाच्च प्रत्यगात्मब्रह्मविज्ञानस्य । न ह्युपात्तकारकफलभेदविज्ञानेन कर्मणा प्रत्यस्तमितसर्वभेददर्शनस्य प्रत्यगात्मब्रह्मविषयस्य सहभावित्वमुपपद्यते, वस्तुप्राधान्ये सति अपुरुषतन्त्रत्वाद्ब्रह्मविज्ञानस्य । तस्माद्दृष्टादृष्टेभ्यो बाह्यसाधनसाध्येभ्यो विरक्तस्य प्रत्यगात्मविषया ब्रह्मजिज्ञासेयम् ‘केनेषितम्’ इत्यादिश्रुत्या प्रदर्श्यते । शिष्याचार्यप्रश्नप्रतिवचनरूपेण कथनं तु सूक्ष्मवस्तुविषयत्वात्सुखप्रतिपत्तिकारणं भवति । केवलतर्कागम्यत्वं च दर्शितं भवति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यच्छ्रोत्रादेरधिष्ठानं चक्षुर्वागाद्यगोचरम् ।</summary>
@@ -317,8 +323,18 @@ Om Peace! Peace!! Peace!!!
 आपनेया प्रापणीया हन्तव्या वा न भवतीत्यर्थः । साधिष्ठं शोभनतमं फलं प्रापयतीत्यर्थः ।
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/1/AKP/?u=KP_C01_V01_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+केनेषितं पतति प्रेषितं मनः केन प्राणः प्रथमः प्रैति युक्तः ।
+केनेषितां वाचमिमां वदन्ति चक्षुःश्रोत्रं क उ देवो युनक्ति ॥ १ ॥
+‘नैषा तर्केण मतिरापनेया’(क. उ. १ । २ । ९) इति श्रुतेश्च । ‘आचार्यवान्पुरुषो वेद’(छा. उ. ६ । १४ । २) ‘आचार्याद्धैव विद्या विदिता साधिष्ठं प्रापदिति’(छा. उ. ४ । ९ । ३) ‘तद्विद्धि प्रणिपातेन’(भ. गी. ४ । ३४) इत्यादिश्रुतिस्मृतिनियमाच्च कश्चिद्गुरुं ब्रह्मनिष्ठं विधिवदुपेत्य प्रत्यगात्मविषयादन्यत्र शरणमपश्यन्नभयं नित्यं शिवमचलमिच्छन्पप्रच्छेति कल्प्यते — केनेषितमित्यादि । केन इषितं केन कर्त्रा इषितम् इष्टमभिप्रेतं सत् मनः पतति गच्छति स्वविषयं प्रतीति सम्बध्यते । इषेराभीक्ष्ण्यार्थस्य गत्यर्थस्य चेहासम्भवादिच्छार्थस्यैवैतद्रूपमिति गम्यते । इषितमिति इट्प्रयोगस्तु च्छान्दसः । तस्यैव प्रपूर्वस्य नियोगार्थे प्रेषितमित्येतत् । तत्र प्रेषितमित्येवोक्ते प्रेषयितृप्रेषणविशेषविषयाकाङ्क्षा स्यात् — केन प्रेषयितृविशेषेण, कीदृशं वा प्रेषणमिति । इषितमिति तु विशेषणे सति तदुभयं निवर्तते, कस्येच्छामात्रेण प्रेषितमित्यर्थविशेषनिर्धारणात् । यद्येषोऽर्थोऽभिप्रेतः स्यात् , केनेषितमित्येतावतैव सिद्धत्वात्प्रेषितमिति न वक्तव्यम् । अपि च शब्दाधिक्यादर्थाधिक्यं युक्तमिति इच्छया कर्मणा वाचा वा केन प्रेषितमित्यर्थविशेषोऽवगन्तुं युक्तः । न, प्रश्नसामर्थ्यात् ; देहादिसङ्घातादनित्यात्कर्मकार्याद्विरक्तः अतोऽन्यत्कूटस्थं नित्यं वस्तु बुभुत्समानः पृच्छतीति सामर्थ्यादुपपद्यते । इतरथा इच्छावाक्कर्मभिर्देहादिसङ्घातस्य प्रेरयितृत्वं प्रसिद्धमिति प्रश्नोऽनर्थक एव स्यात् । एवमपि प्रेषितशब्दस्यार्थो न प्रदर्शित एव । न ; संशयवतोऽयं प्रश्न इति प्रेषितशब्दस्यार्थविशेष उपपद्यते । किं यथाप्रसिद्धमेव कार्यकरणसङ्घातस्य प्रेषयितृत्वम् , किं वा सङ्घातव्यतिरिक्तस्य स्वतन्त्रस्येच्छामात्रेणैव मनआदिप्रेषयितृत्वम् , इत्यस्यार्थस्य प्रदर्शनार्थं केनेषितं पतति प्रेषितं मन इति विशेषणद्वयमुपपद्यते । ननु स्वतन्त्रं मनः स्वविषये स्वयं पततीति प्रसिद्धम् ; तत्र कथं प्रश्न उपपद्यते इति, उच्यते — यदि स्वतन्त्रं मनः प्रवृत्तिनिवृत्तिविषये स्यात् , तर्हि सर्वस्यानिष्टचिन्तनं न स्यात् । अनर्थं च जानन्सङ्कल्पयति । अभ्यग्रदुःखे च कार्ये वार्यमाणमपि प्रवर्तत एव मनः । तस्माद्युक्त एव केनेषितमित्यादिप्रश्नः । केन प्राणः युक्तः नियुक्तः प्रेरितः सन् प्रैति गच्छति स्वव्यापारं प्रति । प्रथम इति प्राणविशेषणं स्यात् , तत्पूर्वकत्वात्सर्वेन्द्रियप्रवृत्तीनाम् । केन इषितां वाचम् इमां शब्दलक्षणां वदन्ति लौकिकाः । तथा चक्षुः श्रोत्रं च स्वे स्वे विषये क उ देवः द्योतनवान् युनक्ति नियुङ्क्ते प्रेरयति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Kena, by what agent; being iṣitam, willed, directed; manaḥ, the mind; patati, goes, goes towards its own object—this is the construction. Since the root iṣ cannot be taken here to imply either repetition or going,footnote{"Since the intention here is not to make the mind an object of the concept of either repeated occurrence or going, and since the desire is for knowing some special director of the mind."—A.G.} it must be understood that the present form of the root is in its sense of desiring. The form in which the suffix it is used in the word iṣitam is a Vedic licence.footnote{The correct form should have been "eṣitam."—A.G.} Preṣitam is a form of the same root, with pra prefixed to it, in the sense of directing. If the word preṣitam alone were used (without iṣitam) there would arise such an inquiry about the particular kind of director and the direction as: "By what particular director? And how is the direction?" But the attribute iṣitam being there, both the questions are set at rest, because thereby is ascertained a special meaning, viz "directed (preṣitam) through whose mere will?"footnote{"By mere presence that involves no effort."—A.G.}
@@ -352,12 +368,11 @@ Com.—‘Kena,’ ‘by what agent ‘Ishitam,’ ‘desired or directed.’ �
 By whom directed does Prana go, i.e., about its own business? Prathama is an appropriate adjective of Prana, as the activity of all the sensory organs presupposes it. By whom prompted is the speech which men in the world make use of? And what Intelligence directs the eye and the ear towards their respective objects?
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 केनेषितं पतति प्रेषितं मनः केन प्राणः प्रथमः प्रैति युक्तः ।
 केनेषितां वाचमिमां वदन्ति चक्षुःश्रोत्रं क उ देवो युनक्ति ॥ १ ॥
 ‘नैषा तर्केण मतिरापनेया’(क. उ. १ । २ । ९) इति श्रुतेश्च । ‘आचार्यवान्पुरुषो वेद’(छा. उ. ६ । १४ । २) ‘आचार्याद्धैव विद्या विदिता साधिष्ठं प्रापदिति’(छा. उ. ४ । ९ । ३) ‘तद्विद्धि प्रणिपातेन’(भ. गी. ४ । ३४) इत्यादिश्रुतिस्मृतिनियमाच्च कश्चिद्गुरुं ब्रह्मनिष्ठं विधिवदुपेत्य प्रत्यगात्मविषयादन्यत्र शरणमपश्यन्नभयं नित्यं शिवमचलमिच्छन्पप्रच्छेति कल्प्यते — केनेषितमित्यादि । केन इषितं केन कर्त्रा इषितम् इष्टमभिप्रेतं सत् मनः पतति गच्छति स्वविषयं प्रतीति सम्बध्यते । इषेराभीक्ष्ण्यार्थस्य गत्यर्थस्य चेहासम्भवादिच्छार्थस्यैवैतद्रूपमिति गम्यते । इषितमिति इट्प्रयोगस्तु च्छान्दसः । तस्यैव प्रपूर्वस्य नियोगार्थे प्रेषितमित्येतत् । तत्र प्रेषितमित्येवोक्ते प्रेषयितृप्रेषणविशेषविषयाकाङ्क्षा स्यात् — केन प्रेषयितृविशेषेण, कीदृशं वा प्रेषणमिति । इषितमिति तु विशेषणे सति तदुभयं निवर्तते, कस्येच्छामात्रेण प्रेषितमित्यर्थविशेषनिर्धारणात् । यद्येषोऽर्थोऽभिप्रेतः स्यात् , केनेषितमित्येतावतैव सिद्धत्वात्प्रेषितमिति न वक्तव्यम् । अपि च शब्दाधिक्यादर्थाधिक्यं युक्तमिति इच्छया कर्मणा वाचा वा केन प्रेषितमित्यर्थविशेषोऽवगन्तुं युक्तः । न, प्रश्नसामर्थ्यात् ; देहादिसङ्घातादनित्यात्कर्मकार्याद्विरक्तः अतोऽन्यत्कूटस्थं नित्यं वस्तु बुभुत्समानः पृच्छतीति सामर्थ्यादुपपद्यते । इतरथा इच्छावाक्कर्मभिर्देहादिसङ्घातस्य प्रेरयितृत्वं प्रसिद्धमिति प्रश्नोऽनर्थक एव स्यात् । एवमपि प्रेषितशब्दस्यार्थो न प्रदर्शित एव । न ; संशयवतोऽयं प्रश्न इति प्रेषितशब्दस्यार्थविशेष उपपद्यते । किं यथाप्रसिद्धमेव कार्यकरणसङ्घातस्य प्रेषयितृत्वम् , किं वा सङ्घातव्यतिरिक्तस्य स्वतन्त्रस्येच्छामात्रेणैव मनआदिप्रेषयितृत्वम् , इत्यस्यार्थस्य प्रदर्शनार्थं केनेषितं पतति प्रेषितं मन इति विशेषणद्वयमुपपद्यते । ननु स्वतन्त्रं मनः स्वविषये स्वयं पततीति प्रसिद्धम् ; तत्र कथं प्रश्न उपपद्यते इति, उच्यते — यदि स्वतन्त्रं मनः प्रवृत्तिनिवृत्तिविषये स्यात् , तर्हि सर्वस्यानिष्टचिन्तनं न स्यात् । अनर्थं च जानन्सङ्कल्पयति । अभ्यग्रदुःखे च कार्ये वार्यमाणमपि प्रवर्तत एव मनः । तस्माद्युक्त एव केनेषितमित्यादिप्रश्नः । केन प्राणः युक्तः नियुक्तः प्रेरितः सन् प्रैति गच्छति स्वव्यापारं प्रति । प्रथम इति प्राणविशेषणं स्यात् , तत्पूर्वकत्वात्सर्वेन्द्रियप्रवृत्तीनाम् । केन इषितां वाचम् इमां शब्दलक्षणां वदन्ति लौकिकाः । तथा चक्षुः श्रोत्रं च स्वे स्वे विषये क उ देवः द्योतनवान् युनक्ति नियुङ्क्ते प्रेरयति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - इषेरिति ।</summary>
@@ -411,8 +426,18 @@ By whom directed does Prana go, i.e., about its own business? Prathama is an app
 अद्यतनीनदुःखे द्यूतादिकार्ये ॥ १ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/1/AKP/?u=KP_C01_V02_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचं स उ प्राणस्य प्राणः ।
+चक्षुषश्चक्षुरतिमुच्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥ २ ॥
+एवं पृष्टवते योग्यायाह गुरुः । शृणु यत् त्वं पृच्छसि, मनआदिकरणजातस्य को देवः स्वविषयं प्रति प्रेरयिता कथं वा प्रेरयतीति । श्रोत्रस्य श्रोत्रं शृणोत्यनेनेति श्रोत्रम् , शब्दस्य श्रवणं प्रति करणं शब्दाभिव्यञ्जकं श्रोत्रमिन्द्रियम् , तस्य श्रोत्रं सः यस्त्वया पृष्टः ‘चक्षुःश्रोत्रं क उ देवो युनक्ति’(के. उ. १ । १) इति । असावेवंविशिष्टः श्रोत्रादीनि नियुङ्क्त इति वक्तव्ये, नन्वेतदननुरूपं प्रतिवचनं श्रोत्रस्य श्रोत्रमिति । नैष दोषः, तस्यान्यथा विशेषानवगमात् । यदि हि श्रोत्रादिव्यापारव्यतिरिक्तेन स्वव्यापारेण विशिष्टः श्रोत्रादिनियोक्ता अवगम्येत दात्रादिप्रयोक्तृवत् , तदेदमननुरूपं प्रतिवचनं स्यात् । न त्विह श्रोत्रादीनां प्रयोक्ता स्वव्यापारविशिष्टो लवित्रादिवदधिगम्यते । श्रोत्रादीनामेव तु संहतानां व्यापारेणालोचनसङ्कल्पाध्यवसायलक्षणेन फलावसानलिङ्गेनावगम्यते — अस्ति हि श्रोत्रादिभिरसंहतः, यत्प्रयोजनप्रयुक्तः श्रोत्रादिकलापः गृहादिवदिति । संहतानां परार्थत्वादवगम्यते श्रोत्रादीनां प्रयोक्ता । तस्मादनुरूपमेवेदं प्रतिवचनं श्रोत्रस्य श्रोत्रमित्यादि । कः पुनरत्र पदार्थः श्रोत्रस्य श्रोत्रमित्यादेः ? न ह्यत्र श्रोत्रस्य श्रोत्रान्तरेणार्थः, यथा प्रकाशस्य प्रकाशान्तरेण । नैष दोषः । अयमत्र पदार्थः — श्रोत्रं तावत्स्वविषयव्यञ्जनसमर्थं दृष्टम् । तत्तु स्वविषयव्यञ्जनसामर्थ्यं श्रोत्रस्य चैतन्ये ह्यात्मज्योतिषि नित्येऽसंहते सर्वान्तरे सति भवति, न असति इति । अतः श्रोत्रस्य श्रोत्रमित्याद्युपपद्यते । तथा च श्रुत्यन्तराणि — ‘आत्मनैवायं ज्योतिषास्ते’(बृ. उ. ४ । ३ । ६) ‘तस्य भासा सर्वमिदं विभाति’(मु. उ. २ । २ । १०) ‘येन सूर्यस्तपति तेजसेद्धः’(तै. ब्रा. ३ । १२ । ९ । ७) इत्यादीनि । ‘यदादित्यगतं तेजो जगद्भासयतेऽखिलम् । ’(भ. गी. १५ । १२) ‘क्षेत्रं क्षेत्री तथा कृत्स्नं प्रकाशयति भारत’(भ. गी. १३ । ३३) इति च गीतासु । काठके च ‘नित्यो नित्यानां चेतनश्चेतनानाम्’(क. उ. २ । २ । १३) इति । श्रोत्राद्येव सर्वस्यात्मभूतं चेतनमिति प्रसिद्धम् ; तदिह निवर्त्यते । अस्ति किमपि विद्वद्बुद्धिगम्यं सर्वान्तरतमं कूटस्थमजमजरममृतमभयं श्रोत्रादेरपि श्रोत्रादि तत्सामर्थ्यनिमित्तम् इति प्रतिवचनं शब्दार्थश्चोपपद्यत एव । तथा मनसः अन्तःकरणस्य मनः । न ह्यन्तःकरणम् अन्तरेण चैतन्यज्योतिषो दीधितिं स्वविषयसङ्कल्पाध्यवसायादिसमर्थं स्यात् । तस्मान्मनसोऽपि मन इति । इह बुद्धिमनसी एकीकृत्य निर्देशो मनस इति । यद्वाचो ह वाचम् ; यच्छब्दो यस्मादर्थे श्रोत्रादिभिः सर्वैः सम्बध्यते — यस्माच्छ्रोत्रस्य श्रोत्रम् , यस्मान्मनसो मन इत्येवम् । वाचो ह वाचमिति द्वितीया प्रथमात्वेन विपरिणम्यते, प्राणस्य प्राण इति दर्शनात् । वाचो ह वाचमित्येतदनुरोधेन प्राणस्य प्राणमिति कस्माद्द्वितीयैव न क्रियते ? न ; बहूनामनुरोधस्य युक्तत्वात् । वाचमित्यस्य वागित्येतावद्वक्तव्यं स उ प्राणस्य प्राण इति शब्दद्वयानुरोधेन ; एवं हि बहूनामनुरोधो युक्तः कृतः स्यात् । पृष्टं च वस्तु प्रथमयैव निर्देष्टुं युक्तम् । स यस्त्वया पृष्टः प्राणस्य प्राणाख्यवृत्तिविशेषस्य प्राणः, तत्कृतं हि प्राणस्य प्राणनसामर्थ्यम् । न ह्यात्मनानधिष्ठितस्य प्राणनमुपपद्यते, ‘को ह्येवान्यात्कः प्राण्याद्यदेष आकाश आनन्दो न स्यात्’(तै. उ. २ । ७ । १) ‘ऊर्ध्वं प्राणमुन्नयत्यपानं प्रत्यगस्यति’(क. उ. २ । २ । ३) इत्यादिश्रुतिभ्यः । इहापि च वक्ष्यते ‘येन प्राणः प्रणीयते तदेव ब्रह्म त्वं विद्धि’(के. उ. १ । ८) इति । श्रोत्रादीन्द्रियप्रस्तावे घ्राणस्येव प्राणस्य न तु युक्तं ग्रहणम् । सत्यमेवम् । प्राणग्रहणेनैव तु घ्राणस्य ग्रहणं कृतमेव मन्यते श्रुतिः । सर्वस्यैव करणकलापस्य यदर्थप्रयुक्ता प्रवृत्तिः, तद्ब्रह्मेति प्रकरणार्थो विवक्षितः । तथा चक्षुषश्चक्षुः रूपप्रकाशकस्य चक्षुषो यद्रूपग्रहणसामर्थ्यं तदात्मचैतन्याधिष्ठितस्यैव । अतश्चक्षुषश्चक्षुः । प्रष्टुः पृष्टस्यार्थस्य ज्ञातुमिष्टत्वात् श्रोत्रादेः श्रोत्रादिलक्षणं यथोक्तं ब्रह्म ‘ज्ञात्वा’ इत्यध्याह्रियते ; अमृता भवन्ति इति फलश्रुतेश्च । ज्ञानाद्ध्यमृतत्वं प्राप्यते । ज्ञात्वा अतिमुच्य इति सामर्थ्यात् श्रोत्रादिकरणकलापमुज्झित्वा — श्रोत्रादौ ह्यात्मभावं कृत्वा, तदुपाधिः सन् , तदात्मना जायते म्रियते संसरति च । अतः श्रोत्रादेः श्रोत्रादिलक्षणं ब्रह्मात्मेति विदित्वा, अतिमुच्य श्रोत्राद्यात्मभावं परित्यज्य — ये श्रोत्राद्यात्मभावं परित्यजन्ति, ते धीराः धीमन्तः । न हि विशिष्टधीमत्त्वमन्तरेण श्रोत्राद्यात्मभावः शक्यः परित्युक्तम् । प्रेत्य व्यावृत्य अस्मात् लोकात् पुत्रमित्रकलत्रबन्धुषु ममाहम्भावसंव्यवहारलक्षणात् , त्यक्तसर्वैषणा भूत्वेत्यर्थः । अमृताः अमरणधर्माणः भवन्ति । ‘न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः’(तै. ना. २८) ‘पराञ्चि खानि व्यतृणत् . . . आवृत्तचक्षुरमृतत्वमिच्छन्’(क. उ. २ । १ । १) ‘यदा सर्वे प्रमुच्यन्ते . . . अत्र ब्रह्म समश्नुते’(क. उ. २ । ३ । १४) इत्यादिश्रुतिभ्यः । अथवा, अतिमुच्येत्यनेनैवैषणात्यागस्य सिद्धत्वात् अस्माल्लोकात्प्रेत्य अस्माच्छरीरादपेत्य मृत्वेत्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Śrotrasya śrotram, the Ear of the ear. The śrotram is that by which one hears, the instrument for the hearing of sound, the organ of hearing which reveals the words. He about whom you put the question, "Who is the effulgent being who directs the eyes and the ears?"--is the Ear of the ear.
@@ -452,12 +477,11 @@ Again it is asked what is the meaning of the expression: “It is the ear of the
 The Sruti thinks thus:—the gist of this portion is that that is Brahman for whose use the aggregation of the senses exerts its combined activity. Similarly it is the eye of the eye, &c. The capacity of the eye to perceive form is found only where the intelligence of the Atman directs it. Therefore it is the eye of the eye. After this expression in the text, the expression ‘having understood the Brahman as above defined, i.e., as the ear of the ear, &c.,’ must he supplied by the reader, as the questioner should be supposed to be anxious to know what he asked about. Another reason why the expression should be supplied is the enunciation of the result ‘they become immortal;’ for it is only by wisdom that immortality is attained and it is only by knowledge one can attain emancipation. Having given up all the sensory organs; (It is by confounding the ear and other sensory organs with the Atman that man is born subject to these conditions, dies and thus rotates) means ‘having learnt that the Atman is the Brahman defined as the ear of the ear, &c.’ Atimuchya means ‘having given up the false notion that the ear, &c., is the Atman; for, without the aid of the highest intelligence, it is impossible for one to give up the notion that the ear, &c., is the Atman. ‘Pretya’ means ‘having turned away’, ‘Asmallokat’ means ‘from this world’, where the talk is always of ‘my son,’ ‘my wife,’ ‘my kith and kin.’ The drift is ‘having renounced all desires.’ ‘Become immortal’ means ‘enjoy immunity from death.’ The Srutis also say “Not by deeds, not by offspring, not by wealth, but by renunciation did some attain immortality”; “The senses were made to perceive only external objects;” “Having turned his senses inwards for desire of immortality”; “When all desires are driven forth, here they attain the Brahman” &c. Or, seeing that the word Atimuchya necessarily implies ‘renunciation of all desires,’ the expression ‘Asmallokat pretya” may be interpreted as ‘having left this mortal body.’
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचं स उ प्राणस्य प्राणः ।
 चक्षुषश्चक्षुरतिमुच्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥ २ ॥
 एवं पृष्टवते योग्यायाह गुरुः । शृणु यत् त्वं पृच्छसि, मनआदिकरणजातस्य को देवः स्वविषयं प्रति प्रेरयिता कथं वा प्रेरयतीति । श्रोत्रस्य श्रोत्रं शृणोत्यनेनेति श्रोत्रम् , शब्दस्य श्रवणं प्रति करणं शब्दाभिव्यञ्जकं श्रोत्रमिन्द्रियम् , तस्य श्रोत्रं सः यस्त्वया पृष्टः ‘चक्षुःश्रोत्रं क उ देवो युनक्ति’(के. उ. १ । १) इति । असावेवंविशिष्टः श्रोत्रादीनि नियुङ्क्त इति वक्तव्ये, नन्वेतदननुरूपं प्रतिवचनं श्रोत्रस्य श्रोत्रमिति । नैष दोषः, तस्यान्यथा विशेषानवगमात् । यदि हि श्रोत्रादिव्यापारव्यतिरिक्तेन स्वव्यापारेण विशिष्टः श्रोत्रादिनियोक्ता अवगम्येत दात्रादिप्रयोक्तृवत् , तदेदमननुरूपं प्रतिवचनं स्यात् । न त्विह श्रोत्रादीनां प्रयोक्ता स्वव्यापारविशिष्टो लवित्रादिवदधिगम्यते । श्रोत्रादीनामेव तु संहतानां व्यापारेणालोचनसङ्कल्पाध्यवसायलक्षणेन फलावसानलिङ्गेनावगम्यते — अस्ति हि श्रोत्रादिभिरसंहतः, यत्प्रयोजनप्रयुक्तः श्रोत्रादिकलापः गृहादिवदिति । संहतानां परार्थत्वादवगम्यते श्रोत्रादीनां प्रयोक्ता । तस्मादनुरूपमेवेदं प्रतिवचनं श्रोत्रस्य श्रोत्रमित्यादि । कः पुनरत्र पदार्थः श्रोत्रस्य श्रोत्रमित्यादेः ? न ह्यत्र श्रोत्रस्य श्रोत्रान्तरेणार्थः, यथा प्रकाशस्य प्रकाशान्तरेण । नैष दोषः । अयमत्र पदार्थः — श्रोत्रं तावत्स्वविषयव्यञ्जनसमर्थं दृष्टम् । तत्तु स्वविषयव्यञ्जनसामर्थ्यं श्रोत्रस्य चैतन्ये ह्यात्मज्योतिषि नित्येऽसंहते सर्वान्तरे सति भवति, न असति इति । अतः श्रोत्रस्य श्रोत्रमित्याद्युपपद्यते । तथा च श्रुत्यन्तराणि — ‘आत्मनैवायं ज्योतिषास्ते’(बृ. उ. ४ । ३ । ६) ‘तस्य भासा सर्वमिदं विभाति’(मु. उ. २ । २ । १०) ‘येन सूर्यस्तपति तेजसेद्धः’(तै. ब्रा. ३ । १२ । ९ । ७) इत्यादीनि । ‘यदादित्यगतं तेजो जगद्भासयतेऽखिलम् । ’(भ. गी. १५ । १२) ‘क्षेत्रं क्षेत्री तथा कृत्स्नं प्रकाशयति भारत’(भ. गी. १३ । ३३) इति च गीतासु । काठके च ‘नित्यो नित्यानां चेतनश्चेतनानाम्’(क. उ. २ । २ । १३) इति । श्रोत्राद्येव सर्वस्यात्मभूतं चेतनमिति प्रसिद्धम् ; तदिह निवर्त्यते । अस्ति किमपि विद्वद्बुद्धिगम्यं सर्वान्तरतमं कूटस्थमजमजरममृतमभयं श्रोत्रादेरपि श्रोत्रादि तत्सामर्थ्यनिमित्तम् इति प्रतिवचनं शब्दार्थश्चोपपद्यत एव । तथा मनसः अन्तःकरणस्य मनः । न ह्यन्तःकरणम् अन्तरेण चैतन्यज्योतिषो दीधितिं स्वविषयसङ्कल्पाध्यवसायादिसमर्थं स्यात् । तस्मान्मनसोऽपि मन इति । इह बुद्धिमनसी एकीकृत्य निर्देशो मनस इति । यद्वाचो ह वाचम् ; यच्छब्दो यस्मादर्थे श्रोत्रादिभिः सर्वैः सम्बध्यते — यस्माच्छ्रोत्रस्य श्रोत्रम् , यस्मान्मनसो मन इत्येवम् । वाचो ह वाचमिति द्वितीया प्रथमात्वेन विपरिणम्यते, प्राणस्य प्राण इति दर्शनात् । वाचो ह वाचमित्येतदनुरोधेन प्राणस्य प्राणमिति कस्माद्द्वितीयैव न क्रियते ? न ; बहूनामनुरोधस्य युक्तत्वात् । वाचमित्यस्य वागित्येतावद्वक्तव्यं स उ प्राणस्य प्राण इति शब्दद्वयानुरोधेन ; एवं हि बहूनामनुरोधो युक्तः कृतः स्यात् । पृष्टं च वस्तु प्रथमयैव निर्देष्टुं युक्तम् । स यस्त्वया पृष्टः प्राणस्य प्राणाख्यवृत्तिविशेषस्य प्राणः, तत्कृतं हि प्राणस्य प्राणनसामर्थ्यम् । न ह्यात्मनानधिष्ठितस्य प्राणनमुपपद्यते, ‘को ह्येवान्यात्कः प्राण्याद्यदेष आकाश आनन्दो न स्यात्’(तै. उ. २ । ७ । १) ‘ऊर्ध्वं प्राणमुन्नयत्यपानं प्रत्यगस्यति’(क. उ. २ । २ । ३) इत्यादिश्रुतिभ्यः । इहापि च वक्ष्यते ‘येन प्राणः प्रणीयते तदेव ब्रह्म त्वं विद्धि’(के. उ. १ । ८) इति । श्रोत्रादीन्द्रियप्रस्तावे घ्राणस्येव प्राणस्य न तु युक्तं ग्रहणम् । सत्यमेवम् । प्राणग्रहणेनैव तु घ्राणस्य ग्रहणं कृतमेव मन्यते श्रुतिः । सर्वस्यैव करणकलापस्य यदर्थप्रयुक्ता प्रवृत्तिः, तद्ब्रह्मेति प्रकरणार्थो विवक्षितः । तथा चक्षुषश्चक्षुः रूपप्रकाशकस्य चक्षुषो यद्रूपग्रहणसामर्थ्यं तदात्मचैतन्याधिष्ठितस्यैव । अतश्चक्षुषश्चक्षुः । प्रष्टुः पृष्टस्यार्थस्य ज्ञातुमिष्टत्वात् श्रोत्रादेः श्रोत्रादिलक्षणं यथोक्तं ब्रह्म ‘ज्ञात्वा’ इत्यध्याह्रियते ; अमृता भवन्ति इति फलश्रुतेश्च । ज्ञानाद्ध्यमृतत्वं प्राप्यते । ज्ञात्वा अतिमुच्य इति सामर्थ्यात् श्रोत्रादिकरणकलापमुज्झित्वा — श्रोत्रादौ ह्यात्मभावं कृत्वा, तदुपाधिः सन् , तदात्मना जायते म्रियते संसरति च । अतः श्रोत्रादेः श्रोत्रादिलक्षणं ब्रह्मात्मेति विदित्वा, अतिमुच्य श्रोत्राद्यात्मभावं परित्यज्य — ये श्रोत्राद्यात्मभावं परित्यजन्ति, ते धीराः धीमन्तः । न हि विशिष्टधीमत्त्वमन्तरेण श्रोत्राद्यात्मभावः शक्यः परित्युक्तम् । प्रेत्य व्यावृत्य अस्मात् लोकात् पुत्रमित्रकलत्रबन्धुषु ममाहम्भावसंव्यवहारलक्षणात् , त्यक्तसर्वैषणा भूत्वेत्यर्थः । अमृताः अमरणधर्माणः भवन्ति । ‘न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः’(तै. ना. २८) ‘पराञ्चि खानि व्यतृणत् . . . आवृत्तचक्षुरमृतत्वमिच्छन्’(क. उ. २ । १ । १) ‘यदा सर्वे प्रमुच्यन्ते . . . अत्र ब्रह्म समश्नुते’(क. उ. २ । ३ । १४) इत्यादिश्रुतिभ्यः । अथवा, अतिमुच्येत्यनेनैवैषणात्यागस्य सिद्धत्वात् अस्माल्लोकात्प्रेत्य अस्माच्छरीरादपेत्य मृत्वेत्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - असावेवंविशिष्ट इत्यादिना ।</summary>
@@ -513,8 +537,18 @@ The Sruti thinks thus:—the gist of this portion is that that is Brahman for wh
 विदेहमुक्तिर्विवक्षिता प्रारब्धभोगक्षये शरीरान्तरोत्पादे कारणाभावादवश्यम्भाविनी विदुषो मुक्तिरित्यर्थः ॥ २ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/1/AKP/?u=KP_C01_V03_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न तत्र चक्षुर्गच्छति न वाग्गच्छति नो मनः ।
+न विद्मो न विजानीमो यथैतदनुशिष्यात् ॥ ३ ॥
+यस्माच्छ्रोत्रादेरपि श्रोत्राद्यात्मभूतं ब्रह्म, अतः न तत्र तस्मिन्ब्रह्मणि चक्षुः गच्छति, स्वात्मनि गमनासम्भवात् । तथा न वाक् गच्छति । वाचा हि शब्द उच्चार्यमाणोऽभिधेयं प्रकाशयति यदा, तदाभिधेयं प्रति वाग्गच्छतीत्युच्यते । तस्य च शब्दस्य तन्निर्वर्तकस्य च करणस्यात्मा ब्रह्म । अतो न वाग्गच्छति । यथाग्निर्दाहकः प्रकाशकश्चापि सन् न ह्यात्मानं प्रकाशयति दहति वा, तद्वत् । नो मनः मनश्चान्यस्य सङ्कल्पयितृ अध्यवसातृ च सत् नात्मानं सङ्कल्पयत्यध्यवस्यति च, तस्यापि ब्रह्मात्मेति । इन्द्रियमनोभ्यां हि वस्तुनो विज्ञानम् । तदगोचरत्वात् न विद्मः तद्ब्रह्म ईदृशमिति । अतो न विजानीमः यथा येन प्रकारेण एतत् ब्रह्म अनुशिष्यात् उपदिशेच्छिष्यायेत्यभिप्रायः । यद्धि करणगोचरः, तदन्यस्मै उपदेष्टुं शक्यं जातिगुणक्रियाविशेषणैः । न तज्जात्यादिविशेषणवद्ब्रह्म । तस्माद्विषमं शिष्यानुपदेशेन प्रत्याययितुमिति उपदेशे तदर्थग्रहणे च यत्नातिशयकर्तव्यतां दर्शयति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Since Brahman, as the Ear etc. of the ear etc., is the Self of those organs, therefore, tatra, there, to that Brahman; cakṣuḥ, the eye; na gacchati, does not go; for it is not possible to go to oneself. Similarly na vāk gacchati, speech does not go. When a word, as expressed by the organ of speech, reveals its own idea, speech is said to go to its object. But Brahman is the Self of that word, as also of the organ that utters it; therefore speech does not go. Just as fire, which burns and illumines, does not burn or illumine itself, similarly is this so. No manaḥ, nor the mind. Though the mind thinks and determines other things, it does not think or determine itself; for of it, too, Brahman is the Self. A thing is cognised only by the mind and the senses. As Brahman is not an object of perception to these, therefore, na vidmaḥ, we do not know, "That Brahman is of this kind". Hence na vijānīmaḥ, we are not aware of; yathā, the process by which; etat, this Brahman, anuśiṣyāt, should be taught, instructed to a disciple—this is the significance. For a thing that is perceived by the senses can be taught to another through categories denoting class, quality, and action. Brahman is not possessed of these categories, viz class etc.; hence it is very difficult to convince the disciples about It through instruction. In this way the Upaniṣad shows the necessity of putting forth great effort in the matter of imparting instruction and comprehending its meaning.
@@ -530,12 +564,11 @@ Shankara’s Commentary:
 Com.—For the reason that the Brahman is the ear of the ear, i.e., the Atman of all. the eye cannot go to the Brahman; for it is not possible to go to one’s own self. Similarly speech does not go there. When a word spoken by the mouth enlightens the object denoted by it, then the word is said to go to that object. But the Atman of that word and of the organ that utters it is the Brahman. So the word does not go there. Just as fire that burns and enlightens things does not either enlighten or burn itself, so the mind, which wills and determines in respect of external objects, cannot will or determine in respect of its self, because its Atman is also the Brahman. A thing is cognised by the senses and the mind. We do not, therefore, know the Brahman, because it cannot be an object of perception to these; and we do not, therefore, know what the Brahman is like, so as to allow us to enlighten the disciple about the Brahman. Whatever can be perceived by the senses, it is possible to explain to others by epithets denoting its class, its attributes and modes of activity; but the Brahman has no attributes of class, etc. It, therefore, follows that it is not possible to make the disciple believe in the Brahman by instruction. The portion of the text beginning with ‘Navidmah’ (we do not know) shows the necessity of putting forth great exertion in the matter of giving instruction and understanding it, in respect of the Brahman. Considering that the previous portion of the text leads to the conclusion that it is impossible by any means to instruct one about the Atman, the following exceptional mode is pointed out. Indeed it is true that one cannot be persuaded to believe in the Brahman by the evidence of the senses and other inodes of proof; but it is possible to make him believe by the aid of Agamas (Scriptures). Therefore the preceptor recites Agamas for the purpose of teaching about the Brahman and says: ‘It is something distinct from the known and something beyond the unknown, etc.’ ‘Anyat,’ ‘something distinct’; ‘Tat,’ ‘the present theme i.e., that which has been defined to be the ear of the ear, etc., and beyond their (ear. eye, etc.,) reach. That is certainly distinct from the known. ‘The known,’ means ‘whatever is the object of special knowledge;’ and as all such objects can be known somewhere, to some extent and by some one and so forth, the whole (manifested universe) is meant by the term ‘the known;’ the drift is, that the Brahman is distinct from this. But lest the Brahnan should be confounded with the unknown, the text says: ‘It is beyond the Unknown.’ ‘Aviditat’ means ‘something opposed to the known;’ hence, unmanitested illusion (avidya) the seed of all manifestation. ‘Adhi’ literally means ‘above’ but is here used in the derivative sense of ‘something different from for, it is well known that one thing placed above another is something distinct from that other.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 न तत्र चक्षुर्गच्छति न वाग्गच्छति नो मनः ।
 न विद्मो न विजानीमो यथैतदनुशिष्यात् ॥ ३ ॥
 यस्माच्छ्रोत्रादेरपि श्रोत्राद्यात्मभूतं ब्रह्म, अतः न तत्र तस्मिन्ब्रह्मणि चक्षुः गच्छति, स्वात्मनि गमनासम्भवात् । तथा न वाक् गच्छति । वाचा हि शब्द उच्चार्यमाणोऽभिधेयं प्रकाशयति यदा, तदाभिधेयं प्रति वाग्गच्छतीत्युच्यते । तस्य च शब्दस्य तन्निर्वर्तकस्य च करणस्यात्मा ब्रह्म । अतो न वाग्गच्छति । यथाग्निर्दाहकः प्रकाशकश्चापि सन् न ह्यात्मानं प्रकाशयति दहति वा, तद्वत् । नो मनः मनश्चान्यस्य सङ्कल्पयितृ अध्यवसातृ च सत् नात्मानं सङ्कल्पयत्यध्यवस्यति च, तस्यापि ब्रह्मात्मेति । इन्द्रियमनोभ्यां हि वस्तुनो विज्ञानम् । तदगोचरत्वात् न विद्मः तद्ब्रह्म ईदृशमिति । अतो न विजानीमः यथा येन प्रकारेण एतत् ब्रह्म अनुशिष्यात् उपदिशेच्छिष्यायेत्यभिप्रायः । यद्धि करणगोचरः, तदन्यस्मै उपदेष्टुं शक्यं जातिगुणक्रियाविशेषणैः । न तज्जात्यादिविशेषणवद्ब्रह्म । तस्माद्विषमं शिष्यानुपदेशेन प्रत्याययितुमिति उपदेशे तदर्थग्रहणे च यत्नातिशयकर्तव्यतां दर्शयति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यस्मा­च्छ्रो­त्रा­दे­र­पी­त्या­दिना ।</summary>
@@ -557,8 +590,18 @@ Com.—For the reason that the Brahman is the ear of the ear, i.e., the Atman of
 ब्राह्मणोऽयमित्यादि जातितः कृष्णोऽयमित्यादि गुणतः पाचकोऽयमित्यादि क्रियातो राजपुरुष इत्यादि सम्बन्धविशेषत उपदिश्यते । ब्रह्म तु न जात्यादिमत् । “केवलो निर्गुणश्च”(श्वे. उ. ६ । ११) इत्यादिश्रुतेः ।
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/1/AKP/?u=KP_C01_V04_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यदेव तद्विदितादथो अविदितादधि ।
+इति शुश्रुम पूर्वेषां ये नस्तद्व्याचचक्षिरे ॥ ४ ॥
+‘न विद्मो न विजानीमो यथैतदनुशिष्यात्’(के. उ. १ । ३) इति अत्यन्तमेवोपदेशप्रकारप्रत्याख्याने प्राप्ते तदपवादोऽयमुच्यते । सत्यमेवं प्रत्यक्षादिभिः प्रमाणैर्न परः प्रत्याययितुं शक्यः ; आगमेन तु शक्यत एव प्रत्याययितुमिति तदुपदेशार्थमागममाह — अन्यदेव तद्विदितादथो अविदितादधीति । अन्यदेव पृथगेव तत् यत्प्रकृतं श्रोत्रादीनां श्रोत्रादीत्युक्तमविषयश्च तेषाम् । तत् विदितात् अन्यदेव हि । विदितं नाम यद्विदिक्रिययातिशयेनाप्तं विदिक्रियाकर्मभूतम् । क्वचित्किञ्चित्कस्यचिद्विदितं स्यादिति सर्वमेव व्याकृतं विदितमेव ; तस्मादन्यदेवेत्यर्थः । अविदितमज्ञातं तर्हीति प्राप्ते आह — अथो अपि अविदितात् विदितविपरीतादव्याकृतादविद्यालक्षणाद्व्याकृतबीजात् । अधि इति उपर्यर्थे ; लक्षणया अन्यदित्यर्थः । यद्धि यस्मादधि उपरि भवति, तत्तस्मादन्यदिति प्रसिद्धम् । यद्विदितं तदल्पं मर्त्यं दुःखात्मकं चेति हेयम् । तस्माद्विदितादन्यद्ब्रह्मेत्युक्ते त्वहेयत्वमुक्तं स्यात् । तथा अविदितादधीत्युक्तेऽनुपादेयत्वमुक्तं स्यात् । कार्यार्थं हि कारणमन्यदन्येनोपादीयते । अतश्च न वेदितुरन्यस्मै प्रयोजनायान्यदुपादेयं भवतीत्येवं विदिताविदिताभ्यामन्यदिति हेयोपादेयप्रतिषेधेन स्वात्मनोऽनन्यत्वात् ब्रह्मविषया जिज्ञासा शिष्यस्य निर्वर्तिता स्यात् । न ह्यन्यस्य स्वात्मनो विदिताविदिताभ्यामन्यत्वं वस्तुनः सम्भवतीत्यात्मा ब्रह्मेत्येष वाक्यार्थः ; ‘अयमात्मा ब्रह्म’(बृ. उ. ४ । ४ । ५) ‘य आत्मापहतपाप्मा’(छा. उ. ८ । ७ । १) ‘यत्साक्षादपरोक्षाद्ब्रह्म य आत्मा सर्वान्तरः’(बृ. उ. ३ । ४ । १) इत्यादिश्रुत्यन्तरेभ्यश्चेति । एवं सर्वात्मनः सर्वविशेषरहितस्य चिन्मात्रज्योतिषो ब्रह्मत्वप्रतिपादकस्य वाक्यार्थस्याचार्योपदेशपरम्परया प्राप्तत्वमाह — इति शुश्रुमेत्यादि । ब्रह्म चैवमाचार्योपदेशपरम्परयैवाधिगन्तव्यं न तर्कतः प्रवचनमेधाबहुश्रुततपोयज्ञादिभ्यश्च, इति एवं शुश्रुम श्रुतवन्तो वयं पूर्वेषाम् आचार्याणां वचनम् ; ये आचार्याः नः अस्मभ्यं तत् ब्रह्म व्याचचक्षिरे व्याख्यातवन्तः विस्पष्टं कथितवन्तः तेषामित्यर्थः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Anyat eva, different indeed; is tat, that, which is the topic under discussion and which has been spoken of as the Ear etc., of the ear etc., and as beyond their reach. It is, indeed, different from the known. The known is that which is very much within the grasp of the act of knowing, that which is the object of the verb, "to know". Inasmuch as everything is known somewhere by somebody, all that is manifested is certainly known. The idea is that, It (Brahman) is different from that. Lest, in that case, It should be unknown, the text says, atho, again; aviditāt, from the unknown, from what is opposed to the known, from that which consists of the unmanifested ignorance, which is the seed of the manifested. The word adhi, used in the sense of "above", means "different" by a figure of speech; for it is well known that anything that exists above another is different from that other. Whatever is known is limited, mortal, and full of misery; and hence it is to be rejected. So when it is said that Brahman is different from the known it amounts to asserting that It is not to be rejected. Similarly, when it is affirmed that It is different from the unknown, it amounts to saying that It is not a thing to be obtained. It is for the sake of getting an effect that somebody acquires something different from himself to serve as a cause. For this reason, too, nothing different from the Self need be acquired to serve any purpose distinct from the knower (Self). Thus the statement, that Brahman is different from the known and the unknown, having amounted to Brahman being denied as an object to be acquired or rejected, the desire of the disciple to know Brahman (objectively) comes to an end, for Brahman is non-different from the Self. (Or, according to a different reading—the desire of the disciple to know a Brahman, different from the Self, comes to an end).footnote{The expression concerned is svātmano'nanyatvāt brahmaviṣayā jijñāsā, or svātmano'nyabrahmaviṣayā jijñāsā.} For nothing other than one's own Self can possibly be different from the known and the unknown. Thus it follows that the meaning of the sentence is that the Self is Brahman. And this also follows from such Vedic texts as; "This Self is Brahman" (Mā. 2; Bṛ. II. v. 19, IV. iv. 5), "that Self which is untouched by sin" (Ch. VIII. vii. 1), "the Brahman that is immediate and direct—the Self that is within all" (Bṛ. III. iv. 1), etc. In this way, the text, "Thus we heard" etc., states how through a succession of preceptors and disciples was derived the purport of the sentence which establishes as Brahman that Self of all which is devoid of distinguishing features, and is the light of pure consciousness. Moreover, Brahman can be known only through such a traditional instruction of preceptors and not through argumentation, nor by study (or exposition), intelligence, great learning, austerity, sacrifices, etc.—iti, such (was what); śuśruma, we heard; pūrveṣām, of the ancient teachers, i.e. the utterance of those ancient teachers; ye, who; naḥ, to us; tat, that Brahman; vyācacakṣire, explained, spoke clearly.
@@ -575,12 +618,11 @@ And Brahman can he known only by instruction from preceptors and not by logical 
 4. What speech does not enlighten, but what enlightens speech, know that alone to be the Brahman, not this which (people) here worship.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अन्यदेव तद्विदितादथो अविदितादधि ।
 इति शुश्रुम पूर्वेषां ये नस्तद्व्याचचक्षिरे ॥ ४ ॥
 ‘न विद्मो न विजानीमो यथैतदनुशिष्यात्’(के. उ. १ । ३) इति अत्यन्तमेवोपदेशप्रकारप्रत्याख्याने प्राप्ते तदपवादोऽयमुच्यते । सत्यमेवं प्रत्यक्षादिभिः प्रमाणैर्न परः प्रत्याययितुं शक्यः ; आगमेन तु शक्यत एव प्रत्याययितुमिति तदुपदेशार्थमागममाह — अन्यदेव तद्विदितादथो अविदितादधीति । अन्यदेव पृथगेव तत् यत्प्रकृतं श्रोत्रादीनां श्रोत्रादीत्युक्तमविषयश्च तेषाम् । तत् विदितात् अन्यदेव हि । विदितं नाम यद्विदिक्रिययातिशयेनाप्तं विदिक्रियाकर्मभूतम् । क्वचित्किञ्चित्कस्यचिद्विदितं स्यादिति सर्वमेव व्याकृतं विदितमेव ; तस्मादन्यदेवेत्यर्थः । अविदितमज्ञातं तर्हीति प्राप्ते आह — अथो अपि अविदितात् विदितविपरीतादव्याकृतादविद्यालक्षणाद्व्याकृतबीजात् । अधि इति उपर्यर्थे ; लक्षणया अन्यदित्यर्थः । यद्धि यस्मादधि उपरि भवति, तत्तस्मादन्यदिति प्रसिद्धम् । यद्विदितं तदल्पं मर्त्यं दुःखात्मकं चेति हेयम् । तस्माद्विदितादन्यद्ब्रह्मेत्युक्ते त्वहेयत्वमुक्तं स्यात् । तथा अविदितादधीत्युक्तेऽनुपादेयत्वमुक्तं स्यात् । कार्यार्थं हि कारणमन्यदन्येनोपादीयते । अतश्च न वेदितुरन्यस्मै प्रयोजनायान्यदुपादेयं भवतीत्येवं विदिताविदिताभ्यामन्यदिति हेयोपादेयप्रतिषेधेन स्वात्मनोऽनन्यत्वात् ब्रह्मविषया जिज्ञासा शिष्यस्य निर्वर्तिता स्यात् । न ह्यन्यस्य स्वात्मनो विदिताविदिताभ्यामन्यत्वं वस्तुनः सम्भवतीत्यात्मा ब्रह्मेत्येष वाक्यार्थः ; ‘अयमात्मा ब्रह्म’(बृ. उ. ४ । ४ । ५) ‘य आत्मापहतपाप्मा’(छा. उ. ८ । ७ । १) ‘यत्साक्षादपरोक्षाद्ब्रह्म य आत्मा सर्वान्तरः’(बृ. उ. ३ । ४ । १) इत्यादिश्रुत्यन्तरेभ्यश्चेति । एवं सर्वात्मनः सर्वविशेषरहितस्य चिन्मात्रज्योतिषो ब्रह्मत्वप्रतिपादकस्य वाक्यार्थस्याचार्योपदेशपरम्परया प्राप्तत्वमाह — इति शुश्रुमेत्यादि । ब्रह्म चैवमाचार्योपदेशपरम्परयैवाधिगन्तव्यं न तर्कतः प्रवचनमेधाबहुश्रुततपोयज्ञादिभ्यश्च, इति एवं शुश्रुम श्रुतवन्तो वयं पूर्वेषाम् आचार्याणां वचनम् ; ये आचार्याः नः अस्मभ्यं तत् ब्रह्म व्याचचक्षिरे व्याख्यातवन्तः विस्पष्टं कथितवन्तः तेषामित्यर्थः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - अत्यन्तमेवेति ।</summary>
@@ -606,8 +648,18 @@ And Brahman can he known only by instruction from preceptors and not by logical 
 न ह्यन्यस्येति ॥ ३ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/1/AKP/?u=KP_C01_V05_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्वाचानभ्युदितं येन वागभ्युद्यते ।
+तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ५ ॥
+‘अन्यदेव तद्विदितादथो अविदितादधि’(के. उ. १ । ४) इत्यनेन वाक्येन आत्मा ब्रह्मेति प्रतिपादिते श्रोतुराशङ्का जाता — कथं न्वात्मा ब्रह्म । आत्मा हि नामाधिकृतः कर्मण्युपासने च संसारी कर्मोपासनं वा साधनमनुष्ठाय ब्रह्मादिदेवान्स्वर्गं वा प्राप्तुमिच्छति । तत्तस्मादन्य उपास्यो विष्णुरीश्वर इन्द्रः प्राणो वा ब्रह्म भवितुमर्हति, न त्वात्मा ; लोकप्रत्ययविरोधात् । यथान्ये तार्किका ईश्वरादन्य आत्मेत्याचक्षते, तथा कर्मिणोऽमुं यजामुं यजेत्यन्या एव देवता उपासते । तस्माद्युक्तं यद्विदितमुपास्यं तद्ब्रह्म भवेत् , ततोऽन्य उपासक इति । तामेतामाशङ्कां शिष्यलिङ्गेनोपलक्ष्य तद्वाक्याद्वा आह — मैवं शङ्किष्ठाः । यत् चैतन्यमात्रसत्ताकम् , वाचा — वागिति जिह्वामूलादिष्वष्टसु स्थानेषु विषक्तमाग्नेयं वर्णानामभिव्यञ्जकं करणम् , वर्णाश्चार्थसङ्केतपरिच्छिन्ना एतावन्त एवंक्रमप्रयुक्ता इति ; एवं तदभिव्यङ्ग्यः शब्दः पदं वागित्युच्यते ; ‘अकारो वै सर्वा वाक्सैषास्य स्पर्शान्तःस्थोष्मभिर्व्यज्यमाना बह्वी नानारूपा भवति’(ऐ. आ. २ । ३ । ६) इति श्रुतेः । मितममितं स्वरः सत्यानृते एष विकारो यस्याः तया वाचा पदत्वेन परिच्छिन्नया करणगुणवत्या — अनभ्युदितम् अप्रकाशितमनभ्युक्तम् । येन ब्रह्मणा विवक्षितेऽर्थे सकरणा वाक् अभ्युद्यते चैतन्यज्योतिषा प्रकाश्यते प्रयुज्यत इत्येतत् । यत् ‘वाचो ह वाक्’(के. उ. १ । २) इत्युक्तम् , ‘वदन्वाक्’(बृ. उ. १ । ४ । ७) ‘यो वाचमन्तरो यमयति’(बृ. उ. ३ । ७ । १०) इत्यादि च वाजसनेयके । ‘या वाक् पुरुषेषु सा घोषेषु प्रतिष्ठिता कश्चित्तां वेद ब्राह्मणः’ इति प्रश्नमुत्पाद्य प्रतिवचनमुक्तम् ‘सा वाग्यया स्वप्ने भाषते’(?) इति । सा हि वक्तुर्वक्तिर्नित्या वाक् चैतन्यज्योतिःस्वरूपा, ‘न हि वक्तुर्वक्तेर्विपरिलोपो विद्यते’(बृ. उ. ४ । ३ । २६) इति श्रुतेः । तदेव आत्मस्वरूपं ब्रह्म निरतिशयं भूमाख्यं बृहत्त्वाद्ब्रह्मेति विद्धि विजानीहि त्वम् । यैर्वागाद्युपाधिभिः ‘वाचो ह वाक्’ ‘चक्षुषश्चक्षुः’ ‘श्रोत्रस्य श्रोत्रं मनसो मनः’(के. उ. १ । २) ‘कर्ता भोक्ता विज्ञाता नियन्ता प्रशासिता’ ‘विज्ञानमानन्दं ब्रह्म’(बृ. उ. ३ । ९ । ७) इत्येवमादयः संव्यवहारा असंव्यवहार्ये निर्विशेषे परे साम्ये ब्रह्मणि प्रवर्तन्ते, तान्व्युदस्य आत्मानमेव निर्विशेषं ब्रह्म विद्धीति एवशब्दार्थः । नेदं ब्रह्म यदिदम् इत्युपाधिभेदविशिष्टमनात्मेश्वरादि उपासते ध्यायन्ति । तदेव ब्रह्म त्वं विद्धि इत्युक्तेऽपि नेदं ब्रह्म इत्यनात्मनोऽब्रह्मत्वं पुनरुच्यते नियमार्थम् अन्यब्रह्मबुद्धिपरिसङ्ख्यानार्थं वा ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Yat, that which, whose essence consists of Consciousness alone. Vāk (speech) is the organ which, clinging to the eight localitiesfootnote{Chest, throat, head, root of the tongue, teeth, nose, lips, and palate.} and being presided over by (the god of) Fire, expresses the letters. The letters, too, as limited in their number and as subject to a certain sequence, in conformity with the meaning intended to be conveyed, are also called vāk.footnote{The word gau (cow), for instance, consists of the letter g and au which are fixed as regards their sequence so as to be able to express the meaning cow. This is the view of the Mīmāṁsaka school.} Thus also the sound expressible by them, which is the pada (sphoṭa),footnote{This is the view of the Sphoṭavādi grammarians. "Sphoṭa is derived from the root sphuṭ in the sense of that which is manifested by letters, i.e. that which imparts definite knowledge of word (pada), sentence, etc. Their idea is that this (pada-) sphoṭa has to be admitted since a unified idea (conveyed by the word) cannot be contingent on a multiplicity of letters."-A.G.} is called vāk.
@@ -625,12 +677,11 @@ Shankara’s Commentary:
 Com.—When by the text “It is something distinct from both the known and the unknown,” the preceptor conveyed that the Atman is Brahman, the disciple doubted how the Atman could be Brahman. The Atman, as is well known, being entitled to perform Karma and worship (of the gods) and being subject to births and re-births seeks to attain Brahma or other Devas, or heaven, by means of Karma or worship. Therefore, somebody other than the Atman, such as Vishnu, Isvara, Indra or Prana, entitled to be worshipped, may well be Brahman; but the Atman, can never be; for it is contrary to popular belief. Just as logicians contend that the Atman is distinct from Isvara, so the votaries of Karma worship Devas, other than the Atman, saying: ‘Propitiate this Deva by sacrifice’ and ‘Propitiate that Deva by sacrifice.’ Therefore it is only reasonable that what is known and entitled to worship is Brahman and that the worshipper is other than that. The preceptor inferred this doubt running in the disciple’s mind either from his looks or from his words and said: ‘Do not doubt thus.’ Yat means ‘that which is intelligence itself.’ Vale is the organ presided over by Agni (Fire) occupying eight localities in the body, such as the root of the tongue, &c. The letters are intended to express the meaning to be conveyed and are subject to laws as to their number and order. The word which is produced by them is called Vak (speech.) The Sruti says “The letter a is all speech, which being produced by the use of letters, divided into sparsa, antastha and ushma becomes diverse and assumes many forms.” The Rik, Yajur, Sama and truth and falsehood are its modifications. By such speech, enclosed in words and conditioned by the organ of speech, Brahman is not illumined or explained. ‘Yena,’ ‘by the Brahman.’ Brahman by its brightness illumines speech, and its organ. It has been said here that, That (Brahman) is the speech of speech. The Vajasaneyaka says ‘Brahman is within the speech and directs it.’ Having said ‘Speech in man is the same as that in the letters and that some Brahmin knows it,’ the Upanishad, in answer to a question anticipated, says “That is speech, by which one speaks in dreams.” The speakers power of speech is eternal, and is by nature of the same essence as Intelligence. The power of speech of the speaker knows no decay. So says the Sruti. Know this Atman to be the Brahman, unsurpassable, known as Bhuma. Brahman, because it is big, all-pervading; know this through its conditions of speech, etc. The following expressions ‘speech of speech,’‘eye of the eye,’ ‘ear of the ear,’ ‘mind of the mind,’ ‘doer,’ ‘enjoyer,’ ‘knower,’ ‘controller,’ ‘governor,’ ‘Brahman is knowledge and bliss,’ etc., are used in popular language of the unspeakable Brahman, devoid of attributes, highest of all, unchangeable. Disregarding these, know the Atman itself to be the unconditioned Brahman. This is the meaning. Brahman is not what people here worship, such as Isvara, which is not the Atman, and which is conditioned and referred to as ‘this.’ Though it had been said ‘know That to be Brahman,’ still it is again said: “and not this, etc.,” thus repeating the idea that what is not Atman is not Brahman. This is either to lay down a Niyama (a rule restricting the choice to a stated alternative when several others are (possible) or for Parisankhyana (exclusion).
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यद्वाचानभ्युदितं येन वागभ्युद्यते ।
 तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ५ ॥
 ‘अन्यदेव तद्विदितादथो अविदितादधि’(के. उ. १ । ४) इत्यनेन वाक्येन आत्मा ब्रह्मेति प्रतिपादिते श्रोतुराशङ्का जाता — कथं न्वात्मा ब्रह्म । आत्मा हि नामाधिकृतः कर्मण्युपासने च संसारी कर्मोपासनं वा साधनमनुष्ठाय ब्रह्मादिदेवान्स्वर्गं वा प्राप्तुमिच्छति । तत्तस्मादन्य उपास्यो विष्णुरीश्वर इन्द्रः प्राणो वा ब्रह्म भवितुमर्हति, न त्वात्मा ; लोकप्रत्ययविरोधात् । यथान्ये तार्किका ईश्वरादन्य आत्मेत्याचक्षते, तथा कर्मिणोऽमुं यजामुं यजेत्यन्या एव देवता उपासते । तस्माद्युक्तं यद्विदितमुपास्यं तद्ब्रह्म भवेत् , ततोऽन्य उपासक इति । तामेतामाशङ्कां शिष्यलिङ्गेनोपलक्ष्य तद्वाक्याद्वा आह — मैवं शङ्किष्ठाः । यत् चैतन्यमात्रसत्ताकम् , वाचा — वागिति जिह्वामूलादिष्वष्टसु स्थानेषु विषक्तमाग्नेयं वर्णानामभिव्यञ्जकं करणम् , वर्णाश्चार्थसङ्केतपरिच्छिन्ना एतावन्त एवंक्रमप्रयुक्ता इति ; एवं तदभिव्यङ्ग्यः शब्दः पदं वागित्युच्यते ; ‘अकारो वै सर्वा वाक्सैषास्य स्पर्शान्तःस्थोष्मभिर्व्यज्यमाना बह्वी नानारूपा भवति’(ऐ. आ. २ । ३ । ६) इति श्रुतेः । मितममितं स्वरः सत्यानृते एष विकारो यस्याः तया वाचा पदत्वेन परिच्छिन्नया करणगुणवत्या — अनभ्युदितम् अप्रकाशितमनभ्युक्तम् । येन ब्रह्मणा विवक्षितेऽर्थे सकरणा वाक् अभ्युद्यते चैतन्यज्योतिषा प्रकाश्यते प्रयुज्यत इत्येतत् । यत् ‘वाचो ह वाक्’(के. उ. १ । २) इत्युक्तम् , ‘वदन्वाक्’(बृ. उ. १ । ४ । ७) ‘यो वाचमन्तरो यमयति’(बृ. उ. ३ । ७ । १०) इत्यादि च वाजसनेयके । ‘या वाक् पुरुषेषु सा घोषेषु प्रतिष्ठिता कश्चित्तां वेद ब्राह्मणः’ इति प्रश्नमुत्पाद्य प्रतिवचनमुक्तम् ‘सा वाग्यया स्वप्ने भाषते’(?) इति । सा हि वक्तुर्वक्तिर्नित्या वाक् चैतन्यज्योतिःस्वरूपा, ‘न हि वक्तुर्वक्तेर्विपरिलोपो विद्यते’(बृ. उ. ४ । ३ । २६) इति श्रुतेः । तदेव आत्मस्वरूपं ब्रह्म निरतिशयं भूमाख्यं बृहत्त्वाद्ब्रह्मेति विद्धि विजानीहि त्वम् । यैर्वागाद्युपाधिभिः ‘वाचो ह वाक्’ ‘चक्षुषश्चक्षुः’ ‘श्रोत्रस्य श्रोत्रं मनसो मनः’(के. उ. १ । २) ‘कर्ता भोक्ता विज्ञाता नियन्ता प्रशासिता’ ‘विज्ञानमानन्दं ब्रह्म’(बृ. उ. ३ । ९ । ७) इत्येवमादयः संव्यवहारा असंव्यवहार्ये निर्विशेषे परे साम्ये ब्रह्मणि प्रवर्तन्ते, तान्व्युदस्य आत्मानमेव निर्विशेषं ब्रह्म विद्धीति एवशब्दार्थः । नेदं ब्रह्म यदिदम् इत्युपाधिभेदविशिष्टमनात्मेश्वरादि उपासते ध्यायन्ति । तदेव ब्रह्म त्वं विद्धि इत्युक्तेऽपि नेदं ब्रह्म इत्यनात्मनोऽब्रह्मत्वं पुनरुच्यते नियमार्थम् अन्यब्रह्मबुद्धिपरिसङ्ख्यानार्थं वा ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - अन्यदेव तद्वि­दि­ता­दि­त्या­दिना ।</summary>
@@ -702,8 +753,18 @@ Com.—When by the text “It is something distinct from both the known and the 
 इति प्रथमखण्डः ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/1/AKP/?u=KP_C01_V06_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यन्मनसा न मनुते येनाहुर्मनो मतम् ।
+तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ६ ॥
+यन्मनसा न मनुते । मन इत्यन्तःकरणं बुद्धिमनसोरेकत्वेन गृह्यते । मनुतेऽनेनेति मनः सर्वकरणसाधारणम् , सर्वविषयव्यापकत्वात् । ‘कामः सङ्कल्पो विचिकित्सा श्रद्धाश्रद्धा धृतिरधृतिर्ह्रीर्धीर्भीरित्येतत्सर्वं मन एव’(बृ. उ. १ । ५ । ३) इति श्रुतेः कामादिवृत्तिमन्मनः । तेन मनसा यत् चैतन्यज्योतिर्मनसोऽवभासकं न मनुते न सङ्कल्पयति नापि निश्चिनोति लोकः, मनसोऽवभासकत्वेन नियन्तृत्वात् । सर्वविषयं प्रति प्रत्यगेवेति स्वात्मनि न प्रवर्ततेऽन्तःकरणम् । अन्तःस्थेन हि चैतन्यज्योतिषावभासितस्य मनसो मननसामर्थ्यम् ; तेन सवृत्तिकं मनः येन ब्रह्मणा मतं विषयीकृतं व्याप्तम् आहुः कथयन्ति ब्रह्मविदः । तस्मात् तदेव मनस आत्मानं प्रत्यक्चेतयितारं ब्रह्म विद्धि । नेदमित्यादि पूर्ववत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Manas means the internal organ, mind and intellect being taken as one entity. The word manas, derived from the root man in the sense of that by which one thinks, is common to all organs, since it embraces all objects. In accordance with the Vedic text, "Desire, deliberation, doubt, faith, want of faith, steadiness, unsteadiness, shame, intelligence, and fear—all these are but the mind" (Bṛ. I. v. 3), mind is that which has desire etc. as its functions. Yat, that which—the light of Consciousness which illumines the mind; one na manute, does not think or determine, by that mind, because It rules the mind by virtue of being the enlightener of the mind. Since the Self, indeed, constitutes the essence of everything, therefore the mind cannot act with regard to its own Self. The mind can think only when it is illumined by the light of Consciousness within. That Brahman, yena, by which—they, the knowers of Brahman, āhuḥ, say—manas, the mind, together with its modes; matam, is thought of, encompassed. Therefore viddhi, know, tat eva, that very one, the Self of the mind, the internal illuminator; as Brahman. Na idam, etc. is to be understood as before.
@@ -717,15 +778,24 @@ Shankara’s Commentary:
 Com.—‘Manah,’ ‘mind.’ By the word ‘Manah’ here, both mind and intelligence are meant. ‘Mauah’ means ‘that by which one thinks.’ The mind is equally connected with all the sensory organs, because its sphere includes all external objects. The Sruti says: ‘Desire, volition, deliberation, faith, negligence, boldness, timidity, shame, intelligence, fear, all these are mind.’ The modes of activity of the mind are desire, etc. By that mind, none wills or determines that intelligence which enlightens the mind, because as enlightener of the mind, that is the mind’s controller, the Atman being in the interior of everything, the mind cannot go there. The capacity of the mind to think exists, because it is enlightened by the intelligence shining within, and it is by that, that the mind is capable of activity. Those who know the Brahman say that the mind is pervaded by the Brahman. Therefore know that to be the Brahman which is the Atman, the interior intelligence of the mind. ‘Nedam, etc.,’ has already been explained in the commentary on the last verse.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यन्मनसा न मनुते येनाहुर्मनो मतम् ।
 तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ६ ॥
 यन्मनसा न मनुते । मन इत्यन्तःकरणं बुद्धिमनसोरेकत्वेन गृह्यते । मनुतेऽनेनेति मनः सर्वकरणसाधारणम् , सर्वविषयव्यापकत्वात् । ‘कामः सङ्कल्पो विचिकित्सा श्रद्धाश्रद्धा धृतिरधृतिर्ह्रीर्धीर्भीरित्येतत्सर्वं मन एव’(बृ. उ. १ । ५ । ३) इति श्रुतेः कामादिवृत्तिमन्मनः । तेन मनसा यत् चैतन्यज्योतिर्मनसोऽवभासकं न मनुते न सङ्कल्पयति नापि निश्चिनोति लोकः, मनसोऽवभासकत्वेन नियन्तृत्वात् । सर्वविषयं प्रति प्रत्यगेवेति स्वात्मनि न प्रवर्ततेऽन्तःकरणम् । अन्तःस्थेन हि चैतन्यज्योतिषावभासितस्य मनसो मननसामर्थ्यम् ; तेन सवृत्तिकं मनः येन ब्रह्मणा मतं विषयीकृतं व्याप्तम् आहुः कथयन्ति ब्रह्मविदः । तस्मात् तदेव मनस आत्मानं प्रत्यक्चेतयितारं ब्रह्म विद्धि । नेदमित्यादि पूर्ववत् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/1/AKP/?u=KP_C01_V07_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यच्चक्षुषा न पश्यति येन चक्षूंषि पश्यति ।
+तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ७ ॥
+यत् चक्षुषा न पश्यति न विषयीकरोति अन्तःकरणवृत्तिसंयुक्तेन लोकः, येन चक्षूंषि अन्तःकरणवृत्तिभेदभिन्नाश्चक्षुर्वृत्तीः पश्यति चैतन्यात्मज्योतिषा विषयीकरोति व्याप्नोति । तदेवेत्यादि पूर्ववत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Yat, that which; cakṣuṣā, with the eye, as associated with the functions of the internal organ; na paśyati, (man) does not see, does not make an object of perception; yena, that by which; man paśyati, sees, perceives, encompasses, through the light of Consciousness; cakṣūṁṣi, the activities of the eye—diversified in accordance with the modes of the internal organ. Tat eva, etc., as before.
@@ -739,15 +809,24 @@ Shankara’s Commentary:
 Com.—‘See’ means ‘perceive as an object.’ By the light of the Atman, connected with the activities of the mind, man perceives the activity of the eye, varying with the activity of the mind.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यच्चक्षुषा न पश्यति येन चक्षूंषि पश्यति ।
 तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ७ ॥
 यत् चक्षुषा न पश्यति न विषयीकरोति अन्तःकरणवृत्तिसंयुक्तेन लोकः, येन चक्षूंषि अन्तःकरणवृत्तिभेदभिन्नाश्चक्षुर्वृत्तीः पश्यति चैतन्यात्मज्योतिषा विषयीकरोति व्याप्नोति । तदेवेत्यादि पूर्ववत् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/1/AKP/?u=KP_C01_V08_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यच्छ्रोत्रेण न शृणोति येन श्रोत्रमिदं श्रुतम् ।
+तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ८ ॥
+यत् श्रोत्रेण न शृणोति दिग्देवताधिष्ठितेन आकाशकार्येण मनोवृत्तिसंयुक्तेन न विषयीकरोति लोकः, येन श्रोत्रम् इदं श्रुतं यत्प्रसिद्धं चैतन्यात्मज्योतिषा विषयीकृतम् । तदेवेत्यादि पूर्ववत् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Yat śrotreṇa na śṛṇoti, that which man does not hear with the ear, that is presided over by the deity of the quarters, that is produced from ākāśa, and that is connected with the activity of the mind; yena, that by which, by the light of Consciousness; idam śrotram śrutam, this well-known ear is encompassed; Tat eva, etc., as before.
@@ -763,15 +842,25 @@ Com.—‘What cannot be heard with the ear’ means ‘which the world does not
 By which the ears are able to hear,’ it is well known that it is perceived as an object by the intelligence of the Atman. The rest has been already explained.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यच्छ्रोत्रेण न शृणोति येन श्रोत्रमिदं श्रुतम् ।
 तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ८ ॥
 यत् श्रोत्रेण न शृणोति दिग्देवताधिष्ठितेन आकाशकार्येण मनोवृत्तिसंयुक्तेन न विषयीकरोति लोकः, येन श्रोत्रम् इदं श्रुतं यत्प्रसिद्धं चैतन्यात्मज्योतिषा विषयीकृतम् । तदेवेत्यादि पूर्ववत् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/1/AKP/?u=KP_C01_V09_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते ।
+तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ९ ॥
+यत् प्राणेन घ्राणेन पार्थिवेन नासिकापुटान्तरवस्थितेनान्तःकरणप्राणवृत्तिभ्यां सहितेन यन्न प्राणिति गन्धवन्न विषयीकरोति, येन चैतन्यात्मज्योतिषावभास्यत्वेन स्वविषयं प्रति प्राणः प्रणीयते तदेवेत्यादि सर्वं समानम् ॥
+इति प्रथमखण्डभाष्यम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Prāṇena, by the organ of smell, produced from earth, existing in the nostrils, and associated with the activities of the internal organ and the vital force; yat, that which; man na prāṇiti does not smell, does not comprehend like smell; yena, that by which light of the Self; prāṇaḥ, the organ of smell—being illumined as an object; praṇīyate, is impelled—towards its own object. All the rest, tat eva etc., is just like what has gone before.
@@ -785,18 +874,26 @@ Shankara’s Commentary:
 Com.—‘What none breathes with the breath’ means ‘what none perceives, like odour, with the earthly breath filling the nostrils and connected with the activity of the mind and life.’ ‘But by which, etc.,’ means ‘by the enlightening intelligence of the Atman, breath is made to move towards its objects.’ All the rest ‘tadeva, etc,’ has already been explained.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते ।
 तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ९ ॥
 यत् प्राणेन घ्राणेन पार्थिवेन नासिकापुटान्तरवस्थितेनान्तःकरणप्राणवृत्तिभ्यां सहितेन यन्न प्राणिति गन्धवन्न विषयीकरोति, येन चैतन्यात्मज्योतिषावभास्यत्वेन स्वविषयं प्रति प्राणः प्रणीयते तदेवेत्यादि सर्वं समानम् ॥
 इति प्रथमखण्डभाष्यम् ॥
-
+</details>
 </details>
 
 ## द्वितीयः खण्डः
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/2/AKP/?u=KP_C02_V01_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदि मन्यसे सुवेदेति दभ्रमेवापि नूनं त्वं वेत्थ ब्रह्मणो रूपं यदस्य त्वं यदस्य देवेष्वथ नु मीमांस्यमेव ते मन्ये विदितम् ॥ १ ॥
+एवं हेयोपादेयविपरीतस्त्वमात्मा ब्रह्मेति प्रत्यायितः शिष्यः अहमेव ब्रह्मेति सुष्ठु वेदाहमिति मा गृह्णीयादित्याशयादाहाचार्यः शिष्यबुद्धिविचालनार्थम् — यदीत्यादि । नन्विष्टैव सु वेदाहम् इति निश्चिता प्रतिपत्तिः । सत्यम् , इष्टा निश्चिता प्रतिपत्तिः ; न हि सु वेदाहमिति । यद्धि वेद्यं वस्तु विषयीभवति, तत्सुष्ठु वेदितुं शक्यम् , दाह्यमिव दग्धुम् अग्नेर्दग्धुः न त्वग्नेः स्वरूपमेव । सर्वस्य हि वेदितुः स्वात्मा ब्रह्मेति सर्ववेदान्तानां सुनिश्चितोऽर्थः । इह च तदेव प्रतिपादितं प्रश्नप्रतिवचनोक्त्या ‘श्रोत्रस्य श्रोत्रम्’(के. उ. १ । २) इत्याद्यया । ‘यद्वाचानभ्युदितम्’(के. उ. १ । ५) इति च विशेषतोऽवधारितम् । ब्रह्मवित्सम्प्रदायनिश्चयश्चोक्तः ‘अन्यदेव तद्विदितादथो अविदितादधि’(के. उ. १ । ४) इति । उपन्यस्तमुपसंहरिष्यति च ‘अविज्ञातं विजानतां विज्ञातमविजानताम्’(के. उ. २ । ३) इति । तस्माद्युक्तमेव शिष्यस्य सुवेदेति बुद्धिं निराकर्तुम् । न हि वेदिता वेदितुर्वेदितुं शक्यः, अग्निर्दग्धुरिव दग्धुमग्नेः । न चान्यो वेदिता ब्रह्मणोऽस्ति यस्य वेद्यमन्यत्स्याद्ब्रह्म । ‘नान्यदतोऽस्ति विज्ञातृ’(बृ. उ. ३ । ८ । ११) इत्यन्यो विज्ञाता प्रतिषिध्यते । तस्मात् सुष्ठु वेदाहं ब्रह्मेति प्रतिपत्तिर्मिथ्यैव । तस्माद्युक्तमेवाहाचार्यो यदीत्यादि । यदि कदाचित् मन्यसे सुवेदेति सुष्ठु वेदाहं ब्रह्मेति । कदाचिद्यथाश्रुतं दुर्विज्ञेयमपि क्षीणदोषः सुमेधाः कश्चित्प्रतिपद्यते कश्चिन्नेति साशङ्कमाह यदीत्यादि । दृष्टं च ‘य एषोऽक्षिणि पुरुषो दृश्यत एष आत्मेति होवाचैतदमृतमभयमेतद्ब्रह्म’(छा. उ. ८ । ७ । ४) इत्युक्ते प्राजापत्यः पण्डितोऽप्यसुरराड्विरोचनः स्वभावदोषवशादनुपपद्यमानमपि विपरीतमर्थं शरीरमात्मेति प्रतिपन्नः । तथेन्द्रो देवराट् सकृद्द्विस्त्रिरुक्तं चाप्रतिपद्यमानः स्वभावदोषक्षयमपेक्ष्य चतुर्थे पर्याये प्रथमोक्तमेव ब्रह्म प्रतिपन्नवान् । लोकेऽपि एकस्माद्गुरोः शृण्वतां कश्चिद्यथावत्प्रतिपद्यते कश्चिदयथावत् कश्चिद्विपरीतं कश्चिन्न प्रतिपद्यते । किमु वक्तव्यमतीन्द्रियमात्मतत्त्वम् । अत्र हि विप्रतिपन्नाः सदसद्वादिनस्तार्किकाः सर्वे । तस्माद्विदितं ब्रह्मेति सुनिश्चितोक्तमपि विषमप्रतिपत्तित्वात् यदि मन्यसे इत्यादि साशङ्कं वचनं युक्तमेवाचार्यस्य । दभ्रम् अल्पमेवापि नूनं त्वं वेत्थ जानीषे ब्रह्मणो रूपम् । किमनेकानि ब्रह्मणो रूपाणि महान्त्यर्भकाणि च, येनाह दभ्रमेवेत्यादि ? बाढम् । अनेकानि हि नामरूपोपाधिकृतानि ब्रह्मणो रूपाणि, न स्वतः । स्वतस्तु ‘अशब्दमस्पर्शमरूपमव्ययं तथारसं नित्यमगन्धवच्च यत्’(क. उ. १ । ३ । १५) इति शब्दादिभिः सह रूपाणि प्रतिषिध्यन्ते । ननु येनैव धर्मेण यद्रूप्यते तदेव तस्य स्वरूपमिति ब्रह्मणोऽपि येन विशेषेण निरूपणं तदेव तस्य स्वरूपं स्यात् । अत उच्यते — चैतन्यम् , पृथिव्यादीनामन्यतमस्य सर्वेषां विपरिणतानां वा धर्मो न भवति, तथा श्रोत्रादीनामन्तःकरणस्य च धर्मो न भवतीति ब्रह्मणो रूपमिति ब्रह्म रूप्यते चैतन्येन । तथा चोक्तम् । ‘विज्ञानमानन्दं ब्रह्म’(बृ. उ. ३ । ९ । ७) ‘विज्ञानघन एव’(बृ. उ. २ । ४ । १२) ‘सत्यं ज्ञानमनन्तं ब्रह्म’(तै. उ. २ । १ । १) ‘प्रज्ञानं ब्रह्म’(ऐ. उ. ३ । १ । ३) इति च ब्रह्मणो रूपं निर्दिष्टं श्रुतिषु । सत्यमेवम् ; तथापि तदन्तःकरणदेहेन्द्रियोपाधिद्वारेणैव विज्ञानादिशब्दैर्निर्दिश्यते, तदनुकारित्वाद्देहादिवृद्धिसङ्कोचच्छेदादिषु नाशेषु च, न स्वतः । स्वतस्तु ‘अविज्ञातं विजानतां विज्ञातमविजानताम्’ इति स्थितं भविष्यति । ‘यदस्य ब्रह्मणो रूपम्’ इति पूर्वेण सम्बन्धः । न केवलमध्यात्मोपाधिपरिच्छिन्नस्यास्य ब्रह्मणो रूपं त्वमल्पं वेत्थ ; यदप्यधिदैवतोपाधिपरिच्छिन्नस्यास्य ब्रह्मणो रूपं देवेषु वेत्थ त्वम् , तदपि नूनं दभ्रमेव वेत्थ इति मन्येऽहम् । यदध्यात्मं यदधिदैवं यदपि देवेषु तदपि चोपाधिपरिच्छिन्नत्वाद्दभ्रत्वान्न निवर्तते । यत्तु विध्वस्तसर्वोपाधिविशेषं शान्तमनन्तमेकमद्वैतं भूमाख्यं नित्यं ब्रह्म, न तत्सुवेद्यमित्यभिप्रायः । यत एवम् अथ नु तस्मात् मन्ये अद्यापि मीमांस्यं विचार्यमेव ते तव ब्रह्म । एवमाचार्योक्तः शिष्यः एकान्ते उपविष्टः समाहितः सन् , यथोक्तमाचार्येण आगममर्थतो विचार्य, तर्कतश्च निर्धार्य, स्वानुभवं कृत्वा, आचार्यसकाशमुपगम्य, उवाच — मन्येऽहमथेदानीं विदितं ब्रह्मेति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Fearing that the disciple, to whom has been brought home the conviction, "You are the Self, which is opposed to the acceptable and the unacceptable, and which is Brahman", may jump to the conclusion, "I know myself well enough that I, indeed, am Brahman", the teacher, with a view to dispelling that notion of the disciple, says, "If you think" etc.
@@ -836,11 +933,10 @@ Com.—The preceptor, fearing that, the disciple persuaded to believe that lie i
 ‘Atha nu,’ ‘therefore.’ ‘Mimamsyam,’ ‘worthy of enquiry.’ Thus addressed by the preceptor, the disciple sat in solitude all composed, discussed within himself the meaning of the Agama as pointed out by his Guru (preceptor), arrived at a conclusion by his reasoning, realised it in himself, approached the preceptor and exclaimed “I think I now know Brahman.”
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यदि मन्यसे सुवेदेति दभ्रमेवापि नूनं त्वं वेत्थ ब्रह्मणो रूपं यदस्य त्वं यदस्य देवेष्वथ नु मीमांस्यमेव ते मन्ये विदितम् ॥ १ ॥
 एवं हेयोपादेयविपरीतस्त्वमात्मा ब्रह्मेति प्रत्यायितः शिष्यः अहमेव ब्रह्मेति सुष्ठु वेदाहमिति मा गृह्णीयादित्याशयादाहाचार्यः शिष्यबुद्धिविचालनार्थम् — यदीत्यादि । नन्विष्टैव सु वेदाहम् इति निश्चिता प्रतिपत्तिः । सत्यम् , इष्टा निश्चिता प्रतिपत्तिः ; न हि सु वेदाहमिति । यद्धि वेद्यं वस्तु विषयीभवति, तत्सुष्ठु वेदितुं शक्यम् , दाह्यमिव दग्धुम् अग्नेर्दग्धुः न त्वग्नेः स्वरूपमेव । सर्वस्य हि वेदितुः स्वात्मा ब्रह्मेति सर्ववेदान्तानां सुनिश्चितोऽर्थः । इह च तदेव प्रतिपादितं प्रश्नप्रतिवचनोक्त्या ‘श्रोत्रस्य श्रोत्रम्’(के. उ. १ । २) इत्याद्यया । ‘यद्वाचानभ्युदितम्’(के. उ. १ । ५) इति च विशेषतोऽवधारितम् । ब्रह्मवित्सम्प्रदायनिश्चयश्चोक्तः ‘अन्यदेव तद्विदितादथो अविदितादधि’(के. उ. १ । ४) इति । उपन्यस्तमुपसंहरिष्यति च ‘अविज्ञातं विजानतां विज्ञातमविजानताम्’(के. उ. २ । ३) इति । तस्माद्युक्तमेव शिष्यस्य सुवेदेति बुद्धिं निराकर्तुम् । न हि वेदिता वेदितुर्वेदितुं शक्यः, अग्निर्दग्धुरिव दग्धुमग्नेः । न चान्यो वेदिता ब्रह्मणोऽस्ति यस्य वेद्यमन्यत्स्याद्ब्रह्म । ‘नान्यदतोऽस्ति विज्ञातृ’(बृ. उ. ३ । ८ । ११) इत्यन्यो विज्ञाता प्रतिषिध्यते । तस्मात् सुष्ठु वेदाहं ब्रह्मेति प्रतिपत्तिर्मिथ्यैव । तस्माद्युक्तमेवाहाचार्यो यदीत्यादि । यदि कदाचित् मन्यसे सुवेदेति सुष्ठु वेदाहं ब्रह्मेति । कदाचिद्यथाश्रुतं दुर्विज्ञेयमपि क्षीणदोषः सुमेधाः कश्चित्प्रतिपद्यते कश्चिन्नेति साशङ्कमाह यदीत्यादि । दृष्टं च ‘य एषोऽक्षिणि पुरुषो दृश्यत एष आत्मेति होवाचैतदमृतमभयमेतद्ब्रह्म’(छा. उ. ८ । ७ । ४) इत्युक्ते प्राजापत्यः पण्डितोऽप्यसुरराड्विरोचनः स्वभावदोषवशादनुपपद्यमानमपि विपरीतमर्थं शरीरमात्मेति प्रतिपन्नः । तथेन्द्रो देवराट् सकृद्द्विस्त्रिरुक्तं चाप्रतिपद्यमानः स्वभावदोषक्षयमपेक्ष्य चतुर्थे पर्याये प्रथमोक्तमेव ब्रह्म प्रतिपन्नवान् । लोकेऽपि एकस्माद्गुरोः शृण्वतां कश्चिद्यथावत्प्रतिपद्यते कश्चिदयथावत् कश्चिद्विपरीतं कश्चिन्न प्रतिपद्यते । किमु वक्तव्यमतीन्द्रियमात्मतत्त्वम् । अत्र हि विप्रतिपन्नाः सदसद्वादिनस्तार्किकाः सर्वे । तस्माद्विदितं ब्रह्मेति सुनिश्चितोक्तमपि विषमप्रतिपत्तित्वात् यदि मन्यसे इत्यादि साशङ्कं वचनं युक्तमेवाचार्यस्य । दभ्रम् अल्पमेवापि नूनं त्वं वेत्थ जानीषे ब्रह्मणो रूपम् । किमनेकानि ब्रह्मणो रूपाणि महान्त्यर्भकाणि च, येनाह दभ्रमेवेत्यादि ? बाढम् । अनेकानि हि नामरूपोपाधिकृतानि ब्रह्मणो रूपाणि, न स्वतः । स्वतस्तु ‘अशब्दमस्पर्शमरूपमव्ययं तथारसं नित्यमगन्धवच्च यत्’(क. उ. १ । ३ । १५) इति शब्दादिभिः सह रूपाणि प्रतिषिध्यन्ते । ननु येनैव धर्मेण यद्रूप्यते तदेव तस्य स्वरूपमिति ब्रह्मणोऽपि येन विशेषेण निरूपणं तदेव तस्य स्वरूपं स्यात् । अत उच्यते — चैतन्यम् , पृथिव्यादीनामन्यतमस्य सर्वेषां विपरिणतानां वा धर्मो न भवति, तथा श्रोत्रादीनामन्तःकरणस्य च धर्मो न भवतीति ब्रह्मणो रूपमिति ब्रह्म रूप्यते चैतन्येन । तथा चोक्तम् । ‘विज्ञानमानन्दं ब्रह्म’(बृ. उ. ३ । ९ । ७) ‘विज्ञानघन एव’(बृ. उ. २ । ४ । १२) ‘सत्यं ज्ञानमनन्तं ब्रह्म’(तै. उ. २ । १ । १) ‘प्रज्ञानं ब्रह्म’(ऐ. उ. ३ । १ । ३) इति च ब्रह्मणो रूपं निर्दिष्टं श्रुतिषु । सत्यमेवम् ; तथापि तदन्तःकरणदेहेन्द्रियोपाधिद्वारेणैव विज्ञानादिशब्दैर्निर्दिश्यते, तदनुकारित्वाद्देहादिवृद्धिसङ्कोचच्छेदादिषु नाशेषु च, न स्वतः । स्वतस्तु ‘अविज्ञातं विजानतां विज्ञातमविजानताम्’ इति स्थितं भविष्यति । ‘यदस्य ब्रह्मणो रूपम्’ इति पूर्वेण सम्बन्धः । न केवलमध्यात्मोपाधिपरिच्छिन्नस्यास्य ब्रह्मणो रूपं त्वमल्पं वेत्थ ; यदप्यधिदैवतोपाधिपरिच्छिन्नस्यास्य ब्रह्मणो रूपं देवेषु वेत्थ त्वम् , तदपि नूनं दभ्रमेव वेत्थ इति मन्येऽहम् । यदध्यात्मं यदधिदैवं यदपि देवेषु तदपि चोपाधिपरिच्छिन्नत्वाद्दभ्रत्वान्न निवर्तते । यत्तु विध्वस्तसर्वोपाधिविशेषं शान्तमनन्तमेकमद्वैतं भूमाख्यं नित्यं ब्रह्म, न तत्सुवेद्यमित्यभिप्रायः । यत एवम् अथ नु तस्मात् मन्ये अद्यापि मीमांस्यं विचार्यमेव ते तव ब्रह्म । एवमाचार्योक्तः शिष्यः एकान्ते उपविष्टः समाहितः सन् , यथोक्तमाचार्येण आगममर्थतो विचार्य, तर्कतश्च निर्धार्य, स्वानुभवं कृत्वा, आचार्यसकाशमुपगम्य, उवाच — मन्येऽहमथेदानीं विदितं ब्रह्मेति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - सर्वस्य हीति ।</summary>
@@ -926,8 +1022,18 @@ Com.—The preceptor, fearing that, the disciple persuaded to believe that lie i
 वेद्यत्वे घटादिवदनात्मत्वादिप्रसङ्गादित्यादितर्कत आत्मनो वेद्यं ब्रह्म न भवत्येवेति निर्धार्याज्ञानसंशयाद्यभावेन स्वानुभवं कृत्वेत्यर्थः ॥ ९ – १ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/2/AKP/?u=KP_C02_V02_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाहं मन्ये सुवेदेति नो न वेदेति वेद च ।
+यो नस्तद्वेद तद्वेद नो न वेदेति वेद च ॥ २ ॥
+कथमिति, शृणु — न अहं मन्ये सुवेदेति, नैवाहं मन्ये सु वेद ब्रह्मेति । नैव तर्हि विदितं त्वया ब्रह्मेत्युक्ते आह — नो न वेदेति वेद च । वेद चेति च—शब्दात् न वेद च । ननु विप्रतिषिद्धं नाह मन्ये सुवेदेति, नो न वेदेति, वेद च इति । यदि न मन्यसे सुवेदेति, कथं मन्यसे वेद चेति । अथ मन्यसे वेदैवेति, कथं न मन्यसे सुवेदेति । एकं वस्तु येन ज्ञायते, तेनैव तदेव वस्तु न सुविज्ञायत इति विप्रतिषिद्धं संशयविपर्ययौ वर्जयित्वा । न च ब्रह्म संशयितत्वेन ज्ञेयं विपरीतत्वेन वेति नियन्तुं शक्यम् । संशयविपर्ययौ हि सर्वत्रानर्थकरत्वेनैव प्रसिद्धौ । एवमाचार्येण विचाल्यमानोऽपि शिष्यो न विचचाल, ‘अन्यदेव तद्विदितादथो अविदितादधि’(के. उ. १ । ४) इत्याचार्योक्तागमसम्प्रदायबलात् उपपत्त्यनुभवबलाच्च ; जगर्ज च ब्रह्मविद्यायां दृढनिश्चयतां दर्शयन्नात्मनः । कथमित्युच्यते — यः यः कश्चित् नः अस्माकं सब्रह्मचारिणां मध्ये तत् मदुक्तं वचनं तत्त्वतो वेद, सः तत् ब्रह्म वेद । किं पुनस्तद्वचनमित्यत आह — नो न वेदेति वेद च इति । यदेव ‘अन्यदेव तद्विदितादथो अविदितादधि’ इत्युक्तम् , तदेव वस्तु अनुमानानुभवाभ्यां संयोज्य निश्चितं वाक्यान्तरेण नो न वेदेति वेद च इत्यवोचत् आचार्यबुद्धिसंवादार्थं मन्दबुद्धिग्रहणव्यपोहार्थं च । तथा च गर्जितमुपपन्नं भवति ‘यो नस्तद्वेद तद्वेद’ इति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Na aham manye suveda iti, I do not think, "I know Brahman well enough." Being told (by the teacher), "Then Brahman is not certainly known by you", (the disciple) replies, "No na veda iti, veda ca, not that I do not know Brahman: and I know, too." From the use of the word ca (and), in the expression veda ca, we are to understand, “Na veda ca, and I do not know, as well.”
@@ -945,12 +1051,11 @@ Shankara’s Commentary:
 Com.—On being asked how, the disciple says: “Listen. I do not think I know Brahman well.” “Then is the Brahman not known by thee?” Thus questioned, the disciple says “Not that I do not know, I know too;” the word too in ‘I know too’ means ‘I do not know too.’ Is it not contradictory: ‘I think I know not Brahman well etc.?’ If thou dost not think thou knowest well, how then dost thou think thou knowest also? If again thou thinkest thou certainly knowest, then how dost thou think thou knowest not well? To say that a thing is not known well by the man who knows it is a contradiction, the cases of doubt and false knowledge being left out of consideration. Nor is it possible to lay down a restrictive rule that the knowledge of Brahman should be doubtful or false. It is well known that under any circumstances, doubtful or false knowledge works great evil. Though thus attempted to be shaken in his conviction by the preceptor the disciple was not shaken. From the tradition which his master had explained to him, i.e., that the Self is something other than both the known and the unknown, from the reasonableness of the doctrine and from the strength of his own experience, the disciple loudly exclaimed, showing the firmness of bis knowledge of the Brahman. How lie exclaimed is thus stated. ‘He of us,’ i.e., my co-disciple, who correctly understands what I have said, knows That (Brahman). The words he referred to are ‘not that I do not know. I know too.’ What was defined by the expression ‘that is something other than both the known and the unknown’, the disciple discussed and decided from inference and from experience; and in order to see whether the preceptor’s views agreed with his own and to counteract any false conclusion, which dull persons may have arrived at, he expressed the same in different words: ‘not that I do not know; I know too.’ The confident exclamation of the disciple ‘He of us. etc.,’ is accordingly appropriate.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 नाहं मन्ये सुवेदेति नो न वेदेति वेद च ।
 यो नस्तद्वेद तद्वेद नो न वेदेति वेद च ॥ २ ॥
 कथमिति, शृणु — न अहं मन्ये सुवेदेति, नैवाहं मन्ये सु वेद ब्रह्मेति । नैव तर्हि विदितं त्वया ब्रह्मेत्युक्ते आह — नो न वेदेति वेद च । वेद चेति च—शब्दात् न वेद च । ननु विप्रतिषिद्धं नाह मन्ये सुवेदेति, नो न वेदेति, वेद च इति । यदि न मन्यसे सुवेदेति, कथं मन्यसे वेद चेति । अथ मन्यसे वेदैवेति, कथं न मन्यसे सुवेदेति । एकं वस्तु येन ज्ञायते, तेनैव तदेव वस्तु न सुविज्ञायत इति विप्रतिषिद्धं संशयविपर्ययौ वर्जयित्वा । न च ब्रह्म संशयितत्वेन ज्ञेयं विपरीतत्वेन वेति नियन्तुं शक्यम् । संशयविपर्ययौ हि सर्वत्रानर्थकरत्वेनैव प्रसिद्धौ । एवमाचार्येण विचाल्यमानोऽपि शिष्यो न विचचाल, ‘अन्यदेव तद्विदितादथो अविदितादधि’(के. उ. १ । ४) इत्याचार्योक्तागमसम्प्रदायबलात् उपपत्त्यनुभवबलाच्च ; जगर्ज च ब्रह्मविद्यायां दृढनिश्चयतां दर्शयन्नात्मनः । कथमित्युच्यते — यः यः कश्चित् नः अस्माकं सब्रह्मचारिणां मध्ये तत् मदुक्तं वचनं तत्त्वतो वेद, सः तत् ब्रह्म वेद । किं पुनस्तद्वचनमित्यत आह — नो न वेदेति वेद च इति । यदेव ‘अन्यदेव तद्विदितादथो अविदितादधि’ इत्युक्तम् , तदेव वस्तु अनुमानानुभवाभ्यां संयोज्य निश्चितं वाक्यान्तरेण नो न वेदेति वेद च इत्यवोचत् आचार्यबुद्धिसंवादार्थं मन्दबुद्धिग्रहणव्यपोहार्थं च । तथा च गर्जितमुपपन्नं भवति ‘यो नस्तद्वेद तद्वेद’ इति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यदेवान्यदेवेति ।</summary>
@@ -966,8 +1071,18 @@ Com.—On being asked how, the disciple says: “Listen. I do not think I know B
 आचार्यम्बुद्धिसम्वादे सत्यर्थान्तरानभिधाने सतीत्यर्थः ॥ १० - २ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/2/AKP/?u=KP_C02_V03_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यस्यामतं तस्य मतं मतं यस्य न वेद सः ।
+अविज्ञातं विजानतां विज्ञातमविजानताम् ॥ ३ ॥
+शिष्याचार्यसंवादात्प्रतिनिवृत्य स्वेन रूपेण श्रुतिः समस्तसंवादनिर्वृत्तमर्थमेव बोधयति — यस्यामतमित्यादिना । यस्य ब्रह्मविदः अमतम् अविज्ञातम् अविदितं ब्रह्मेति मतम् अभिप्रायः निश्चयः, तस्य मतं ज्ञातं सम्यग्ब्रह्मेत्यभिप्रायः । यस्य पुनः मतं ज्ञातं विदितं मया ब्रह्मेति निश्चयः, न वेदैव सः न ब्रह्म विजानाति सः । विद्वदविदुषोर्यर्थोक्तौ पक्षाववधारयति — अविज्ञातं विजानतामिति, अविज्ञातम् अमतम् अविदितमेव ब्रह्म विजानतां सम्यग्विदितवतामित्येतत् । विज्ञातं विदितं ब्रह्म अविजानताम् असम्यग्दर्शिनाम् , इन्द्रियमनोबुद्धिष्वेवात्मदर्शिनामित्यर्थः ; न त्वत्यन्तमेवाव्युत्पन्नबुद्धीनाम् । न हि तेषां विज्ञातमस्माभिर्ब्रह्मेति मतिर्भवति । इन्द्रियमनोबुद्ध्युपाधिष्वात्मदर्शिनां तु ब्रह्मोपाधिविवेकानुपलम्भात् , बुद्ध्याद्युपाधेश्च विज्ञातत्वात् विदितं ब्रह्मेत्युपपद्यते भ्रान्तिरित्यतः असम्यग्दर्शनं पूर्वपक्षत्वेनोपन्यस्यते — विज्ञातमविजानतामिति । अथवा हेत्वर्थ उत्तरार्धोऽविज्ञातमित्यादिः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Stepping aside from the dialogue between the teacher and the taught, the Upaniṣad, speaking for itself, presents in these words, yasyāmatam etc., the whole of the conclusion arrived at through the dialogue:
@@ -983,12 +1098,11 @@ Shankara’s Commentary:
 Com.—Turning from the concurring views of the preceptor and the disciple, the Sruti speaking for itself conveys in this text the view about which there is no disagreement. The purport is that to the knower of the Brahman whose firm conviction is that the Brahman is unknowable, the Brahman is well known. But he, whose conviction is that the Brahman is known by him, certainly knows not the Brahman. The latter half of the text only states those two distinct conclusions of the wise and ignorant man more emphatically. To those who know well, the Brahman is certainly (a thing) unknown; but to those w ho do not see well, i.e., who confound the Atman with the sensory organs, the mind and the conditioned intelligence [ Buddhi ], Brahman is certainly not known, but not to those who are extremely ignorant; for, in the case of these, the thought ‘Brahman is known by us’ never arises. In the case of those who find the Atman in the conditioned organs of sense, mind and intelligence, the false notion ‘I know Brahman’ is quite possible, because they cannot discriminate between Brahman and these conditions and because the conditions of intelligence, etc., are known to them. It is to show that such knowledge of the Brahman is fallacious that the latter half of the text is introduced. Or, the latter half ‘Avijnatam, etc..’ may be construed as furnishing a reason for the view propounded in the former.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यस्यामतं तस्य मतं मतं यस्य न वेद सः ।
 अविज्ञातं विजानतां विज्ञातमविजानताम् ॥ ३ ॥
 शिष्याचार्यसंवादात्प्रतिनिवृत्य स्वेन रूपेण श्रुतिः समस्तसंवादनिर्वृत्तमर्थमेव बोधयति — यस्यामतमित्यादिना । यस्य ब्रह्मविदः अमतम् अविज्ञातम् अविदितं ब्रह्मेति मतम् अभिप्रायः निश्चयः, तस्य मतं ज्ञातं सम्यग्ब्रह्मेत्यभिप्रायः । यस्य पुनः मतं ज्ञातं विदितं मया ब्रह्मेति निश्चयः, न वेदैव सः न ब्रह्म विजानाति सः । विद्वदविदुषोर्यर्थोक्तौ पक्षाववधारयति — अविज्ञातं विजानतामिति, अविज्ञातम् अमतम् अविदितमेव ब्रह्म विजानतां सम्यग्विदितवतामित्येतत् । विज्ञातं विदितं ब्रह्म अविजानताम् असम्यग्दर्शिनाम् , इन्द्रियमनोबुद्धिष्वेवात्मदर्शिनामित्यर्थः ; न त्वत्यन्तमेवाव्युत्पन्नबुद्धीनाम् । न हि तेषां विज्ञातमस्माभिर्ब्रह्मेति मतिर्भवति । इन्द्रियमनोबुद्ध्युपाधिष्वात्मदर्शिनां तु ब्रह्मोपाधिविवेकानुपलम्भात् , बुद्ध्याद्युपाधेश्च विज्ञातत्वात् विदितं ब्रह्मेत्युपपद्यते भ्रान्तिरित्यतः असम्यग्दर्शनं पूर्वपक्षत्वेनोपन्यस्यते — विज्ञातमविजानतामिति । अथवा हेत्वर्थ उत्तरार्धोऽविज्ञातमित्यादिः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - अथवा हेत्वर्थ इति ।</summary>
@@ -996,8 +1110,18 @@ Com.—Turning from the concurring views of the preceptor and the disciple, the 
 लोेके शुक्त्यादितत्त्वं विजानतां यतोऽध्यस्तं रूप्याद्यविज्ञातं भवति । अजानतामेव त्वध्यस्तं विज्ञातं भवतीति प्रसिद्धम् । तथा ब्रह्मणि ज्ञेयत्वस्याध्यस्तत्वादेव तत्त्वविदो न ज्ञातं ब्रह्म पश्यन्तीयर्थः ॥ ११ - ३ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/2/AKP/?u=KP_C02_V04_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रतिबोधविदितं मतममृतत्वं हि विन्दते ।
+आत्मना विन्दते वीर्यं विद्यया विन्दतेऽमृतम् ॥ ४ ॥
+‘अविज्ञातं विजानताम्’(के. उ. २ । ३) इत्यवधृतम् । यदि ब्रह्मात्यन्तमेवाविज्ञातम् , लौकिकानां ब्रह्मविदां चाविशेषः प्राप्तः । ‘अविज्ञातं विजानताम्’ इति च परस्परविरुद्धम् । कथं तु तद्ब्रह्म सम्यग्विदितं भवतीत्येवमर्थमाह — प्रतिबोधविदितं बोधं बोधं प्रति विदितम् । बोधशब्देन बौद्धाः प्रत्यया उच्यन्ते । सर्वे प्रत्यया विषयीभवन्ति यस्य, स आत्मा सर्वबोधान्प्रतिबुध्यते सर्वप्रत्ययदर्शी चिच्छक्तिस्वरूपमात्रः प्रत्ययैरेव प्रत्ययेष्वविशिष्टतया लक्ष्यते ; नान्यद्द्वारमन्तरात्मनो विज्ञानाय । अतः प्रत्ययप्रत्यगात्मतया विदितं ब्रह्म यदा, तदा तत् मतं तत्सम्यग्दर्शनमित्यर्थः सर्वप्रत्ययदर्शित्वे चोपजननापायवर्जितदृक्स्वरूपता नित्यत्वं विशुद्धस्वरूपत्वमात्मत्वं निर्विशेषतैकत्वं च सर्वभूतेषु सिद्धं भवेत् , लक्षणभेदाभावाद्व्योम्न इव घटगिरिगुहादिषु । विदिताविदिताभ्यामन्यद्ब्रह्मेत्यागमवाक्यार्थ एवं परिशुद्ध एवोपसंहृतो भवति । ‘दृष्टेद्रष्टा श्रुतेः श्रोता मतेर्मन्ता विज्ञातेर्विज्ञाता’(बृ. उ. ३ । ४ । २) इति हि श्रुत्यन्तरम् । यदा पुनर्बोधक्रियाकर्तेति बोधक्रियालक्षणेन तत्कर्तारं विजानातीति बोधलक्षणेन विदितं प्रतिबोधविदितमिति व्याख्यायते, यथा यो वृक्षशाखाश्चालयति स वायुरिति तद्वत् ; तदा बोधक्रियाशक्तिमानात्मा द्रव्यम् , न बोधस्वरूप एव । बोधस्तु जायते विनश्यति च । यदा बोधो जायते, तदा बोधक्रियया सविशेषः । यदा बोधो नश्यति, तदा नष्टबोधो द्रव्यमात्रं निर्विशेषः । तत्रैवं सति विक्रियात्मकः सावयवोऽनित्योऽशुद्ध इत्यादयो दोषा न परिहर्तुं शक्यन्ते । यदपि काणादानाम् आत्ममनःसंयोगजो बोध आत्मनि समवैति ; अत आत्मनि बोद्धृत्वम् , न तु विक्रियात्मक आत्मा ; द्रव्यमात्रस्तु भवति घट इव रागसमवायी । अस्मिन्पक्षेऽप्यचेतनं द्रव्यमात्रं ब्रह्मेति ‘विज्ञानमानन्दं ब्रह्म’(बृ. उ. ३ । ९ । २७) ‘प्रज्ञानं ब्रह्म’ इत्याद्याः श्रुतयो बाधिताः स्युः । आत्मनो निरवयवत्वेन प्रदेशाभावात् नित्यसंयुक्तत्वाच्च मनसः स्मृत्युत्पत्तिनियमानुपपत्तिरपरिहार्या स्यात् । संसर्गधर्मित्वं चात्मनः श्रुतिस्मृतिन्यायविरुद्धं कल्पितं स्यात् । ‘असङ्गो न हि सज्जते’(बृ. उ. ३ । ९ । २६) , ‘असक्तं सर्वभृत्’(भ. गी. १३ । १४) इति हि श्रुतिस्मृती । न्यायश्च — गुणवद्गुणवता संसृज्यते, नातुल्यजातीयम् । अतः निर्गुणं निर्विशेषं सर्वविलक्षणं केनचिदप्यतुल्यजातीयेन संसृज्यत इत्येतत् न्यायविरुद्धं भवेत् । तस्मात् नित्यालुप्तज्ञानस्वरूपज्योतिरात्मा ब्रह्मेत्ययमर्थः सर्वबोधबोद्धृत्वे आत्मनः सिध्यति, नान्यथा । तस्मात् ‘प्रतिबोधविदितं मतम्’ इति यथाव्याख्यात एवार्थोऽस्माभिः । यत्पुनः स्वसंवेद्यता प्रतिबोधविदितमित्यस्य वाक्यस्यार्थो वर्ण्यते, तत्र भवति सोपाधिकत्वे आत्मनो बुद्ध्युपाधिस्वरूपत्वेन भेदं परिकल्प्यात्मनात्मानं वेत्तीति संव्यवहारः — ‘आत्मन्येवात्मानं पश्यति’(बृ. उ. ४ । ४ । २३) ‘स्वयमेवात्मनात्मानं वेत्थ त्वं पुरुषोत्तम’(भ. गी. १० । १५) इति । न तु निरुपाधिकस्यात्मन एकत्वे स्वसंवेद्यता परसंवेद्यता वा सम्भवति । संवेदनस्वरूपत्वात्संवेदनान्तरापेक्षा च न सम्भवति, यथा प्रकाशस्य प्रकाशान्तरापेक्षाया न सम्भवः तद्वत् । बौद्धपक्षे स्वसंवेद्यतायां तु क्षणभङ्गुरत्वं निरात्मकत्वं च विज्ञानस्य स्यात् ; ‘न हि विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यतेऽविनाशित्वात्’(बृ. उ. ४ । ३ । ३०) ‘नित्यं विभुं सर्वगतम्’(मु. उ. १ । १ । ६) ‘स वा एष महानज आत्माजरोऽमरोऽमृतोऽभयः’(बृ. उ. ४ । ४ । २५) इत्याद्याः श्रुतयो बाध्येरन् । यत्पुनः प्रतिबोधशब्देन निर्निमित्तो बोधः प्रतिबोधः यथा सुप्तस्य इत्यर्थं परिकल्पयन्ति, सकृद्विज्ञानं प्रतिबोध इत्यपरे ; निर्निमित्तः सनिमित्तः सकृद्वासकृद्वा प्रतिबोध एव हि सः । अमृतत्वम् अमरणभावं स्वात्मन्यवस्थानं मोक्षं हि यस्मात् विन्दते लभते यथोक्तात्प्रतिबोधात्प्रतिबोधविदितात्मकात् , तस्मात्प्रतिबोधविदितमेव मतमित्यभिप्रायः । बोधस्य हि प्रत्यगात्मविषयत्वं च मतममृतत्वे हेतुः । न ह्यात्मनोऽनात्मत्वममृतत्वं भवति । आत्मत्वादात्मनोऽमृतत्वं निर्निमित्तमेव । एवं मर्त्यत्वमात्मनो यदविद्यया अनात्मत्वप्रतिपत्तिः । कथं पुनर्यथोक्तया आत्मविद्ययामृतत्वं विन्दत इत्यत आह — आत्मना स्वेन रूपेण विन्दते लभते वीर्यं बलं सामर्थ्यम् । धनसहायमन्त्रौषधितपोयोगकृतं वीर्यं मृत्युं न शक्नोत्यभिभवितुम् , अनित्यवस्तुकृतत्वात् ; आत्मविद्याकृतं तु वीर्यमात्मनैव विन्दते, नान्येनेत्यतोऽनन्यसाधनत्वादात्मविद्यावीर्यस्य तदेव वीर्यं मृत्युं शक्नोत्यभिभवितुम् । यत एवमात्मविद्याकृतं वीर्यमात्मनैव विन्दते, अतः विद्यया आत्मविषयया विन्दतेऽमृतम् अमृतत्वम् । ‘नायमात्मा बलहीनेन लभ्यः’(मु. उ. ३ । २ । ४) इत्याथर्वणे । अतः समर्थो हेतुः अमृतत्वं हि विन्दत इति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 It has been ascertained that Brahman is unknown to those who know. If Brahman be wholly unknown, then there remains no distinction between the ordinary people and the knowers of Brahman. Besides, the statement, "unknown to those who know", is self-contradictory. How then can Brahman be known adequately? To explain this the Upaniṣad says:
@@ -1031,12 +1155,11 @@ Com.—It has been settled that it is unknown to those who know. If Brahman he n
 Again that the Atman can be connected with any thing is itself repugnant to the Srutis, Smritis and logic. ‘The Atman is not connected with anything else; ‘The Atman unconnected with anything supports everything; so say both the Sruti and the Smriti. According to logic, too, a thing having attributes may be connected with another having attributes and not with one dissimilar in class. To say, therefore, that a thing having no attribute, undifferentiated and having nothing in common with anything else, combines with another unequal in class is illogical. Therefore, the meaning that the Atman is, by nature, knowledge and light, eternal and undecaying, can be arrived at, only if the Atman be the witness of all states of consciousness, and not otherwise. Hence the meaning of the expression ‘Pratibodhaviditam matam’ is just what we explained it to be. Some, however, explain that the drift of this portion of the text is that the Atman is knowable by itself. There the Atman is thought of as conditioned and people talk of knowing the Atman by the Atman, distinguishing as it were, the unconditioned Atman from the Atman conditioned by intelligence, etc. Thus it has been said “He sees the Atman by the Atman” and “O Best of men! know the Atman by the Atman, thyself.” It is clear that the unconditioned Atman, being one, is not capable of being known either by itself or by others. Being itself the knowing principle, it cannot stand in need of another knowing principle; just as one light cannot possibly require another light. So here. On the theory of the followers of Buddha that the Atman is known by itself, knowledge becomes momentary and no Atman as its knower is possible. It is well known that the knowledge of the knower knows no destruction, being-indestructible. Again the Srutis: ‘Him who is eternal, omnipresent and all-pervading,’ ‘This is He, great, unborn, Atman, undecaying, deathless, immortal and fearless,’ etc., would be set at naught. Some, however, construe the word ‘Pratibodha’ to mean ‘causeless perception’ as that of one who sleeps. Others yet say that the word ‘Pratibodha’ means ‘knowledge of the moment.’ (We answer) whether it has or has not a cause, whether it occurs once or is often repeated, it is still Pratibodha itself or knowledge itself. The drift is that the Brahman known as the witness of all states of consciousness is well-known, because by such knowledge, one attains immortality, i.e., being centred in one’s self, i.e., emancipation. The knowledge that the Atman is the witness of all states of consciousness is the reason for immortality. Immortality cannot possibly be the fact of the Atman becoming something other than itself. The immortality of the Atman, consisting in being Atman, is causeless; thus the mortality of the Atman consists in the mistaken belief of no ‘Atman’ induced by ignorance. How again, it may be asked, does one attain immortality by the knowledge of the Atman as already explained? It is therefore, said as follows: ‘Atmana’ means ‘by one’s own nature;’ ‘Vindate’ means ‘attains;’ ‘Viryam’ means ‘strength or capacity.’ The strength gained by wealth, retinue, mantras, medicinal herbs, devotion and yoga cannot overcome mortality, because that is produced by things themselves mortal. The strength gained by the knowledge of the Atman can be acquired by the Atman alone and not by any other means. Because the strength produced by the knowledge of the Atman does not require any other aid, that strength alone can overcome death. And because one acquires by bis Atman alone the strength produced by the knowledge of the Atman, therefore he attains immortality by the knowledge of the Atman. The Atharvana Upanishad says “This Atman cannot be attained by one devoid of strength.”
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 प्रतिबोधविदितं मतममृतत्वं हि विन्दते ।
 आत्मना विन्दते वीर्यं विद्यया विन्दतेऽमृतम् ॥ ४ ॥
 ‘अविज्ञातं विजानताम्’(के. उ. २ । ३) इत्यवधृतम् । यदि ब्रह्मात्यन्तमेवाविज्ञातम् , लौकिकानां ब्रह्मविदां चाविशेषः प्राप्तः । ‘अविज्ञातं विजानताम्’ इति च परस्परविरुद्धम् । कथं तु तद्ब्रह्म सम्यग्विदितं भवतीत्येवमर्थमाह — प्रतिबोधविदितं बोधं बोधं प्रति विदितम् । बोधशब्देन बौद्धाः प्रत्यया उच्यन्ते । सर्वे प्रत्यया विषयीभवन्ति यस्य, स आत्मा सर्वबोधान्प्रतिबुध्यते सर्वप्रत्ययदर्शी चिच्छक्तिस्वरूपमात्रः प्रत्ययैरेव प्रत्ययेष्वविशिष्टतया लक्ष्यते ; नान्यद्द्वारमन्तरात्मनो विज्ञानाय । अतः प्रत्ययप्रत्यगात्मतया विदितं ब्रह्म यदा, तदा तत् मतं तत्सम्यग्दर्शनमित्यर्थः सर्वप्रत्ययदर्शित्वे चोपजननापायवर्जितदृक्स्वरूपता नित्यत्वं विशुद्धस्वरूपत्वमात्मत्वं निर्विशेषतैकत्वं च सर्वभूतेषु सिद्धं भवेत् , लक्षणभेदाभावाद्व्योम्न इव घटगिरिगुहादिषु । विदिताविदिताभ्यामन्यद्ब्रह्मेत्यागमवाक्यार्थ एवं परिशुद्ध एवोपसंहृतो भवति । ‘दृष्टेद्रष्टा श्रुतेः श्रोता मतेर्मन्ता विज्ञातेर्विज्ञाता’(बृ. उ. ३ । ४ । २) इति हि श्रुत्यन्तरम् । यदा पुनर्बोधक्रियाकर्तेति बोधक्रियालक्षणेन तत्कर्तारं विजानातीति बोधलक्षणेन विदितं प्रतिबोधविदितमिति व्याख्यायते, यथा यो वृक्षशाखाश्चालयति स वायुरिति तद्वत् ; तदा बोधक्रियाशक्तिमानात्मा द्रव्यम् , न बोधस्वरूप एव । बोधस्तु जायते विनश्यति च । यदा बोधो जायते, तदा बोधक्रियया सविशेषः । यदा बोधो नश्यति, तदा नष्टबोधो द्रव्यमात्रं निर्विशेषः । तत्रैवं सति विक्रियात्मकः सावयवोऽनित्योऽशुद्ध इत्यादयो दोषा न परिहर्तुं शक्यन्ते । यदपि काणादानाम् आत्ममनःसंयोगजो बोध आत्मनि समवैति ; अत आत्मनि बोद्धृत्वम् , न तु विक्रियात्मक आत्मा ; द्रव्यमात्रस्तु भवति घट इव रागसमवायी । अस्मिन्पक्षेऽप्यचेतनं द्रव्यमात्रं ब्रह्मेति ‘विज्ञानमानन्दं ब्रह्म’(बृ. उ. ३ । ९ । २७) ‘प्रज्ञानं ब्रह्म’ इत्याद्याः श्रुतयो बाधिताः स्युः । आत्मनो निरवयवत्वेन प्रदेशाभावात् नित्यसंयुक्तत्वाच्च मनसः स्मृत्युत्पत्तिनियमानुपपत्तिरपरिहार्या स्यात् । संसर्गधर्मित्वं चात्मनः श्रुतिस्मृतिन्यायविरुद्धं कल्पितं स्यात् । ‘असङ्गो न हि सज्जते’(बृ. उ. ३ । ९ । २६) , ‘असक्तं सर्वभृत्’(भ. गी. १३ । १४) इति हि श्रुतिस्मृती । न्यायश्च — गुणवद्गुणवता संसृज्यते, नातुल्यजातीयम् । अतः निर्गुणं निर्विशेषं सर्वविलक्षणं केनचिदप्यतुल्यजातीयेन संसृज्यत इत्येतत् न्यायविरुद्धं भवेत् । तस्मात् नित्यालुप्तज्ञानस्वरूपज्योतिरात्मा ब्रह्मेत्ययमर्थः सर्वबोधबोद्धृत्वे आत्मनः सिध्यति, नान्यथा । तस्मात् ‘प्रतिबोधविदितं मतम्’ इति यथाव्याख्यात एवार्थोऽस्माभिः । यत्पुनः स्वसंवेद्यता प्रतिबोधविदितमित्यस्य वाक्यस्यार्थो वर्ण्यते, तत्र भवति सोपाधिकत्वे आत्मनो बुद्ध्युपाधिस्वरूपत्वेन भेदं परिकल्प्यात्मनात्मानं वेत्तीति संव्यवहारः — ‘आत्मन्येवात्मानं पश्यति’(बृ. उ. ४ । ४ । २३) ‘स्वयमेवात्मनात्मानं वेत्थ त्वं पुरुषोत्तम’(भ. गी. १० । १५) इति । न तु निरुपाधिकस्यात्मन एकत्वे स्वसंवेद्यता परसंवेद्यता वा सम्भवति । संवेदनस्वरूपत्वात्संवेदनान्तरापेक्षा च न सम्भवति, यथा प्रकाशस्य प्रकाशान्तरापेक्षाया न सम्भवः तद्वत् । बौद्धपक्षे स्वसंवेद्यतायां तु क्षणभङ्गुरत्वं निरात्मकत्वं च विज्ञानस्य स्यात् ; ‘न हि विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यतेऽविनाशित्वात्’(बृ. उ. ४ । ३ । ३०) ‘नित्यं विभुं सर्वगतम्’(मु. उ. १ । १ । ६) ‘स वा एष महानज आत्माजरोऽमरोऽमृतोऽभयः’(बृ. उ. ४ । ४ । २५) इत्याद्याः श्रुतयो बाध्येरन् । यत्पुनः प्रतिबोधशब्देन निर्निमित्तो बोधः प्रतिबोधः यथा सुप्तस्य इत्यर्थं परिकल्पयन्ति, सकृद्विज्ञानं प्रतिबोध इत्यपरे ; निर्निमित्तः सनिमित्तः सकृद्वासकृद्वा प्रतिबोध एव हि सः । अमृतत्वम् अमरणभावं स्वात्मन्यवस्थानं मोक्षं हि यस्मात् विन्दते लभते यथोक्तात्प्रतिबोधात्प्रतिबोधविदितात्मकात् , तस्मात्प्रतिबोधविदितमेव मतमित्यभिप्रायः । बोधस्य हि प्रत्यगात्मविषयत्वं च मतममृतत्वे हेतुः । न ह्यात्मनोऽनात्मत्वममृतत्वं भवति । आत्मत्वादात्मनोऽमृतत्वं निर्निमित्तमेव । एवं मर्त्यत्वमात्मनो यदविद्यया अनात्मत्वप्रतिपत्तिः । कथं पुनर्यथोक्तया आत्मविद्ययामृतत्वं विन्दत इत्यत आह — आत्मना स्वेन रूपेण विन्दते लभते वीर्यं बलं सामर्थ्यम् । धनसहायमन्त्रौषधितपोयोगकृतं वीर्यं मृत्युं न शक्नोत्यभिभवितुम् , अनित्यवस्तुकृतत्वात् ; आत्मविद्याकृतं तु वीर्यमात्मनैव विन्दते, नान्येनेत्यतोऽनन्यसाधनत्वादात्मविद्यावीर्यस्य तदेव वीर्यं मृत्युं शक्नोत्यभिभवितुम् । यत एवमात्मविद्याकृतं वीर्यमात्मनैव विन्दते, अतः विद्यया आत्मविषयया विन्दतेऽमृतम् अमृतत्वम् । ‘नायमात्मा बलहीनेन लभ्यः’(मु. उ. ३ । २ । ४) इत्याथर्वणे । अतः समर्थो हेतुः अमृतत्वं हि विन्दत इति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - अवि­ज्ञा­त­मि­त्या­दिना ।</summary>
@@ -1216,8 +1339,19 @@ Again that the Atman can be connected with any thing is itself repugnant to the 
 अविद्यया देहाद्यात्मत्वप्रतिपत्तिरिति यत्तदात्मनो मर्त्यत्वं तन्निवृत्तिर्विद्याफलमित्यर्थः । वीर्यं विद्याकृतमुक्तं मुक्तत्वे दार्ढ्यं तच्च स्वाभाविकमेव मुक्तत्वं वास्तवं सर्वशरीराद्यसंसर्गित्वान्नभोवन्निरवयवत्वादेव । ततश्च नित्यमुक्त एवाहमित्यवष्टम्भो विद्याकृतं बलमित्यर्थः ॥ १२ - ४ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/2/AKP/?u=KP_C02_V05_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिः ।
+भूतेषु भूतेषु विचित्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥ ५ ॥
+कष्टा खलु सुरनरतिर्यक्प्रेतादिषु संसारदुःखबहुलेषु प्राणिनिकायेषु जन्मजरामरणरोगादिसम्प्राप्तिरज्ञानात् । अतः इह एव चेत् मनुष्योऽधिकृतः समर्थः सन् यदि अवेदीत् आत्मानं यथोक्तलक्षणं विदितवान् यथोक्तेन प्रकारेण, अथ तदा अस्ति सत्यं मनुष्यजन्मन्यस्मिन्नविनाशोऽर्थवत्ता वा सद्भावो वा परमार्थता वा सत्यं विद्यते । न चेदिहावेदीदिति, न चेत् इह जीवंश्चेत् अधिकृतः अवेदीत् न विदितवान् , तदा महती दीर्घा अनन्ता विनष्टिः विनाशनं जन्मजरामरणादिप्रबन्धाविच्छेदलक्षणा संसारगतिः । तस्मादेवं गुणदोषौ विजानन्तो ब्राह्मणाः भूतेषु भूतेषु सर्वभूतेषु स्थावरेषु चरेषु च एकमात्मतत्त्वं ब्रह्म विचित्य विज्ञाय साक्षात्कृत्य धीराः धीमन्तः प्रेत्य व्यावृत्य ममाहम्भावलक्षणादविद्यारूपादस्माल्लोकात् उपरम्य सर्वात्मैकभावमद्वैतमापन्नाः सन्तः अमृता भवन्ति ब्रह्मैव भवन्तीत्यर्थः । ‘स यो ह वै तत्परं ब्रह्म वेद ब्रह्मैव भवति’(मु. उ. ३ । २ । ९) इति श्रुतेः ॥
+इति द्वितीयखण्डभाष्यम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Cet, if—a man having scriptural sanction and ability; avedit, has known—the Self as defined and in the manner already explained; iha, here, indeed; atha then; asti satyam, there is truth, there subsist in this human birth the values consisting in long life, wealth, and holiness,footnote{"This is said by way of eulogy. (The idea is that) even worldly reality (or value), comprising long life (avināśa), wealth (arthavattā), holiness (sadbhāva), and fame, comes to the knower of Brahman (as a by-product). In reality, the result consisting in being established in Brahman follows as a necessary consequence."—A.G.} or supreme reality. Iha, here, even while living, cet, if; a competent man na avedit, has not realised; then there is mahatī, great, interminable; vinaṣṭiḥ destruction, transmigratory existence consisting in non-cessation of a continuous succession of birth, old age, death, etc. Therefore the dhīrāḥ, wise, Brāhmaṇas (the knowers of Brahman), who are thus familiar with merits and demerits; vicitya, having known, realised, the one reality of the Self; bhūteṣu bhūteṣu, in all beings moving and unmoving; pretya, turning away from, desisting from this world of ignorance—the world consisting of "I and mine"—i.e. having attained the non-dual state consisting in becoming identified with the Self of all; amṛtāḥ bhavanti, become immortal, become Brahman indeed—this is the idea; as it has been said in the Vedic text: "He who knows that supreme Brahman becomes Brahman indeed" (Mu. III. ii. 9).
@@ -1231,13 +1365,12 @@ Shankara’s Commentary:
 Com:—It is, indeed, hard to suffer birth, old age, death, sickness, etc., owing to ignorance, being one of the crowd of living beings, such as Devas, men, beasts. (pretas), etc., full of the miseries of Samsara. Therefore if a man, even in this world being authorised and competent, knows the Atman as defined, in the manner already explained, then there is truth; i.e., there is in this birth as a mortal, immortality, usefulness, real existence. But if one living here and authorised does not know the Brahman, then there is long and great misery for him, i.e., rotation in Samsara—one continuous stream of births and deaths. Therefore the Brahmins who know the advantages and the disadvantages as above pointed out, perceive in all things in the universe, immoveable and moveable, the one essence of the Atman, i.e., the Brahman, turn away with disgust from this world, the creature of ignorance consisting in the false notion of ‘I’ and ‘mine’ and having realised the principle of unity, the oneness of the Atman in all, become immortal, i.e., become Brahman itself; for, the Sruti says “He who knows that highest Brahman becomes Brahman itself.”
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 इह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिः ।
 भूतेषु भूतेषु विचित्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥ ५ ॥
 कष्टा खलु सुरनरतिर्यक्प्रेतादिषु संसारदुःखबहुलेषु प्राणिनिकायेषु जन्मजरामरणरोगादिसम्प्राप्तिरज्ञानात् । अतः इह एव चेत् मनुष्योऽधिकृतः समर्थः सन् यदि अवेदीत् आत्मानं यथोक्तलक्षणं विदितवान् यथोक्तेन प्रकारेण, अथ तदा अस्ति सत्यं मनुष्यजन्मन्यस्मिन्नविनाशोऽर्थवत्ता वा सद्भावो वा परमार्थता वा सत्यं विद्यते । न चेदिहावेदीदिति, न चेत् इह जीवंश्चेत् अधिकृतः अवेदीत् न विदितवान् , तदा महती दीर्घा अनन्ता विनष्टिः विनाशनं जन्मजरामरणादिप्रबन्धाविच्छेदलक्षणा संसारगतिः । तस्मादेवं गुणदोषौ विजानन्तो ब्राह्मणाः भूतेषु भूतेषु सर्वभूतेषु स्थावरेषु चरेषु च एकमात्मतत्त्वं ब्रह्म विचित्य विज्ञाय साक्षात्कृत्य धीराः धीमन्तः प्रेत्य व्यावृत्य ममाहम्भावलक्षणादविद्यारूपादस्माल्लोकात् उपरम्य सर्वात्मैकभावमद्वैतमापन्नाः सन्तः अमृता भवन्ति ब्रह्मैव भवन्तीत्यर्थः । ‘स यो ह वै तत्परं ब्रह्म वेद ब्रह्मैव भवति’(मु. उ. ३ । २ । ९) इति श्रुतेः ॥
 इति द्वितीयखण्डभाष्यम् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - कष्टा खल्विति ।</summary>
@@ -1251,10 +1384,19 @@ Com:—It is, indeed, hard to suffer birth, old age, death, sickness, etc., owin
 इति द्वितीयखण्डः॥
 
 </details>
+</details>
 
 ## तृतीयः खण्डः
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/3/AKP/?u=KP_C03_V01_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ब्रह्म ह देवेभ्यो विजिग्ये तस्य ह ब्रह्मणो विजये देवा अमहीयन्त त ऐक्षन्तास्माकमेवायं विजयोऽस्माकमेवायं महिमेति ॥ १ ॥
+ब्रह्म ह देवेभ्यो विजिग्ये । ‘अविज्ञातं विजानतां विज्ञातमविजानताम्’(के. उ. २ । ३) इत्यादिश्रवणात् यदस्ति तद्विज्ञातं प्रमाणैः यन्नास्ति तदविज्ञातं शशविषाणकल्पमत्यन्तमेवासद्दृष्टम् । तथेदं ब्रह्माविज्ञातत्वादसदेवेति मन्दबुद्धीनां व्यामोहो मा भूदिति तदर्थेयमाख्यायिका आरभ्यते । तदेव हि ब्रह्म सर्वप्रकारेण प्रशास्तृ देवानामपि परो देवः, ईश्वराणामपि परमेश्वरः, दुर्विज्ञेयः, देवानां जयहेतुः, असुराणां पराजयहेतुः ; तत्कथं नास्तीत्येतस्यार्थस्यानुकूलानि ह्युत्तराणि वचांसि दृश्यन्ते । अथवा ब्रह्मविद्यायाः स्तुतये । कथम् ? ब्रह्मविज्ञानाद्धि अग्न्यादयो देवा देवानां श्रेष्ठत्वं जग्मुः । ततोऽप्यतितरामिन्द्र इति । अथवा दुर्विज्ञेयं ब्रह्मेत्येतत्प्रदर्श्यते — येनाग्न्यादयोऽतितेजसोऽपि क्लेशेनैव ब्रह्म विदितवन्तस्तथेन्द्रो देवानामीश्वरोऽपि सन्निति । वक्ष्यमाणोपनिषद्विधिपरं वा सर्वम् । ब्रह्मविद्याव्यतिरेकेण प्राणिनां कर्तृत्वभोक्तृत्वाद्यभिमानो मिथ्येत्येतद्दर्शनार्थं वा आख्यायिका, यथा देवानां जयाद्यभिमानस्तद्वदिति । ब्रह्म यथोक्तलक्षणं परं ह किल देवेभ्योऽर्थाय विजिग्ये जयं लब्धवत् देवानामसुराणां च सङ्ग्रामेऽसुराञ्जित्वा जगदरातीनीश्वरसेतुर्भेत्तॄन् देवेभ्यो जयं तत्फलं च प्रायच्छज्जगतः स्थेम्ने । तस्य ह किल ब्रह्मणो विजये देवाः अग्न्यादयः अमहीयन्त महिमानं प्राप्तवन्तः । तदा आत्मसंस्थस्य प्रत्यगात्मन ईश्वरस्य सर्वज्ञस्य सर्वक्रियाफलसंयोजयितुः प्राणिनां सर्वशक्तेः जगतः स्थितिं चिकीर्षोः अयं जयो महिमा चेत्यजानन्तः ते देवाः ऐक्षन्त ईक्षितवन्तः अग्न्यादिस्वरूपपरिच्छिन्नात्मकृतः अस्माकमेवायं विजयः अस्माकमेवायं महिमा अग्निवाय्विन्द्रत्वादिलक्षणो जयफलभूतोऽस्माभिरनुभूयते नास्मत्प्रत्यगात्मभूतेश्वरकृत इति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 After hearing the text, "unknown to those who know well, and known to those who do not know" etc. (Ke. II. 3), some people of dull intellect may have this kind of delusion: "It is seen that whatever exists is known through the valid means of cognition; and whatever does not exist remains unknown, is like the horns of a hare, and is absolutely non-existent. Similarly, this Brahman, being unknown, is certainly non-existent"; lest there be this delusion, this story is begun. For the subsequent passages are seen to be leading to this conclusion: "Since that very Brahman is the ruler in every way, the supreme Deity of even the deities, the supreme Lord over the lordly beings, inscrutable, the cause of victory of the gods, and the cause of the defeat of the devils, therefore, how can It be non-existent?" Or the story is meant to eulogise the knowledge of Brahman. How? By saying that it was surely by virtue of the knowledge of Brahman, that Fire and other gods attained supremacy over the gods, and Indra got greater pre-eminence still. Or (through the story) it is shown that Brahman is inscrutable, inasmuch as Fire and others, powerful though they are, knew Brahman with sheer difficulty, and so also did Indra, even though he is the ruler of the gods. Or the whole thing is meant to enjoin an injunction regarding the secret teachings (about meditations) that will followfootnote{"The realisation of the Self as Brahman, which is meant for the most advanced ones and which is not an object of knowledge, has been spoken of earlier. Later will be stated the meditation on the qualified Brahman which is for the less advanced people. The following passages present that meditation, for the injunction for it is clearly to be seen (in IV. 6-7). So the real significance lies in this. As for the other interpretations (advanced by Śaṅkara), they are merely by way of showing possibilities."—A.G.} (Ke. IV. 4-7). Or the story is meant to show that apart from the knowledge of Brahman all notions of agentship etc. that creatures possess, as for instance the conceit of the gods with regard to victory etc., are false.
@@ -1272,11 +1414,10 @@ Shankara’s Commentary:
 Com.—From the passage that ‘It is not known to those who know,’ some fools may argue that whatever is, can be known by proofs, and whatever is not cannot be so known and is, therefore, non-existent, as the horns of a hare, and Brahman, being unknown, does not exist. In order that they may not fall into that error this parable is introduced; for, the subsequent passages clearly show the folly of thinking that that Brahman who is controller of all in every way, Deva, even superior to all Devas, Lord over lords, not easily known, the cause of the victory of the Devas and of the defeat of the Asuras does not exist. Or (it is related) for eulogising the knowledge of Brahman. How? By showing that it was, indeed, by the knowledge of the Brahman that Fire, etc., attained pre-eminence among the Devas; and Indra specially more than the rest. Or. it shows how difficult it is to know Brahman, because even Fire, etc, with all their great powers, and even Indra. lord of the Devas knew the Brahman only with considerable difficulty. It may be that the whole Upanishad to follow is intended to lay down an injunction (to know the Brahman) or the story may have been intended to show the fallacious nature of the notion of doer, etc., found in all living beings, by contrasting it with the knowledge of the Brahman—fallacious like the notion of the Devas that the victory was theirs. The Brahman already defined won a victory for the benefit of the Devas; the Brahman in a battle between the Devas and the Asuras defeated the Asuras, the enemies of the world and the violators of the limitations imposed by the Lord and gave the benefit of the victory to the Devas for the preservation of the world. In this victory of Brahman the Devas, Fire, etc., attained glory, and not knowing that the victory and glory belonged to the Paramatman, seated in then own Atman, the witness of all perceptions, Lord of the universe, omniscient, the dispenser of the fruits of all Karma, omnipotent, and desirous of securing the safety of the world, looked upon the victory and the glory, as achieved by themselves—the Atman enclosed within the limitations of their own forms, Fire. etc.; that the glory—their being Fire, Air, Indra and the like, resulting from the victory—was theirs and that neither the victory nor the glory belonged to the Lord, over all the Atman within them. So they cherished this false notion.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 ब्रह्म ह देवेभ्यो विजिग्ये तस्य ह ब्रह्मणो विजये देवा अमहीयन्त त ऐक्षन्तास्माकमेवायं विजयोऽस्माकमेवायं महिमेति ॥ १ ॥
 ब्रह्म ह देवेभ्यो विजिग्ये । ‘अविज्ञातं विजानतां विज्ञातमविजानताम्’(के. उ. २ । ३) इत्यादिश्रवणात् यदस्ति तद्विज्ञातं प्रमाणैः यन्नास्ति तदविज्ञातं शशविषाणकल्पमत्यन्तमेवासद्दृष्टम् । तथेदं ब्रह्माविज्ञातत्वादसदेवेति मन्दबुद्धीनां व्यामोहो मा भूदिति तदर्थेयमाख्यायिका आरभ्यते । तदेव हि ब्रह्म सर्वप्रकारेण प्रशास्तृ देवानामपि परो देवः, ईश्वराणामपि परमेश्वरः, दुर्विज्ञेयः, देवानां जयहेतुः, असुराणां पराजयहेतुः ; तत्कथं नास्तीत्येतस्यार्थस्यानुकूलानि ह्युत्तराणि वचांसि दृश्यन्ते । अथवा ब्रह्मविद्यायाः स्तुतये । कथम् ? ब्रह्मविज्ञानाद्धि अग्न्यादयो देवा देवानां श्रेष्ठत्वं जग्मुः । ततोऽप्यतितरामिन्द्र इति । अथवा दुर्विज्ञेयं ब्रह्मेत्येतत्प्रदर्श्यते — येनाग्न्यादयोऽतितेजसोऽपि क्लेशेनैव ब्रह्म विदितवन्तस्तथेन्द्रो देवानामीश्वरोऽपि सन्निति । वक्ष्यमाणोपनिषद्विधिपरं वा सर्वम् । ब्रह्मविद्याव्यतिरेकेण प्राणिनां कर्तृत्वभोक्तृत्वाद्यभिमानो मिथ्येत्येतद्दर्शनार्थं वा आख्यायिका, यथा देवानां जयाद्यभिमानस्तद्वदिति । ब्रह्म यथोक्तलक्षणं परं ह किल देवेभ्योऽर्थाय विजिग्ये जयं लब्धवत् देवानामसुराणां च सङ्ग्रामेऽसुराञ्जित्वा जगदरातीनीश्वरसेतुर्भेत्तॄन् देवेभ्यो जयं तत्फलं च प्रायच्छज्जगतः स्थेम्ने । तस्य ह किल ब्रह्मणो विजये देवाः अग्न्यादयः अमहीयन्त महिमानं प्राप्तवन्तः । तदा आत्मसंस्थस्य प्रत्यगात्मन ईश्वरस्य सर्वज्ञस्य सर्वक्रियाफलसंयोजयितुः प्राणिनां सर्वशक्तेः जगतः स्थितिं चिकीर्षोः अयं जयो महिमा चेत्यजानन्तः ते देवाः ऐक्षन्त ईक्षितवन्तः अग्न्यादिस्वरूपपरिच्छिन्नात्मकृतः अस्माकमेवायं विजयः अस्माकमेवायं महिमा अग्निवाय्विन्द्रत्वादिलक्षणो जयफलभूतोऽस्माभिरनुभूयते नास्मत्प्रत्यगात्मभूतेश्वरकृत इति ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - ब्रह्मेत्यादिना ।</summary>
@@ -1298,8 +1439,17 @@ Com.—From the passage that ‘It is not known to those who know,’ some fools
 इति तृतीयखण्डः ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/3/AKP/?u=KP_C03_V02_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद्धैषां विजज्ञौ तेभ्यो ह प्रादुर्बभूव तन्न व्यजानत किमिदं यक्षमिति ॥ २ ॥
+एवं मिथ्याभिमानेक्षणवतां तत् ह किल एषां मिथ्येक्षणं विजज्ञौ विज्ञातवद्ब्रह्म । सर्वेक्षितृ हि तत् सर्वभूतकरणप्रयोक्तृत्वात् देवानां च मिथ्याज्ञानमुपलभ्य मैवासुरवद्देवा मिथ्याभिमानात्पराभवेयुरिति तदनुकम्पया देवान्मिथ्याभिमानापनोदनेनानुगृह्णीयामिति तेभ्यः देवेभ्यः ह किल अर्थाय प्रादुर्बभूव स्वयोगमाहात्म्यनिर्मितेनात्यद्भुतेन विस्मापनीयेन रूपेण देवानामिन्द्रियगोचरे प्रादुर्बभूव प्रादुर्भूतवत् । तत् प्रादुर्भूतं ब्रह्म न व्यजानत नैव विज्ञातवन्तः देवाः किमिदं यक्षं पूज्यं महद्भूतमिति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 appear. They could not make out about that thing,footnote{Could not solve this riddle about the Brahman, appearing in the form of Yakṣa.} as to what this Yakṣa (venerable Being) might be.
@@ -1317,14 +1467,22 @@ Com.—The Brahman evidently knew this false notion of theirs. Brahman being omn
 16. They addressed the Fire thus “O Jataveda! Find out what this Great Spirit is.” He said “yes.”
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तद्धैषां विजज्ञौ तेभ्यो ह प्रादुर्बभूव तन्न व्यजानत किमिदं यक्षमिति ॥ २ ॥
 एवं मिथ्याभिमानेक्षणवतां तत् ह किल एषां मिथ्येक्षणं विजज्ञौ विज्ञातवद्ब्रह्म । सर्वेक्षितृ हि तत् सर्वभूतकरणप्रयोक्तृत्वात् देवानां च मिथ्याज्ञानमुपलभ्य मैवासुरवद्देवा मिथ्याभिमानात्पराभवेयुरिति तदनुकम्पया देवान्मिथ्याभिमानापनोदनेनानुगृह्णीयामिति तेभ्यः देवेभ्यः ह किल अर्थाय प्रादुर्बभूव स्वयोगमाहात्म्यनिर्मितेनात्यद्भुतेन विस्मापनीयेन रूपेण देवानामिन्द्रियगोचरे प्रादुर्बभूव प्रादुर्भूतवत् । तत् प्रादुर्भूतं ब्रह्म न व्यजानत नैव विज्ञातवन्तः देवाः किमिदं यक्षं पूज्यं महद्भूतमिति ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/3/AKP/?u=KP_C03_V06_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्मै तृणं निदधावेतद्दहेति तदुपप्रेयाय सर्वजवेन तन्न शशाक दग्धुं स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति ॥ ६ ॥
+ते तदजानन्तो देवाः सान्तर्भयास्तद्विजिज्ञासवः अग्निम् अग्रगामिणं जातवेदसं सर्वज्ञकल्पम् अब्रुवन् उक्तवन्तः । हे जातवेदः एतत् अस्मद्गोचरस्थं यक्षं विजानीहि विशेषतो बुध्यस्व त्वं नस्तेजस्वी किमेतद्यक्षमिति । तथा अस्तु इति तत् यक्षम् अभि अद्रवत् तत्प्रति गतवानग्निः । तं च गतवन्तं पिपृच्छिषुं तत्समीपेऽप्रगल्भत्वात्तूष्णीम्भूतं तद्यक्षम् अभ्यवदत् अग्निं प्रति अभाषत कोऽसीति । एवं ब्रह्मणा पृष्टोऽग्निः अब्रवीत् अग्निर्वै अग्निर्नामाहं प्रसिद्धो जातवेदा इति च नामद्वयेन प्रसिद्धतयात्मानं श्लाघयन्निति । एवमुक्तवन्तं ब्रह्मावोचत् तस्मिन् एवं प्रसिद्धगुणनामवति त्वयि किं वीर्यं सामर्थ्यम् इति । सोऽब्रवीत् इदं जगत् सर्वं दहेयं भस्मीकुर्यां यत् इदं स्थावरादि पृथिव्याम् इति । पृथिव्यामित्युपलक्षणार्थम् , यतोऽन्तरिक्षस्थमपि दह्यत एवाग्निना । तस्मै एवमभिमानवते ब्रह्म तृणं निदधौ पुरोऽग्नेः स्थापितवत् । ब्रह्मणा ‘एतत् तृणमात्रं ममाग्रतः दह ; न चेदसि दग्धुं समर्थः, मुञ्च दग्धृत्वाभिमानं सर्वत्र’ इत्युक्तः तत् तृणम् उपप्रेयाय तृणसमीपं गतवान् सर्वजवेन सर्वोत्साहकृतेन वेगेन । गत्वा तत् न शशाक नाशकत् दग्धुम् । सः जातवेदाः तृणं दग्धुमशक्तो व्रीडितो हतप्रतिज्ञः तत एव यक्षादेव तूष्णीं देवान्प्रति निववृते निवृत्तः प्रतिगतवान् न एतत् यक्षम् अशकं शक्तवानहं विज्ञातुं विशेषतः यदेतद्यक्षमिति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 not consume it. He returned from the Yakṣa (to tell the gods), "I could not ascertain It fully as to what this Yakṣa is."
@@ -1344,14 +1502,22 @@ Shankara’s Commentary:
 Com.—The Devas not knowing what that Spirit was, being afraid of it, and desirous to know what it was, thus addressed Agni who went before them and who was little less than omniscient. “O Jataveda, learn well what this Great Spirit now in our view is. You are the brightest of us all.” “Be it so” said Agni and ran towards the Spirit. Seeing him approach near, with a desire to ask questions of it, but overawed into silence in its presence, the Spirit asked him: “who art thou?” Thus questioned by Brahman, Agni replied: “I am Agni well known also as Jataveda”; as if in self-complaisance at being so well known by two names, Brahman said to Agni who had thus replied: “what power is in thee who ownest such well-known and significant names.?” He replied: “I could reduce to ashes all this universe and all immoveables, etc., on this earth.” The word ‘earth’ is illustratively used; for, even what is in the air is burnt by Agni [Fire]. The Brahman placed a straw before Agni who was so vain-glorious, and said: “Burn but this straw in my presence. If thou art not able to burn this, give up thy vanity as the consumer of all.” Thus addressed, Agni approached the straw with all the speed of overweening confidence but was not able to burn it. So he. Jataveda, being unable to burn it, covered with shame and bathed in bis resolution, returned in silence from the presence of the Spirit and told the Devas: “I was not able to learn more, concerning this Spirit.”
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तस्मै तृणं निदधावेतद्दहेति तदुपप्रेयाय सर्वजवेन तन्न शशाक दग्धुं स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति ॥ ६ ॥
 ते तदजानन्तो देवाः सान्तर्भयास्तद्विजिज्ञासवः अग्निम् अग्रगामिणं जातवेदसं सर्वज्ञकल्पम् अब्रुवन् उक्तवन्तः । हे जातवेदः एतत् अस्मद्गोचरस्थं यक्षं विजानीहि विशेषतो बुध्यस्व त्वं नस्तेजस्वी किमेतद्यक्षमिति । तथा अस्तु इति तत् यक्षम् अभि अद्रवत् तत्प्रति गतवानग्निः । तं च गतवन्तं पिपृच्छिषुं तत्समीपेऽप्रगल्भत्वात्तूष्णीम्भूतं तद्यक्षम् अभ्यवदत् अग्निं प्रति अभाषत कोऽसीति । एवं ब्रह्मणा पृष्टोऽग्निः अब्रवीत् अग्निर्वै अग्निर्नामाहं प्रसिद्धो जातवेदा इति च नामद्वयेन प्रसिद्धतयात्मानं श्लाघयन्निति । एवमुक्तवन्तं ब्रह्मावोचत् तस्मिन् एवं प्रसिद्धगुणनामवति त्वयि किं वीर्यं सामर्थ्यम् इति । सोऽब्रवीत् इदं जगत् सर्वं दहेयं भस्मीकुर्यां यत् इदं स्थावरादि पृथिव्याम् इति । पृथिव्यामित्युपलक्षणार्थम् , यतोऽन्तरिक्षस्थमपि दह्यत एवाग्निना । तस्मै एवमभिमानवते ब्रह्म तृणं निदधौ पुरोऽग्नेः स्थापितवत् । ब्रह्मणा ‘एतत् तृणमात्रं ममाग्रतः दह ; न चेदसि दग्धुं समर्थः, मुञ्च दग्धृत्वाभिमानं सर्वत्र’ इत्युक्तः तत् तृणम् उपप्रेयाय तृणसमीपं गतवान् सर्वजवेन सर्वोत्साहकृतेन वेगेन । गत्वा तत् न शशाक नाशकत् दग्धुम् । सः जातवेदाः तृणं दग्धुमशक्तो व्रीडितो हतप्रतिज्ञः तत एव यक्षादेव तूष्णीं देवान्प्रति निववृते निवृत्तः प्रतिगतवान् न एतत् यक्षम् अशकं शक्तवानहं विज्ञातुं विशेषतः यदेतद्यक्षमिति ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/3/AKP/?u=KP_C03_V10_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्मै तृणं निदधावेतदादत्स्वेति तदुपप्रेयाय सर्वजवेन तन्न शशाकादातुं स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति ॥ १० ॥
+अथ अनन्तरं वायुमब्रुवन् हे वायो एतद्विजानीहीत्यादि समानार्थं पूर्वेण । वानाद्गमनाद्गन्धनाद्वा वायुः । मातर्यन्तरिक्षे श्वयतीति मातरिश्वा । इदं सर्वमपि आददीय गृह्णीयाम् । यदिदं पृथिव्यामित्यादि समानमेव ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Atha, after that, they said to Air, "O Air, find out" etc. bears the same meaning as before. Vāyu (air) is so called because it blows, goes, or carries smell. Mātariśvā means that which travels (śvayati) in space (mātari). Idam sarvam api, all this. ādadīya, I can take up, blow away. Yad idam pṛthivyām etc., is just as explained earlier.
@@ -1371,14 +1537,23 @@ Shankara’s Commentary:
 Com.—They next addressed Vayu thus: ‘know this, etc.’ The vest bears the same meaning as in the last passage. Vayu [ Air ] is so named from the root which means ‘to go’or ‘to smell.’ Vayu is also called ‘Matarisva’ because it travels [ svayati ] in space [ matari ], ‘Adadiyam’ means ‘can take.’ The rest is explained as in the previous passage.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तस्मै तृणं निदधावेतदादत्स्वेति तदुपप्रेयाय सर्वजवेन तन्न शशाकादातुं स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति ॥ १० ॥
 अथ अनन्तरं वायुमब्रुवन् हे वायो एतद्विजानीहीत्यादि समानार्थं पूर्वेण । वानाद्गमनाद्गन्धनाद्वा वायुः । मातर्यन्तरिक्षे श्वयतीति मातरिश्वा । इदं सर्वमपि आददीय गृह्णीयाम् । यदिदं पृथिव्यामित्यादि समानमेव ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/3/AKP/?u=KP_C03_V12_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स तस्मिन्नेवाकाशे स्त्रियमाजगाम बहु शोभमानामुमां हैमवतीं तां होवाच किमेतद्यक्षमिति ॥ १२ ॥
+अथेन्द्रमब्रुवन्मघवन्नेतद्विजानीहीत्यादि पूर्ववत् । इन्द्रः परमेश्वरो मघवा बलवत्त्वात् तथेति तदभ्यद्रवत् । तस्मात् इन्द्रादात्मसमीपं गतात् तद्ब्रह्म तिरोदधे तिरोभूतम् । इन्द्रस्येन्द्रत्वाभिमानोऽतितरां निराकर्तव्य इत्यतः संवादमात्रमपि नादाद्ब्रह्मेन्द्राय । तद्यक्षं यस्मिन्नाकाशे आकाशप्रदेशे आत्मानं दर्शयित्वा तिरोभूतमिन्द्रश्च ब्रह्मणस्तिरोधानकाले यस्मिन्नाकाशे आसीत् , सः इन्द्रः तस्मिन्नेव आकाशे तस्थौ किं यद्यक्षमिति ध्यायन् ; न निववृतेऽग्न्यादिवत् । तस्येन्द्रस्य यक्षे भक्तिं बुद्ध्वा विद्या उमारूपिणी प्रादुरभूत्स्त्रीरूपा । सः इन्द्रः ताम् उमां बहु शोभमानाम् ; सर्वेषां हि शोभमानानां शोभनतमा विद्या । तदा बहु शोभमानेति विशेषणमुपपन्नं भवति । हैमवतीं हेमकृताभरणवतीमिव बहु शोभमानामित्यर्थः । अथवा उमैव हिमवतो दुहिता हैमवती नित्यमेव सर्वज्ञेनेश्वरेण सह वर्तत इति ज्ञातुं समर्थेति कृत्वा तामुपजगाम । इन्द्रः तां ह उमां किल उवाच पप्रच्छ ब्रूहि किमेतद्दर्शयित्वा तिरोभूतं यक्षमिति ॥
+इति तृतीयखण्डभाष्यम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 The space, or the part of the space, where that Yakṣa vanished after revealing Itself, and the space where Indra also was at the time of the disappearance of Brahman, tasmin eva ākāśe, in that very space; saḥ, he, Indra, stayed on, deliberating in his mind, \"What is this Yakṣa?\" He did not return like Fire etc. Understanding his devotion to Yakṣa, Knowledge (of Brahman) made Her appearance as a woman, in the form Umā. Saḥ. he, Indra; ājagāma, approached; bahuśobhamānām, superbly charming; tām, Her, Umā; Knowledge being the most fascinating of all fascinating things, the attribute 'superbly charming' is appropriate for it—he approached haimavatīm, one who was as though attired in dress of gold, i.e. exquisitely beautiful. Or Umā Herself is Haimavatī, the daughter of Himavat (Himalayas). Thinking that, since She is ever in association with the omniscient God, She must be able to know, Indra approached Her; (and) tām, to Her, to Umā; uvāca, said, "Tell me, kim etat yakṣam iti, what is this Yakṣa—that showed Itself and vanished?"
@@ -1396,17 +1571,25 @@ Com.—Atha, etc., has already been explained. Indra, lord of the Devas, Maghava
 Here ends the Third Part.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 स तस्मिन्नेवाकाशे स्त्रियमाजगाम बहु शोभमानामुमां हैमवतीं तां होवाच किमेतद्यक्षमिति ॥ १२ ॥
 अथेन्द्रमब्रुवन्मघवन्नेतद्विजानीहीत्यादि पूर्ववत् । इन्द्रः परमेश्वरो मघवा बलवत्त्वात् तथेति तदभ्यद्रवत् । तस्मात् इन्द्रादात्मसमीपं गतात् तद्ब्रह्म तिरोदधे तिरोभूतम् । इन्द्रस्येन्द्रत्वाभिमानोऽतितरां निराकर्तव्य इत्यतः संवादमात्रमपि नादाद्ब्रह्मेन्द्राय । तद्यक्षं यस्मिन्नाकाशे आकाशप्रदेशे आत्मानं दर्शयित्वा तिरोभूतमिन्द्रश्च ब्रह्मणस्तिरोधानकाले यस्मिन्नाकाशे आसीत् , सः इन्द्रः तस्मिन्नेव आकाशे तस्थौ किं यद्यक्षमिति ध्यायन् ; न निववृतेऽग्न्यादिवत् । तस्येन्द्रस्य यक्षे भक्तिं बुद्ध्वा विद्या उमारूपिणी प्रादुरभूत्स्त्रीरूपा । सः इन्द्रः ताम् उमां बहु शोभमानाम् ; सर्वेषां हि शोभमानानां शोभनतमा विद्या । तदा बहु शोभमानेति विशेषणमुपपन्नं भवति । हैमवतीं हेमकृताभरणवतीमिव बहु शोभमानामित्यर्थः । अथवा उमैव हिमवतो दुहिता हैमवती नित्यमेव सर्वज्ञेनेश्वरेण सह वर्तत इति ज्ञातुं समर्थेति कृत्वा तामुपजगाम । इन्द्रः तां ह उमां किल उवाच पप्रच्छ ब्रूहि किमेतद्दर्शयित्वा तिरोभूतं यक्षमिति ॥
 इति तृतीयखण्डभाष्यम् ॥
-
+</details>
 </details>
 
 ## चतुर्थः खण्डः
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/4/AKP/?u=KP_C04_V01_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ब्रह्मेति होवाच ब्रह्मणो वा एतद्विजये महीयध्वमिति ततो हैव विदाञ्चकार ब्रह्मेति ॥ १ ॥
+सा ब्रह्मेति होवाच ह किल ब्रह्मणः वै ईश्वरस्यैव विजये — ईश्वरेणैव जिता असुराः । यूयं तत्र निमित्तमात्रम् । तस्यैव विजये — यूयं महीयध्वं महिमानं प्राप्नुथ । एतदिति क्रियाविशेषणार्थम् । मिथ्याभिमानस्तु युष्माकम् — अस्माकमेवायं विजयोऽस्माकमेवायं महिमेति । ततः तस्मादुमावाक्यात् ह एव विदाञ्चकार ब्रह्मेति इन्द्रः ; अवधारणात् ततो हैव इति, न स्वातन्त्र्येण ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Sā, She; uvāca ha, said, "Brahma iti, It was Brahman; Brahmaṇaḥ vai vijaye, in the victory of God, indeed. The devils were conquered only by God, and you were mere instruments there. In the victory that was really His, you mahīyadhvam, became elated, you attained glory." The word etat, in this way, is used adverbially (to modify the verb). "But yours is this vaingloriousness: 'Asmākam eva ayam vijayaḥ, asmākam eva ayam mahimā—ours is this victory, ours is this glory,' (Ke. III. 2). Tataḥ ha eva, from that, from Umā's words alone, to be sure; Indra, vidāñcakāra, learned; Brahma iti, that It was Brahman. The emphatic limitation implied in tataḥ ha eva, from that alone to be sure, implies that (he came to learn) not independently.
@@ -1420,14 +1603,22 @@ Shankara’s Commentary:
 Com.—The particle ‘Ha’ means ‘verily.’ Glory in the victory of the omnipotent Lord (for the Asuras were defeated only by Brahman). Etat modifies the predicate. Your notion that the victory and the glory are yours is false. From her words alone Indra learned that it was Brahman. The force of ‘only’ is that Indra did not know of himself.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 ब्रह्मेति होवाच ब्रह्मणो वा एतद्विजये महीयध्वमिति ततो हैव विदाञ्चकार ब्रह्मेति ॥ १ ॥
 सा ब्रह्मेति होवाच ह किल ब्रह्मणः वै ईश्वरस्यैव विजये — ईश्वरेणैव जिता असुराः । यूयं तत्र निमित्तमात्रम् । तस्यैव विजये — यूयं महीयध्वं महिमानं प्राप्नुथ । एतदिति क्रियाविशेषणार्थम् । मिथ्याभिमानस्तु युष्माकम् — अस्माकमेवायं विजयोऽस्माकमेवायं महिमेति । ततः तस्मादुमावाक्यात् ह एव विदाञ्चकार ब्रह्मेति इन्द्रः ; अवधारणात् ततो हैव इति, न स्वातन्त्र्येण ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/4/AKP/?u=KP_C04_V02_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्माद्वा एते देवा अतितरामिवान्यान्देवान्यदग्निर्वायुरिन्द्रस्ते ह्येनन्नेदिष्ठं पस्पर्शुस्ते ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ २ ॥
+यस्मादग्निवाय्विन्द्रा एते देवा ब्रह्मणः संवाददर्शनादिना सामीप्यमुपगताः, तस्मात् स्वैर्गुणैः अतितरामिव शक्तिगुणादिमहाभाग्यैः अन्यान् देवान् अतितराम् अतिशेरत इव एते देवाः । इवशब्दोऽनर्थकोऽवधारणार्थो वा । यत् अग्निः वायुः इन्द्रः ते हि देवा यस्मात् एनत् ब्रह्म नेदिष्ठम् अन्तिकतमं प्रियतमं पस्पर्शुः स्पृष्टवन्तो यथोक्तैर्ब्रह्मणः संवादादिप्रकारैः, ते हि यस्माच्च हेतोः एनत् ब्रह्म प्रथमः प्रथमाः प्रधानाः सन्त इत्येतत् , विदाञ्चकार विदाञ्चक्रुरित्येतत् , ब्रह्मेति ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 touched It most proximately, and they knew It first as Brahman.
@@ -1443,14 +1634,22 @@ Shankara’s Commentary:
 Com.—Because these Devas, Agni, Vayu and Indra approached the Brahman nearest by conversing with and seeing That, they surpass the others considerably in the matter of power, quality and affluence. The particle ‘Iva’ either has no meaning or has the force of ‘certainly.’ Because these Devas, Agni, Vayu and Indra approached nearest the most desirable Brahman, by such means as the conversation aforesaid, and because they were the first who knew the Brahman, they are foremost.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तस्माद्वा एते देवा अतितरामिवान्यान्देवान्यदग्निर्वायुरिन्द्रस्ते ह्येनन्नेदिष्ठं पस्पर्शुस्ते ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ २ ॥
 यस्मादग्निवाय्विन्द्रा एते देवा ब्रह्मणः संवाददर्शनादिना सामीप्यमुपगताः, तस्मात् स्वैर्गुणैः अतितरामिव शक्तिगुणादिमहाभाग्यैः अन्यान् देवान् अतितराम् अतिशेरत इव एते देवाः । इवशब्दोऽनर्थकोऽवधारणार्थो वा । यत् अग्निः वायुः इन्द्रः ते हि देवा यस्मात् एनत् ब्रह्म नेदिष्ठम् अन्तिकतमं प्रियतमं पस्पर्शुः स्पृष्टवन्तो यथोक्तैर्ब्रह्मणः संवादादिप्रकारैः, ते हि यस्माच्च हेतोः एनत् ब्रह्म प्रथमः प्रथमाः प्रधानाः सन्त इत्येतत् , विदाञ्चकार विदाञ्चक्रुरित्येतत् , ब्रह्मेति ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/4/AKP/?u=KP_C04_V03_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्माद्वा इन्द्रोऽतितरामिवान्यान्देवान्स ह्येनन्नेदिष्ठं पस्पर्श स ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ ३ ॥
+यस्मादग्निवायू अपि इन्द्रवाक्यादेव विदाञ्चक्रतुः, इन्द्रेण हि उमावाक्यात्प्रथमं श्रुतं ब्रह्मेति ; तस्माद्वै इन्द्रः अतितरामिव अतिशयेन शेत इव अन्यान् देवान् । स ह्येनन्नेदिष्ठं पस्पर्श यस्मात् स ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेत्युक्तार्थं वाक्यम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Since even Fire and Air knew from the words of Indra alone, and since Indra heard first from Umā's words that It was Brahman, tasmāt vai indraḥ atitarām iva, therefore Indra did excel (the other deities). Hi saḥ enat nediṣṭham pasparśa, inasmuch as he touched It most proximately, because saḥ hi enat prathamaḥ vidāṁcakāra Brahma iti—this sentence has been already explained.
@@ -1464,14 +1663,22 @@ Shankara’s Commentary:
 Com.—Because even Agni and Vayu knew Brahman from the words of Indra and because Indra first heard of the Brahman from the words of Uma, therefore does Indra so excel the other Devas. He approached Brahman nearest because he was first who knew the Brahman.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तस्माद्वा इन्द्रोऽतितरामिवान्यान्देवान्स ह्येनन्नेदिष्ठं पस्पर्श स ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ ३ ॥
 यस्मादग्निवायू अपि इन्द्रवाक्यादेव विदाञ्चक्रतुः, इन्द्रेण हि उमावाक्यात्प्रथमं श्रुतं ब्रह्मेति ; तस्माद्वै इन्द्रः अतितरामिव अतिशयेन शेत इव अन्यान् देवान् । स ह्येनन्नेदिष्ठं पस्पर्श यस्मात् स ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेत्युक्तार्थं वाक्यम् ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/4/AKP/?u=KP_C04_V04_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्यैष आदेशो यदेतद्विद्युतो व्यद्युतदा३ इतीन्न्यमीमिषदा३ इत्यधिदैवतम् ॥ ४ ॥
+तस्य प्रकृतस्य ब्रह्मणः एषः आदेशः उपमोपदेशः । निरुपमस्य ब्रह्मणो येनोपमानेनोपदेशः सोऽयमादेश इत्युच्यते । किं तत् ? यदेतत् प्रसिद्धं लोके विद्युतः व्यद्युतत् विद्योतनं कृतवदित्येतदनुपपन्नमिति विद्युतो विद्योतनमिति कल्प्यते । आ३ इत्युपमार्थः । विद्युतो विद्योतनमिवेत्यर्थः, ‘यथा सकृद्विद्युतम्’(बृ. उ. २ । ३ । ६) इति श्रुत्यन्तरे च दर्शनात् । विद्युदिव हि सकृदात्मानं दर्शयित्वा तिरोभूतं ब्रह्म देवेभ्यः । अथवा विद्युतः ‘तेजः’ इत्यध्याहार्यम् । व्यद्युतत् विद्योतितवत् आ३ इव । विद्युतस्तेजः सकृद्विद्योतितवदिवेत्यभिप्रायः । इतिशब्दः आदेशप्रतिनिर्देशार्थः — इत्ययमादेश इति । इच्छब्दः समुच्चयार्थः । अयं चापरस्तस्यादेशः । कोऽसौ ? न्यमीमिषत् यथा चक्षुः । न्यमीमिषत् निमेषं कृतवत् । स्वार्थे णिच् । उपमार्थ एव आकारः । चक्षुषो विषयं प्रति प्रकाशतिरोभाव इव चेत्यर्थः । इति अधिदैवतं देवताविषयं ब्रह्मण उपमानदर्शनम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Tasya of the Brahman under discussion, eṣaḥ ādeśaḥ, this is the instruction through analogy. That analogy through which the instruction about the incomparable Brahman is imparted is called ādeśaḥ. What is that? Yat etat, that fact, which is well known among people as the flash of lightning. Since vidyutaḥ vyadyutat, cannot mean that Brahman (vyadyutat) flashed (by borrowing Its light) (vidyutaḥ) from lightning,footnote{"The meaning, 'It flashed from lightning', is inadmissible, for Brahman being self-effulgent, Its effulgence cannot be dependent on others. The meaning, 'It performed the flashing of lightning,' is unacceptable, since the flash that belongs to something cannot be produced by another."—A.G.} therefore the meaning has to be assumed to be "the flash of lightning". Ā, like, is used in the sense of comparison. The meaning is: "It is like the flash of lightning"; and (this meaning is acceptable) since it is seen in a different Vedic text, "comparable to a single flash of lightning" (Bṛ. II. iii. 6); for Brahman disappeared after revealing Itself but once to the gods like lightning. Or the word tejaḥ (brilliance) has to be supplied after the word vidyutaḥ (of lightning). Vyadyutat (in this case) means flashed; (and) ā means as it were. The purport is: It was, as though, the brilliance of lightning flashed but once. The word iti is meant to call back to memory the word ādeśa; (so the meaning is): This is the ādeśa, the analogy. The word it is used for joining together. (So the sense is): Here is another analogy for It. What is that one? Nyamīmiṣat, winked, as the eye did the act of winking. The causative form (in nyamīmiṣat) is used in the same sense as the root itself. The ā is used here, too, in the sense of comparison. The meaning is: And it was like the opening and shutting of the eye with regard to its object. Iti adhidaivatam, this is by way of showing analogies of Brahman in a divine context.
@@ -1485,11 +1692,10 @@ Shankara’s Commentary:
 Com.—Of the Brahman the subject discussed, this is the Adesa. Adesa is instruction by means of illustrations. The illustration by which the Brahman, the like of which does not exist, is explained is said to-be its Adesa. What is It? That which is well-known in the world as the flash of lightning. To add ‘kritavat’ is inconsistent. Therefore we understand it to mean ‘the flash of lightning’. The particle ‘A’ means ‘like.’ The meaning is ‘like the flash of lightning.’ We find another Sruti saying ‘As if a lightning flashed.’ It just showed itself to the Devas like lightning and vanished from their view—or the word ‘Tejas’ [bright] should be supplied after ‘Vidyutah’ [of lightning]. The meaning then is that It shone for a moment like a dazzling flash of lightning. The word ‘iti’ shows that it is an illustration. The word ‘ith’ is used in the sense of ‘and’ or ‘else’. This is another illustration of it. What is it? It winked as the eye winks. The nich suffix has no distinct meaning from the meaning of the root. The particle ‘a’ means ‘like’. The meaning is that it was like the eye opening and closing to see and to turn from its objects. This illustration of the Brahman is taken from the activity of the deities.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तस्यैष आदेशो यदेतद्विद्युतो व्यद्युतदा३ इतीन्न्यमीमिषदा३ इत्यधिदैवतम् ॥ ४ ॥
 तस्य प्रकृतस्य ब्रह्मणः एषः आदेशः उपमोपदेशः । निरुपमस्य ब्रह्मणो येनोपमानेनोपदेशः सोऽयमादेश इत्युच्यते । किं तत् ? यदेतत् प्रसिद्धं लोके विद्युतः व्यद्युतत् विद्योतनं कृतवदित्येतदनुपपन्नमिति विद्युतो विद्योतनमिति कल्प्यते । आ३ इत्युपमार्थः । विद्युतो विद्योतनमिवेत्यर्थः, ‘यथा सकृद्विद्युतम्’(बृ. उ. २ । ३ । ६) इति श्रुत्यन्तरे च दर्शनात् । विद्युदिव हि सकृदात्मानं दर्शयित्वा तिरोभूतं ब्रह्म देवेभ्यः । अथवा विद्युतः ‘तेजः’ इत्यध्याहार्यम् । व्यद्युतत् विद्योतितवत् आ३ इव । विद्युतस्तेजः सकृद्विद्योतितवदिवेत्यभिप्रायः । इतिशब्दः आदेशप्रतिनिर्देशार्थः — इत्ययमादेश इति । इच्छब्दः समुच्चयार्थः । अयं चापरस्तस्यादेशः । कोऽसौ ? न्यमीमिषत् यथा चक्षुः । न्यमीमिषत् निमेषं कृतवत् । स्वार्थे णिच् । उपमार्थ एव आकारः । चक्षुषो विषयं प्रति प्रकाशतिरोभाव इव चेत्यर्थः । इति अधिदैवतं देवताविषयं ब्रह्मण उपमानदर्शनम् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - प्रति­नि­र्दे­शार्थ इति ।</summary>
@@ -1497,8 +1703,17 @@ Com.—Of the Brahman the subject discussed, this is the Adesa. Adesa is instruc
 परामर्शार्थः । चक्षुषो निमेषणं द्रुतं भवतीति प्रसिद्धं तद्वद्ब्रह्मणि क्षिप्रकारित्वं सृष्ट्यादौ प्रतिबन्धाभावेनाऽऽयासाभावेन च द्रुतकारित्वं धर्मोऽधिदैवतम् । यद्ध्येयं ब्रह्म तद्यथा विद्युतः प्रकाशो युगपद्विश्वव्यापकस्तथा निरतिशयज्योतीरूपं द्रुतं सकलसृष्ट्यादिकारि पारमैश्वर्यसम्पन्नमित्युपमानोपदेेशेनोक्तम् ॥ २९ - ४ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/4/AKP/?u=KP_C04_V05_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथाध्यात्मं यदेतद्गच्छतीव च मनोऽनेन चैतदुपस्मरत्यभीक्ष्णं सङ्कल्पः ॥ ५ ॥
+अथ अनन्तरम् अध्यात्मं प्रत्यगात्मविषय आदेश उच्यते । यदेतत् गच्छतीव च मनः । एतद्ब्रह्म ढौकत इव विषयीकरोतीव । यच्च अनेन मनसा एतत् ब्रह्म उपस्मरति समीपतः स्मरति साधकः अभीक्ष्णं भृशम् । सङ्कल्पश्च मनसो ब्रह्मविषयः । मनउपाधिकत्वाद्धि मनसः सङ्कल्पस्मृत्यादिप्रत्ययैरभिव्यज्यते ब्रह्म, विषयीक्रियमाणमिव । अतः स एष ब्रह्मणोऽध्यात्ममादेशः । विद्युन्निमेषणवदधिदैवतं द्रुतप्रकाशनधर्मि, अध्यात्मं च मनःप्रत्ययसमकालाभिव्यक्तिधर्मि, इत्येष आदेशः । एवमादिश्यमानं हि ब्रह्म मन्दबुद्धिगम्यं भवतीति ब्रह्मण आदेश उपदेशः । न हि निरुपाधिकमेव ब्रह्म मन्दबुद्धिभिराकलयितुं शक्यम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Atha, after this; is being told the analogical instruction adhyātmam, in the context of the soul, with regard to the indwelling Self. Yat etat, that which is a known fact, viz that etat, to this Brahman; gacchati iva ca manaḥ, as though the mind goes, as though the mind enters into Brahman, encompasses It as an object. And the fact that anena, by that mind; the spiritual aspirant; abhīkṣṇam, repeatedly, upasmarati, remembers intimately; etat, this Brahman; and the saṅkalpaḥ, thought of the mind with regard to Brahman. Since Brahman has got the mind as Its limiting adjunct, It seems to be revealed by such states of the mind as thought, memory, etc., by which It seems to be objectified. Therefore, this is an instruction about Brahman, through analogy, in the context of the soul. In the divine context, Brahman has the attribute of revealing Itself quickly like lightning and winking;footnote{"The winking of the eye is rapid—this is well known; similar is Brahman's power of acting quickly. Its attribute in the divine context is the power to act quickly with regard to creation etc., since there is an absence of obstruction and effort. ... The light of lightning covers the whole world at once, similarly Brahman is surpassingly bright by nature, It accomplishes creation etc. of everything quickly, and It is possessed of supreme glory."—A.G.} and in the context of the soul, It has the attribute of manifesting Itself simultaneously with the states of the mind.footnote{"One should meditate thus: 'Towards this Brahman, that is of the nature of light, my mind proceeds and there it rests.' The instruction in this form is the instruction in the context of the individual soul. The indwelling Brahman becomes revealed to one who meditates thus: 'The thoughts in my mind constantly revolve round Brahman.'"—A.G.} This is the instruction about Brahman through analogy. The need for this teaching about Brahman through analogy is that It becomes easily comprehensible to people of dull intellect when instruction is thus imparted. For the unconditioned Brahman, as such, cannot be comprehended by people of dull intellect.
@@ -1512,11 +1727,10 @@ Shankara’s Commentary:
 Com.—‘Atha’ means‘next’. We offer illustrations from the Atman within the body. ‘Goes to’ means ‘perceives as an object’. As speedily as one (worshipper) thinks of the Brahman as near. ‘Abhikshnam’ means ‘very much’. ‘Wills’, i. e., about the Brahman. By the volition, recollection of the mind, the Brahman as hounded by the mind is perceived as an object. Therefore this is an illustration of the Brahman taken from within the body, as lightning and winking from the activity of the powers. And as those illustrations show that Brahman flashes instantaneously, so these illustrations show that Brahman’s appearance and disappearance are as quick as the perceptions of the mind. These illustrations of the Brahman are given because it can be understood by dull persons only if so illustrated. It is well-known that the unconditioned Brahman can be known by persons of inferior intellect.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 अथाध्यात्मं यदेतद्गच्छतीव च मनोऽनेन चैतदुपस्मरत्यभीक्ष्णं सङ्कल्पः ॥ ५ ॥
 अथ अनन्तरम् अध्यात्मं प्रत्यगात्मविषय आदेश उच्यते । यदेतत् गच्छतीव च मनः । एतद्ब्रह्म ढौकत इव विषयीकरोतीव । यच्च अनेन मनसा एतत् ब्रह्म उपस्मरति समीपतः स्मरति साधकः अभीक्ष्णं भृशम् । सङ्कल्पश्च मनसो ब्रह्मविषयः । मनउपाधिकत्वाद्धि मनसः सङ्कल्पस्मृत्यादिप्रत्ययैरभिव्यज्यते ब्रह्म, विषयीक्रियमाणमिव । अतः स एष ब्रह्मणोऽध्यात्ममादेशः । विद्युन्निमेषणवदधिदैवतं द्रुतप्रकाशनधर्मि, अध्यात्मं च मनःप्रत्ययसमकालाभिव्यक्तिधर्मि, इत्येष आदेशः । एवमादिश्यमानं हि ब्रह्म मन्दबुद्धिगम्यं भवतीति ब्रह्मण आदेश उपदेशः । न हि निरुपाधिकमेव ब्रह्म मन्दबुद्धिभिराकलयितुं शक्यम् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - अथानन्तरमिति ।</summary>
@@ -1544,8 +1758,17 @@ Com.—‘Atha’ means‘next’. We offer illustrations from the Atman within 
 सगुणब्रह्मोपासनमैश्वर्यफलकमुक्तम् ॥ ३० - ५ ॥ ३१ - ६ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/4/AKP/?u=KP_C04_V06_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद्ध तद्वनं नाम तद्वनमित्युपासितव्यं स य एतदेवं वेदाभि हैनं सर्वाणि भूतानि संवाञ्छन्ति ॥ ६ ॥
+किञ्च, तत् ब्रह्म ह किल तद्वनं नाम तस्य वनं तद्वनं तस्य प्राणिजातस्य प्रत्यगात्मभूतत्वाद्वनं वननीयं सम्भजनीयम् । अतः तद्वनं नाम ; प्रख्यातं ब्रह्म तद्वनमिति यतः, तस्मात् तद्वनमिति अनेनैव गुणाभिधानेन उपासितव्यं चिन्तनीयम् । अनेन नाम्नोपासनस्य फलमाह — स यः कश्चित् एतत् यथोक्तं ब्रह्म एवं यथोक्तगुणं वेद उपास्ते अभि ह एनम् उपासकं सर्वाणि भूतानि अभि संवाञ्छन्ति ह प्रार्थयन्त एव यथा ब्रह्म ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Tat, that Brahman; is ha, certainly; tadvanam nāma: tadvanam is derived from the words tasya, his, and vanam, adorable; It is adorable to all creatures, since It is their in-dwelling Self. Therefore Brahman is tadvanam nāma, well known as the one to be adored by all beings. Since it is tadvana, therefore tadvanam iti, through this name, tadvana, which is indicative of Its quality; It is upāsitavyam, to be meditated on. The text states the results of meditation through this name; saḥ yaḥ, anyone that; veda meditates on; etat, the aforesaid Brahman; evam, thus, as possessed of the qualities mentioned above; sarvāṇi bhūtāni, all beings; ha, certainly; enam, to him, this meditator; abhisaṁvāñchanti, pray, as (they do) to Brahman.
@@ -1559,14 +1782,22 @@ Shankara’s Commentary:
 Com.—‘Tat’ means ‘Brahman’. ‘Ha’ means ‘as is well-known’. ‘Tadvanam’ is a compound of tat and vanam. It means ‘which deserves to be worshipped as the one Atman of all living things’. The Brahman is well-known as Tadvanam and should, therefore, be worshipped as Tadvana, a word denoting its virtue. ‘Worshipped’ means ‘contemplated.’ The Sruti next declares the fruit attained by one who contemplates the Brahman by this name. He who contemplates the Brahman already defined as possessed of this virtue, him (this worshipper) all living things love, i.e., pray to him as they would to Brahman.
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तद्ध तद्वनं नाम तद्वनमित्युपासितव्यं स य एतदेवं वेदाभि हैनं सर्वाणि भूतानि संवाञ्छन्ति ॥ ६ ॥
 किञ्च, तत् ब्रह्म ह किल तद्वनं नाम तस्य वनं तद्वनं तस्य प्राणिजातस्य प्रत्यगात्मभूतत्वाद्वनं वननीयं सम्भजनीयम् । अतः तद्वनं नाम ; प्रख्यातं ब्रह्म तद्वनमिति यतः, तस्मात् तद्वनमिति अनेनैव गुणाभिधानेन उपासितव्यं चिन्तनीयम् । अनेन नाम्नोपासनस्य फलमाह — स यः कश्चित् एतत् यथोक्तं ब्रह्म एवं यथोक्तगुणं वेद उपास्ते अभि ह एनम् उपासकं सर्वाणि भूतानि अभि संवाञ्छन्ति ह प्रार्थयन्त एव यथा ब्रह्म ॥
-
+</details>
 </details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/4/AKP/?u=KP_C04_V07_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उपनिषदं भो ब्रूहीत्युक्ता त उपनिषद्ब्राह्मीं वाव त उपनिषदमब्रूमेति ॥ ७ ॥
+एवमनुशिष्टः शिष्य आचार्यमुवाच — उपनिषदं रहस्यं यच्चिन्त्यं भो भगवन् ब्रूहि इति । एवमुक्तवति शिष्ये आहाचार्यः — उक्ता अभिहिता ते तव उपनिषत् । का पुनः सेत्याह — ब्राह्मीं ब्रह्मणः परमात्मन इयं ब्राह्मी ताम् , परमात्मविषयत्वादतीतविज्ञानस्य, वाव एव ते उपनिषदमब्रूमेति उक्तामेव परमात्मविषयामुपनिषदमब्रूमेत्यवधारयत्युत्तरार्थम् । परमात्मविषयामुपनिषदं श्रुतवतः उपनिषदं भो ब्रूहीति पृच्छतः शिष्यस्य कोऽभिप्रायः ? यदि तावच्छ्रुतस्यार्थस्य प्रश्नः कृतः, ततः पिष्टपेषणवत्पुनरुक्तोऽनर्थकः प्रश्नः स्यात् । अथ सावशेषोक्तोपनिषत्स्यात् , ततस्तस्याः फलवचनेनोपसंहारो न युक्तः ‘प्रेत्यास्माल्लोकादमृता भवन्ति’(के. उ. २ । ५) इति । तस्मादुक्तोपनिषच्छेषविषयोऽपि प्रश्नोऽनुपपन्न एव, अनवशेषितत्वात् । कस्तर्ह्यभिप्रायः प्रष्टुरिति । उच्यते । किं पूर्वोक्तोपनिषच्छेषतया तत्सहकारिसाधनान्तरापेक्षा, अथ निरपेक्षैव ? सापेक्षा चेदपेक्षितविषयामुपनिषदं ब्रूहि । अथ निरपेक्षा चेदवधारय पिप्पलादवन्नातः परमस्तीत्येवमभिप्रायः । एतदुपपन्नमाचार्यस्यावधारणवचनम् ‘उक्ता त उपनिषत्’ इति । ननु नावधारणमिदम् , यतोऽन्यद्वक्तव्यमाह ‘तस्यै तपो दमः’(के. उ. ४ । ८) इत्यादि । सत्यम् , वक्तव्यमुच्यते आचार्येण । न तूक्तोपनिषच्छेषतया तत्सहकारिसाधनान्तराभिप्रायेण वा ; किन्तु ब्रह्मविद्याप्राप्त्युपायाभिप्रायेण वेदैस्तदङ्गैश्च सहपाठेन समीकरणात्तपःप्रभृतीनाम् । न हि वेदानां शिक्षाद्यङ्गानां च साक्षाद्ब्रह्मविद्याशेषत्वं तत्सहकारिसाधनत्वं वा सम्भवति । सहपठितानामपि यथायोगं विभज्य विनियोगः स्यादिति चेत् ; यथा सूक्तवाकानुमन्त्रणमन्त्राणां यथादैवतं विभागः, तथा तपोदमकर्मसत्यादीनामपि ब्रह्मविद्याशेषत्वं तत्सहकारिसाधनत्वं वेति कल्प्यते । वेदानां तदङ्गानां चार्थप्रकाशकत्वेन कर्मात्मज्ञानोपायत्वमित्येवं ह्ययं विभागो युज्यते अर्थसम्बन्धोपपत्तिसामर्थ्यादिति चेत् , न ; अयुक्तेः । न ह्ययं विभागो घटनां प्राञ्चति । न हि सर्वक्रियाकारकफलभेदबुद्धितिरस्कारिण्या ब्रह्मविद्यायाः शेषापेक्षा सहकारिसाधनसम्बन्धो वा युज्यते । सर्वविषयव्यावृत्तप्रत्यगात्मविषयनिष्ठत्वाच्च ब्रह्मविद्यायास्तत्फलस्य च निःश्रेयसस्य । ‘मोक्षमिच्छन्सदा कर्म त्यजेदेव ससाधनम् । त्यजतैव हि तज्ज्ञेयं त्यक्तुः प्रत्यक्परं पदम्’(?) तस्मात्कर्मणां सहकारित्वं कर्मशेषापेक्षा वा न ज्ञानस्योपपद्यते । ततोऽसदेव सूक्तवाकानुमन्त्रणवद्यथायोगं विभाग इति । तस्मादवधारणार्थतैव प्रश्नप्रतिवचनस्योपपद्यते । एतावत्येवेयमुपनिषदुक्तान्यनिरपेक्षा अमृतत्वाय ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 After being instructed thus, the disciple said to the teacher, "Bhoḥ, sir; brūhi, speak of; upaniṣadam, the secret thing, that is to be thought about." iti. To the student who had spoken thus, the teacher said, te, to you; upaniṣat, the secret knowledge; uktā, has been spoken of. "What is that, again?"—to such a question he answers, "Te, to you; upaniṣadam vāva abrūma iti, I have spoken the very secret; brāhmīm, relating to Brahman, to the supreme Self—since the knowledge already imparted relates to the supreme Self." For the sake of (distinguishing) what follows, the teacher delimits (his teaching) thus: "The Upaniṣad that I have told you consists of nothing but what has already been presented as the Upaniṣad of the supreme Self."
@@ -1604,11 +1835,10 @@ The preceptor’s emphatical assertion, “The Upanishad has been told thee” i
 Therefore, knowledge cannot consistently with itself require karma as its concomitant help or its complement. Therefore, the distribution on the analogy of the invocation in Suktavaka is certainly unsound. Therefore, it is sound to say that the question and answer were intended only to make sure. The meaning is “what was explained is all the Upanishad, which does not require anything else for ensuring emancipation.”
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 उपनिषदं भो ब्रूहीत्युक्ता त उपनिषद्ब्राह्मीं वाव त उपनिषदमब्रूमेति ॥ ७ ॥
 एवमनुशिष्टः शिष्य आचार्यमुवाच — उपनिषदं रहस्यं यच्चिन्त्यं भो भगवन् ब्रूहि इति । एवमुक्तवति शिष्ये आहाचार्यः — उक्ता अभिहिता ते तव उपनिषत् । का पुनः सेत्याह — ब्राह्मीं ब्रह्मणः परमात्मन इयं ब्राह्मी ताम् , परमात्मविषयत्वादतीतविज्ञानस्य, वाव एव ते उपनिषदमब्रूमेति उक्तामेव परमात्मविषयामुपनिषदमब्रूमेत्यवधारयत्युत्तरार्थम् । परमात्मविषयामुपनिषदं श्रुतवतः उपनिषदं भो ब्रूहीति पृच्छतः शिष्यस्य कोऽभिप्रायः ? यदि तावच्छ्रुतस्यार्थस्य प्रश्नः कृतः, ततः पिष्टपेषणवत्पुनरुक्तोऽनर्थकः प्रश्नः स्यात् । अथ सावशेषोक्तोपनिषत्स्यात् , ततस्तस्याः फलवचनेनोपसंहारो न युक्तः ‘प्रेत्यास्माल्लोकादमृता भवन्ति’(के. उ. २ । ५) इति । तस्मादुक्तोपनिषच्छेषविषयोऽपि प्रश्नोऽनुपपन्न एव, अनवशेषितत्वात् । कस्तर्ह्यभिप्रायः प्रष्टुरिति । उच्यते । किं पूर्वोक्तोपनिषच्छेषतया तत्सहकारिसाधनान्तरापेक्षा, अथ निरपेक्षैव ? सापेक्षा चेदपेक्षितविषयामुपनिषदं ब्रूहि । अथ निरपेक्षा चेदवधारय पिप्पलादवन्नातः परमस्तीत्येवमभिप्रायः । एतदुपपन्नमाचार्यस्यावधारणवचनम् ‘उक्ता त उपनिषत्’ इति । ननु नावधारणमिदम् , यतोऽन्यद्वक्तव्यमाह ‘तस्यै तपो दमः’(के. उ. ४ । ८) इत्यादि । सत्यम् , वक्तव्यमुच्यते आचार्येण । न तूक्तोपनिषच्छेषतया तत्सहकारिसाधनान्तराभिप्रायेण वा ; किन्तु ब्रह्मविद्याप्राप्त्युपायाभिप्रायेण वेदैस्तदङ्गैश्च सहपाठेन समीकरणात्तपःप्रभृतीनाम् । न हि वेदानां शिक्षाद्यङ्गानां च साक्षाद्ब्रह्मविद्याशेषत्वं तत्सहकारिसाधनत्वं वा सम्भवति । सहपठितानामपि यथायोगं विभज्य विनियोगः स्यादिति चेत् ; यथा सूक्तवाकानुमन्त्रणमन्त्राणां यथादैवतं विभागः, तथा तपोदमकर्मसत्यादीनामपि ब्रह्मविद्याशेषत्वं तत्सहकारिसाधनत्वं वेति कल्प्यते । वेदानां तदङ्गानां चार्थप्रकाशकत्वेन कर्मात्मज्ञानोपायत्वमित्येवं ह्ययं विभागो युज्यते अर्थसम्बन्धोपपत्तिसामर्थ्यादिति चेत् , न ; अयुक्तेः । न ह्ययं विभागो घटनां प्राञ्चति । न हि सर्वक्रियाकारकफलभेदबुद्धितिरस्कारिण्या ब्रह्मविद्यायाः शेषापेक्षा सहकारिसाधनसम्बन्धो वा युज्यते । सर्वविषयव्यावृत्तप्रत्यगात्मविषयनिष्ठत्वाच्च ब्रह्मविद्यायास्तत्फलस्य च निःश्रेयसस्य । ‘मोक्षमिच्छन्सदा कर्म त्यजेदेव ससाधनम् । त्यजतैव हि तज्ज्ञेयं त्यक्तुः प्रत्यक्परं पदम्’(?) तस्मात्कर्मणां सहकारित्वं कर्मशेषापेक्षा वा न ज्ञानस्योपपद्यते । ततोऽसदेव सूक्तवाकानुमन्त्रणवद्यथायोगं विभाग इति । तस्मादवधारणार्थतैव प्रश्नप्रतिवचनस्योपपद्यते । एतावत्येवेयमुपनिषदुक्तान्यनिरपेक्षा अमृतत्वाय ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - एवमनुशिष्ट इति ।</summary>
@@ -1665,8 +1895,17 @@ Therefore, knowledge cannot consistently with itself require karma as its concom
 सर्वेभ्य उत्पाद्यादिभ्यः कर्मगोचरेभ्यो व्यावृत्तो यः प्रत्यगात्मा स एव ब्रह्मरूपेण विद्याया व्यावर्तको विषयस्तन्निष्ठत्वाद्विद्यायास्तत्फलस्य च कर्मवैलक्षण्यादित्यर्थः ॥ ३२ - ७ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/4/AKP/?u=KP_C04_V08_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यमायतनम् ॥ ८ ॥
+यामिमां ब्राह्मीमुपनिषदं तवाग्रेऽब्रूमेति तस्यै तस्या उक्ताया उपनिषदः प्राप्त्युपायभूतानि तपआदीनि । तपः कायेन्द्रियमनसां समाधानम् । दमः उपशमः । कर्म अग्निहोत्रादि । एतैर्हि संस्कृतस्य सत्त्वशुद्धिद्वारा तत्त्वज्ञानोत्पत्तिर्दृष्टा । दृष्टा ह्यमृदितकल्मषस्योक्तेऽपि ब्रह्मण्यप्रतिपत्तिर्विपरीतप्रतिपत्तिश्च, यथेन्द्रविरोचनप्रभृतीनाम् । तस्मादिह वातीतेषु वा बहुषु जन्मान्तरेषु तपआदिभिः कृतसत्त्वशुद्धेर्ज्ञानं समुत्पद्यते यथाश्रुतम् ; ‘यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ । तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः’(श्वे. उ. ६ । २३) इति मन्त्रवर्णात् । ‘ज्ञानमुत्पद्यते पुंसां क्षयात्पापस्य कर्मणः’(मो. २०४ । ८) इति स्मृतेश्च । इतिशब्दः उपलक्षणत्वप्रदर्शनार्थः । इति एवमाद्यन्यदपि ज्ञानोत्पत्तेरुपकारकम् ‘अमानित्वमदम्भित्वम्’(भ. गी. १३ । ७) इत्याद्युपदर्शितं भवति । प्रतिष्ठा पादौ पादाविवास्याः ; तेषु हि सत्सु प्रतितिष्ठति ब्रह्मविद्या प्रवर्तते, पद्भ्यामिव पुरुषः । वेदाश्चत्वारः सर्वाणि चाङ्गानि शिक्षादीनि षट् कर्मज्ञानप्रकाशकत्वाद्वेदानां तद्रक्षणार्थत्वादङ्गानां प्रतिष्ठात्वम् । अथवा, प्रतिष्ठाशब्दस्य पादरूपकल्पनार्थत्वाद्वेदास्त्वितराणि सर्वाङ्गाणि शिरआदीनि । अस्मिन्पक्षे शिक्षादीनां वेदग्रहणेनैव ग्रहणं कृतं प्रत्येतव्यम् । अङ्गिनि हि गृहीतेऽङ्गानि गृहीतान्येव भवन्ति, तदायत्तत्वादङ्गानाम् । सत्यम् आयतनं यत्र तिष्ठत्युपनिषत् तदायतनम् । सत्यमिति अमायिता अकौटिल्यं वाङ्मनःकायानाम् । तेषु ह्याश्रयति विद्या ये अमायाविनः साधवः, नासुरप्रकृतिषु मायाविषु ; ‘न येषु जिह्ममनृतं न माया च’(प्र. उ. १ । १६) इति श्रुतेः । तस्मात्सत्यमायतनमिति कल्प्यते । तपआदिष्वेव प्रतिष्ठात्वेन प्राप्तस्य सत्यस्य पुनरायतनत्वेन ग्रहणं साधनातिशयत्वज्ञापनार्थम् । ‘अश्वमेधसहस्रं च सत्यं च तुलया धृतम् । अश्वमेधसहस्राच्च सत्यमेकं विशिष्यते’(महाभा. आ. ७४ । १०३) इति स्मृतेः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Concentration etc. are the means for the acquisition; tasyai, (should be tasyāḥ) of that secret teaching (Upaniṣad), regarding Brahman which I thus spoke before you. Tapaḥ, the concentration of the body, the senses, and the mind; damaḥ, cessation (from sense-objects); karma, rites, Agnihotra etc. (are the means); for it is found that the knowledge of Brahman arises in a man who has attained the requisite holiness through the purification of the heart. For it is a matter of experience that, even though Brahman is spoken of, there is either non-comprehension or mis-comprehension in the case of one who has not been purged of his sin, as for instance, in the case of Indra and Virocana (Ch. VIII. vii-xii). Therefore knowledge, as imparted by the Vedas, dawns on one whose mind has been purified by concentration etc., either in this life or in many past ones, as is mentioned by the Vedic verse: "These things get revealed when spoken to that high-souled man who has supreme devotion towards the Effulgent One, and the same devotion to his teacher as to the Effulgent One" (Śv. VI. 23). And this is borne out by the Smṛti, "Knowledge dawns on a man on the eradication of sinful acts" (Mbh. Śā. 204.8). The word iti is used to draw attention to a synecdoche; that is to say, by the word iti are suggested other factors, beginning with these, which are helpful to the rise of knowledge, such as "Humility, unpretentiousness," etc. (G. xiii. 7). (Concentration etc. are the) pratiṣṭhā, two legs, stands as it were, of that Upaniṣad; for when these exist, knowledge of Brahman stands firm and becomes active, just as a man does with his legs. Vedāḥ, the four Vedas; and sarvāṅgāni, all the six subsidiaries beginning with the science of pronunciation and euphony (śikṣā) (are also the legs). The Vedas are the legs because they reveal the rites and knowledge; and all the aṅgāni, subsidiaries, are so because they are meant for the protection of the Vedas. Or since the word pratiṣṭhā has been imagined to imply the two legs (of the knowledge), the Vedas are its sarvāṅgāni, all the limbs beginning with the head. In this case, the subsidiaries, such as the science of pronunciation and euphony, are to be understood to have been mentioned by the word Vedas; because when the principal factor is mentioned, the subsidiaries are mentioned ipso facto, they being dependent on the principal. Satyam āyatanam, satya is the āyatana, the dwelling place where the secret teaching resides. Satya means freedom from deceit and crookedness in speech, mind, and body; for knowledge abides in those who are free from deceit and who are holy, and not in those who are devilish by nature and are deceitful, as the Vedic text says, "those in whom there are no insincerity, falsehood, and deceit" (Pr. I. 16). Therefore Satya (truth) is imagined as the abode. Although by implication, truth has already been mentioned as legs, along with concentration etc., still its allusion again as the abode is for indicating that as a means (for the acquisition of knowledge) it excels others, as the Smṛti says. "A thousand horse sacrifices and truth are weighed in a balance: and one truth outweighs a thousand horse sacrifices" (Viṣṇu Smṛti, 8).
@@ -1680,11 +1919,10 @@ Shankara’s Commentary:
 Com.—Of the Upanishad about Brahman which has been already taught, devotion, etc., are helps to the acquisition. ‘Tapas’ means, ‘control of the body, the sensory organs and the mind.’ ‘Dama’ means ‘freedom from passions.’ ‘Karma’ is Agnihotra, etc. It has been seen that knowledge of the Brahman arises indirectly through the purification of the mind in the person, who has been refined by these. Even when Brahman is explained, those who have not been purged of their faults, either disbelieve or misbelieve in it, as in the cases of Indra, Virochana, etc. Therefore, knowledge as inculcated arises only in him who has, by tapas, etc., performed either in this birth or in many previous ones, purified his mind. The Sruti says: “To that high-souled man whose devotion to the Lord is great and whose devotion to his preceptor is as great as that to the Lord, these secrets explained become illuminated.” The Smriti says: “Knowledge arises in men by annihilation of sinful deeds.” The word ‘iti’ is used to show that the mention of tapas, etc., is only by way of illustration; for it will show that there are other aids than those mentioned to the acquisition of knowledge, as freedom from pride, hatred of pomp, etc. ‘Pratishta’ means ‘legs.’ For, when they exist, knowledge is firmly seated just as a person goes about with his legs, the four Vedas, all the six supplements, i.e., Siksha, etc. The Vedas being the enlighteners of the knowledge of karma and the supplementary scriptures being intended for their protection are called ‘legs’ of the knowledge of Brahman. Or the word ‘Pratishta’ having been construed as legs, the Vedas must be understood as all other parts of the body than the legs, such as the head, etc. In this case it should be understood that in the mention of Vedas, the Angas, siksha, etc., are in effect mentioned. When the trunk [ angi ] is mentioned, the limbs [ angas ] are included; because the limbs live in the trunk. The place where the Upanishad rests is Truth. ‘Satyam’ (Truth) means ‘freedom from deceit and fraud in speech, mind or deed’; for knowledge seeks those who are good-natured and free from deceit and not men of the nature of the A suras and the deceitful; for, the Sruti says: ‘Not in whom there is fraud, falsehood or deceit.’ Therefore, it is said that Truth is the resting place of knowledge. The mention again of Truth as the resting place of knowledge, notwithstanding its implied mention as ‘the leg on which knowledge stands’ along with devotion, etc., is to indicate that Truth excels others as a help to knowledge; for, the Smriti says: “If a thousand Asvamedha sacrifices and Truth were weighed in the balance, one Truth spoken will outweigh the thousand sacrifices.”
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यमायतनम् ॥ ८ ॥
 यामिमां ब्राह्मीमुपनिषदं तवाग्रेऽब्रूमेति तस्यै तस्या उक्ताया उपनिषदः प्राप्त्युपायभूतानि तपआदीनि । तपः कायेन्द्रियमनसां समाधानम् । दमः उपशमः । कर्म अग्निहोत्रादि । एतैर्हि संस्कृतस्य सत्त्वशुद्धिद्वारा तत्त्वज्ञानोत्पत्तिर्दृष्टा । दृष्टा ह्यमृदितकल्मषस्योक्तेऽपि ब्रह्मण्यप्रतिपत्तिर्विपरीतप्रतिपत्तिश्च, यथेन्द्रविरोचनप्रभृतीनाम् । तस्मादिह वातीतेषु वा बहुषु जन्मान्तरेषु तपआदिभिः कृतसत्त्वशुद्धेर्ज्ञानं समुत्पद्यते यथाश्रुतम् ; ‘यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ । तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः’(श्वे. उ. ६ । २३) इति मन्त्रवर्णात् । ‘ज्ञानमुत्पद्यते पुंसां क्षयात्पापस्य कर्मणः’(मो. २०४ । ८) इति स्मृतेश्च । इतिशब्दः उपलक्षणत्वप्रदर्शनार्थः । इति एवमाद्यन्यदपि ज्ञानोत्पत्तेरुपकारकम् ‘अमानित्वमदम्भित्वम्’(भ. गी. १३ । ७) इत्याद्युपदर्शितं भवति । प्रतिष्ठा पादौ पादाविवास्याः ; तेषु हि सत्सु प्रतितिष्ठति ब्रह्मविद्या प्रवर्तते, पद्भ्यामिव पुरुषः । वेदाश्चत्वारः सर्वाणि चाङ्गानि शिक्षादीनि षट् कर्मज्ञानप्रकाशकत्वाद्वेदानां तद्रक्षणार्थत्वादङ्गानां प्रतिष्ठात्वम् । अथवा, प्रतिष्ठाशब्दस्य पादरूपकल्पनार्थत्वाद्वेदास्त्वितराणि सर्वाङ्गाणि शिरआदीनि । अस्मिन्पक्षे शिक्षादीनां वेदग्रहणेनैव ग्रहणं कृतं प्रत्येतव्यम् । अङ्गिनि हि गृहीतेऽङ्गानि गृहीतान्येव भवन्ति, तदायत्तत्वादङ्गानाम् । सत्यम् आयतनं यत्र तिष्ठत्युपनिषत् तदायतनम् । सत्यमिति अमायिता अकौटिल्यं वाङ्मनःकायानाम् । तेषु ह्याश्रयति विद्या ये अमायाविनः साधवः, नासुरप्रकृतिषु मायाविषु ; ‘न येषु जिह्ममनृतं न माया च’(प्र. उ. १ । १६) इति श्रुतेः । तस्मात्सत्यमायतनमिति कल्प्यते । तपआदिष्वेव प्रतिष्ठात्वेन प्राप्तस्य सत्यस्य पुनरायतनत्वेन ग्रहणं साधनातिशयत्वज्ञापनार्थम् । ‘अश्वमेधसहस्रं च सत्यं च तुलया धृतम् । अश्वमेधसहस्राच्च सत्यमेकं विशिष्यते’(महाभा. आ. ७४ । १०३) इति स्मृतेः ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यामिमामिति ।</summary>
@@ -1710,8 +1948,19 @@ Com.—Of the Upanishad about Brahman which has been already taught, devotion, e
 तपआदिष्वेवेति ॥ ३३ - ८ ॥
 
 </details>
+</details>
 
 Source: [TW](https://advaitasharada.sringeri.net/split/kena-pada-bhashya/4/AKP/?u=KP_C04_V09_B01)  
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यो वा एतामेवं वेदापहत्य पाप्मानमनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति प्रतितिष्ठति ॥ ९ ॥
+यो वै एतां ब्रह्मविद्याम् ‘केनेषितम्’(के. उ. १ । १) इत्यादिना यथोक्ताम् एवं महाभागाम् ‘ब्रह्म ह देवेभ्यः’(के. उ. ३ । १) इत्यादिना स्तुतां सर्वविद्याप्रतिष्ठां वेद । ‘अमृतत्वं हि विन्दते’(के. उ. २ । ४) इत्युक्तमपि ब्रह्मविद्याफलमन्ते निगमयति — अपहत्य पाप्मानम् अविद्याकामकर्मलक्षणं संसारबीजं विधूय अनन्ते अपर्यन्ते स्वर्गे लोके सुखात्मके ब्रह्मणीत्येतत् । अनन्ते इति विशेषणान्न त्रिविष्टपे अनन्तशब्द औपचारिकोऽपि स्यादित्यत आह — ज्येये इति । ज्येये ज्यायसि सर्वमहत्तरे स्वात्मनि मुख्ये एव प्रतितिष्ठति । न पुनः संसारमापद्यत इत्यभिप्रायः ॥
+इति चतुर्थखण्डभाष्यम् ॥
+इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छङ्करभगवतः कृतौ केनोपनिषत्पदभाष्यम् सम्पूर्णम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
 <details><summary>Gambhirananda (यान्त्रिक-पाठः)</summary>
 
 Yaḥ vai, anyone who; veda evam, realises thus—as spoken; etām, this thing, this blessed knowledge of Brahman which has been already spoken of in the text beginning with "Willed by whom" (Ke. I. 1), which has been eulogised in the text beginning with, "It was Brahman indeed" (Ke. III. 1), and which is "the foundation of all knowledge" (Mu. I. i. 1). Notwithstanding the presentation of the fruit of the knowledge of Brahman in "because thereby one gets immortality" (Ke. II. 4), it is mentioned at the end by way of a formal conclusion. (Such a knower) apahatya pāpmānam, dispelling sin, shaking off the seed of mundane existence constituted by ignorance, desire, and work; pratitiṣṭhati, remains firmly seated anante, in boundless, svarge loke: Svarge loke means in Brahman who is all Bliss. Being qualified by the word ananta, boundless, the word svarga does not mean heaven. Lest the word boundless (ananta) be taken in any secondary sense, the text says jyeye, in the higher, that which is greater than all, in one's own Self which is boundless in the primary sense. The purport is that he does not again return to this world.
@@ -1737,13 +1986,12 @@ Thus ends the Upanishad.
 ——: o:——
 </details>
 
-<details open><summary>मूलम्</summary>
+<details><summary>मूलम्</summary>
 
 यो वा एतामेवं वेदापहत्य पाप्मानमनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति प्रतितिष्ठति ॥ ९ ॥
 यो वै एतां ब्रह्मविद्याम् ‘केनेषितम्’(के. उ. १ । १) इत्यादिना यथोक्ताम् एवं महाभागाम् ‘ब्रह्म ह देवेभ्यः’(के. उ. ३ । १) इत्यादिना स्तुतां सर्वविद्याप्रतिष्ठां वेद । ‘अमृतत्वं हि विन्दते’(के. उ. २ । ४) इत्युक्तमपि ब्रह्मविद्याफलमन्ते निगमयति — अपहत्य पाप्मानम् अविद्याकामकर्मलक्षणं संसारबीजं विधूय अनन्ते अपर्यन्ते स्वर्गे लोके सुखात्मके ब्रह्मणीत्येतत् । अनन्ते इति विशेषणान्न त्रिविष्टपे अनन्तशब्द औपचारिकोऽपि स्यादित्यत आह — ज्येये इति । ज्येये ज्यायसि सर्वमहत्तरे स्वात्मनि मुख्ये एव प्रतितिष्ठति । न पुनः संसारमापद्यत इत्यभिप्रायः ॥
 इति चतुर्थखण्डभाष्यम् ॥
 इति श्रीमत्परमहंसपरिव्राजकाचार्यस्य श्रीगोविन्दभगवत्पूज्यपादशिष्यस्य श्रीमच्छङ्करभगवतः कृतौ केनोपनिषत्पदभाष्यम् सम्पूर्णम् ॥
-
 </details>
 
 <details><summary>आनन्दगिरिः - यो वा एतामित्यादिना ॥ ३४ – ९ ॥</summary>
@@ -1756,4 +2004,5 @@ Thus ends the Upanishad.
 
 इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमच्छुद्धानन्दपूज्यपादशिष्यश्रीमदानन्दज्ञानकृतः श्रीमच्छाङ्करतलवकारोपनिषदपरपर्यायकेनोपनिषत्पदभाष्यटिप्पणं सम्पूर्णम् ॥
 
+</details>
 </details>
