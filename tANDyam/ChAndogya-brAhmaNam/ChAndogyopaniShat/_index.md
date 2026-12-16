@@ -504,3 +504,7 @@ Editor of the *Ubhaya-Vedānta Granthamālā*
 </details>
 
 </details>
+
+> **TODO: Pending details** — paid-LLM proofreading pending for:
+> - `viShvaksenaH_gUDhArtha-dIpikA_hi.md` — paid/human Hindi+Sanskrit proofread pending; see file top.
+> Remove when the pending pass is completed; details in each file.
