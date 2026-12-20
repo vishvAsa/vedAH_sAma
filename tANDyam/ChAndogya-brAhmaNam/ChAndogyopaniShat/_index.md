@@ -505,7 +505,12 @@ Editor of the *Ubhaya-Vedānta Granthamālā*
 
 </details>
 
-> **TODO: Pending details** — paid-LLM proofreading pending for:
-> - `viShvaksenaH_gUDhArtha-dIpikA_hi.md` — paid/human Hindi+Sanskrit proofread pending; see file top.
-> - `asr_4-comm_vol1.md` — paid/human Sanskrit+English proofread, 4-commentary separation & prapāṭhaka splitting pending; see file top.
-> Remove when the pending pass is completed; details in each file.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending for:
+
+- `viShvaksenaH_gUDhArtha-dIpikA_hi.md` — paid/human Hindi+Sanskrit proofread pending; see file top.
+- `asr_4-comm_vol1.md` — paid/human Sanskrit+English proofread, 4-commentary separation & prapāṭhaka splitting pending; see file top.
+
+Remove when the pending pass is completed; details in each file.
+</details>

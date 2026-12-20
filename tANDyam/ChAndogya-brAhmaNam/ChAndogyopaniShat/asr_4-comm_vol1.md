@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/upaniShat/Chandogya_Upanishad_with_4_commentaries.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+English proofread, Sanskrit hyphenation, 4-commentary separation (प्रतिपदार्थदीपिका/प्रकाशिका/आनन्द/सुबोधिनी), and prapāṭhaka splitting.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+English proofread, Sanskrit hyphenation, 4-commentary separation (प्रतिपदार्थदीपिका/प्रकाशिका/आनन्द/सुबोधिनी), and prapāṭhaka splitting.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 हाउ
 
